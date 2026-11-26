@@ -40,7 +40,10 @@ Where · Best time (suggested) · Why they'd buy (one sourced reason) · Next st
 
 Source files live in `yeha/mock-ur-funeral/guides/*.md` (front matter: title, description, date).
 Run `python3 yeha/mock-ur-funeral/build.py` from the repo root; it writes
-`mock-ur-funeral/guides/` and `sitemap.xml`. Then commit and push to `main` (GitHub Pages serves `main` / root).
+`mock-ur-funeral/guides/` and `sitemap.xml`. Then run `python3 yeha/mock-ur-funeral/check.py`.
+**Push only if it prints CHECK OK.** If it fails, fix the guide and re-run, at most twice; if it still fails,
+`git checkout -- . && git clean -fd mock-ur-funeral yeha`, put the item back at the top of the backlog, and say why in your last line.
+Then commit and push to `main` (GitHub Pages serves `main` / root; this is the live goldensoulcircus.org site).
 
 Page rules: written for someone planning a party or team event in Nashville; explains what a Mock (ur) Funeral
 is, how it fits their occasion, and links to booking. State only what the live Mock (ur) Funeral page says
@@ -52,3 +55,8 @@ about the offer. Any outside fact needs a linked source. No medical, legal or gr
 - mock-funeral-bachelorette — Saying goodbye to single life, literally
 - what-to-say-at-a-mock-funeral — What to say when it's your turn to toast or roast
 - mock-funeral-vs-celebration-of-life — Mock funeral vs. celebration of life vs. living funeral
+
+## Reading sources and getting unstuck (added 2026-11-26)
+
+- Read web pages with WebSearch and WebFetch only. The shell in a scheduled run has no internet, so `curl` failing says nothing about whether a site is up.
+- If a business's page won't load through WebFetch, pick a different business. One dead site never ends the night.
