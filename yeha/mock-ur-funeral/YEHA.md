@@ -52,7 +52,6 @@ about the offer. Any outside fact needs a linked source. No medical, legal or gr
 
 ### Guide backlog (take the top one, then delete it from this list)
 
-- mock-funeral-bachelorette — Saying goodbye to single life, literally
 - what-to-say-at-a-mock-funeral — What to say when it's your turn to toast or roast
 - mock-funeral-vs-celebration-of-life — Mock funeral vs. celebration of life vs. living funeral
 
