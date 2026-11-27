@@ -122,9 +122,9 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
       <p class="hook"><span>Say it once.</span> <span>Sacred and silly.</span> <span>Free.</span></p>
       <p class="lede">Fifteen minutes of The Talk (what matters, who speaks for you, what you do and don’t want) turned into <b>your state’s advance directive</b>, then put where it actually gets found.</p>
       <ul class="where" aria-label="Where your wishes will live">
-        <li>📱 Your phone’s lock-screen medical ID</li>
-        <li>🫶 Your person’s pocket</li>
-        <li>🏥 Registries hospitals check</li>
+        <li><span aria-hidden="true">📱</span>Your phone’s lock-screen medical ID</li>
+        <li><span aria-hidden="true">🫶</span>Your person’s pocket</li>
+        <li><span aria-hidden="true">🏥</span>Registries hospitals check</li>
       </ul>
     </div>
 
@@ -200,6 +200,8 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
   <div class="actions">
     <a class="btn primary" href="#join">Join the waitlist</a>
     <button class="btn" type="button" id="share">Send this to your person</button>
+    <a class="btn" id="sms" href="#">Text it</a>
+    <a class="btn" id="mail" href="#">Email it</a>
   </div>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
 
@@ -234,10 +236,16 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
   var btn=document.getElementById('share'), toast=document.getElementById('toast');
   var url='https://goldensoulcircus.org/say-it-once/?utm_source=share';
   var text='I signed up for Say It Once: The Talk in 15 minutes, sacred and silly, free. Want to do it with me?';
+  var body=encodeURIComponent(text+' '+url);
+  document.getElementById('sms').href='sms:?&body='+body;
+  document.getElementById('mail').href='mailto:?subject='+encodeURIComponent('Want to do The Talk with me?')+'&body='+body;
   btn.addEventListener('click',function(){
     if(navigator.share){navigator.share({title:'Say It Once',text:text,url:url}).catch(function(){});return;}
-    if(navigator.clipboard){navigator.clipboard.writeText(text+' '+url).then(function(){toast.textContent='Link copied. Now text it to your person.';},function(){toast.textContent=url;});}
-    else{toast.textContent=url;}
+    var msg=text+' '+url;
+    function legacy(){var t=document.createElement('textarea');t.value=msg;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(t);
+      toast.textContent=ok?'Copied. Now paste it to your person.':'Copy this and send it to your person: '+url;}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(msg).then(function(){toast.textContent='Copied. Now paste it to your person.';},legacy);}
+    else{legacy();}
   });
 })();
 </script>
