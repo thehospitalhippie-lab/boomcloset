@@ -9,6 +9,14 @@
 <meta property="og:description" content="Say it once. Sacred and silly. Free. Join the waitlist.">
 <meta property="og:url" content="https://goldensoulcircus.org/say-it-once/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://goldensoulcircus.org/say-it-once/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Say It Once. Say it once. Sacred and silly. Free.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#DDF1EF">
+<link rel="canonical" href="https://goldensoulcircus.org/say-it-once/">
+<link rel="preconnect" href="https://tally.so">
 <link rel="icon" href="../favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +32,7 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
 .wrap{max-width:960px;margin:0 auto;padding:28px 16px 56px}
-.back{display:inline-block;margin-bottom:14px;color:var(--link);font-weight:700;text-decoration:none}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:6px;color:var(--link);font-weight:700;text-decoration:none}
 .back:hover{text-decoration:underline}
 a{color:var(--link)}
 a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
@@ -42,7 +50,7 @@ h1{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(48px,11vw
 .lede{margin:16px 0 0;font-size:19px;font-weight:500;max-width:38ch}
 .lede b{font-weight:800}
 .where{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.where li{background:var(--white);border:2px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700;font-size:15px}
+.where li{display:inline-flex;align-items:center;gap:6px;background:var(--white);border:2px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700;font-size:15px}
 
 /* signup card */
 .signup{background:var(--white);border:2.5px solid var(--line);border-radius:22px;box-shadow:6px 6px 0 var(--line);padding:18px 16px 8px;scroll-margin-top:16px}
@@ -51,8 +59,14 @@ h1{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(48px,11vw
 .goal{margin:10px 0 4px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
 .goal .bar{flex:1;height:14px;border:2px solid var(--line);border-radius:999px;background:repeating-linear-gradient(-45deg,#fff 0 6px,#F4F4F4 6px 12px);overflow:hidden}
 .goal .bar i{display:block;height:100%;width:8%;background:var(--pink);border-right:2px solid var(--line)}
-.signup iframe{display:block;width:100%;border:0;min-height:560px}
-.fallback{margin:8px 0 10px;font-size:15px}
+.frame{position:relative;min-height:560px}
+.signup iframe{position:relative;display:block;width:100%;border:0;min-height:560px;z-index:1}
+.loading{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;padding:16px 4px;font-weight:700}
+.loading i{display:block;height:46px;border:2px solid #C9D3DA;border-radius:12px;background:#F6F8F9}
+.loading span{color:#5A6480}
+.frame.ready .loading{display:none}
+.fallback{margin:4px 0 6px;font-size:15px}
+.fallback a{display:inline-flex;align-items:center;min-height:44px}
 
 /* steps */
 h2.sec{margin:48px 0 16px;font-family:var(--display);font-weight:400;font-size:clamp(30px,6vw,40px);line-height:1.1;color:var(--teal);-webkit-text-stroke:1.5px var(--line);paint-order:stroke fill;text-shadow:3px 3px 0 var(--line)}
@@ -91,6 +105,8 @@ details p{margin:0 0 14px}
 .btn.primary:hover{background:var(--pink)}
 .toast{min-height:1.5em;margin:8px 0 0;font-weight:700}
 
+.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10;display:none;justify-content:center;min-height:52px;align-items:center;border-radius:999px;border:2.5px solid var(--line);background:var(--pink);color:#fff;font:800 18px var(--body);text-decoration:none;box-shadow:4px 4px 0 var(--line)}
+@media (max-width:819px){.sticky.show{display:flex}body{padding-bottom:80px}}
 footer{margin-top:36px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.45}
 footer p{margin:0 0 8px} footer p:last-child{margin:0}
 </style>
@@ -116,7 +132,10 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
       <h2>Save your spot</h2>
       <p class="sub">Four questions. One email when it’s ready.</p>
       <div class="goal" aria-label="Goal: 300 people before we build"><span>Goal: 300</span><span class="bar" aria-hidden="true"><i></i></span><span>then we build</span></div>
-      <iframe id="tally" data-tally-src="https://tally.so/embed/OQGBJA?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" title="Say It Once waitlist"></iframe>
+      <div class="frame" id="frame">
+        <div class="loading" aria-hidden="true"><span>Loading the form…</span><i></i><i></i><i></i><i></i></div>
+        <iframe id="tally" data-tally-src="https://tally.so/embed/OQGBJA?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Say It Once waitlist"></iframe>
+      </div>
       <p class="fallback">Form not showing? <a href="https://tally.so/r/OQGBJA">Open it here</a>.</p>
     </div>
   </section>
@@ -190,15 +209,22 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
   </footer>
 </main>
 
+<a class="sticky" id="sticky" href="#join">Save my spot · it’s free</a>
+
 <script>
 (function(){
   // Pass utm_source / utm_content from this page's URL into the Tally form's hidden fields.
   var f=document.getElementById('tally');
   var src=f.getAttribute('data-tally-src');
   var q=new URLSearchParams(location.search);
-  ['utm_source','utm_content'].forEach(function(k){var v=q.get(k);if(v)src+='&'+k+'='+encodeURIComponent(v.slice(0,80));});
-  if(!q.get('utm_source')&&document.referrer){try{src+='&utm_source='+encodeURIComponent(new URL(document.referrer).hostname);}catch(e){}}
+  // Tally's embed script forwards this page's own ?utm_ params; only add the referrer when there are none.
+  if(!q.get('utm_source')&&document.referrer&&new URL(document.referrer).hostname!==location.hostname){try{src+='&utm_source='+encodeURIComponent(new URL(document.referrer).hostname);}catch(e){}}
   f.setAttribute('data-tally-src',src);
+  var frame=document.getElementById('frame');
+  f.addEventListener('load',function(){if(f.src)frame.classList.add('ready');});
+  setTimeout(function(){frame.classList.add('ready');},12000);
+  var sticky=document.getElementById('sticky'), card=document.getElementById('join');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){sticky.classList.toggle('show',!e[0].isIntersecting);}).observe(card);}
   var s=document.createElement('script');
   s.src='https://tally.so/widgets/embed.js';
   s.onload=function(){if(window.Tally)Tally.loadEmbeds();};
