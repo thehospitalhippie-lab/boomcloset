@@ -1,6 +1,7 @@
 ---
 title: A funeral for your job title: a retirement party twist
-description: Send off a retiring coworker by laying their old job title to rest. Here's how a Mock (ur) Funeral retirement party works in Nashville, with a toast, a roast and a real goodbye.
+description: Send off a retiring coworker by laying their old job title to rest, with a toast, a roast and a real goodbye. How it works in Nashville.
+seo_title: Retirement Party Idea: A Mock Funeral for the Job Title
 date: 2026-11-21
 ---
 

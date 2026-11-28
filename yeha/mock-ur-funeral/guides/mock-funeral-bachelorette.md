@@ -1,6 +1,7 @@
 ---
 title: Saying goodbye to single life, literally: a mock funeral bachelorette
-description: Lay the bride's single life to rest with a toast, a roast and a real goodbye. Here's how a Mock (ur) Funeral bachelorette works in Nashville.
+description: Lay the bride's single life to rest with a toast, a roast and a real goodbye. How a Mock (ur) Funeral bachelorette works in Nashville.
+seo_title: Mock Funeral Bachelorette Party Idea in Nashville
 date: 2026-11-27
 ---
 

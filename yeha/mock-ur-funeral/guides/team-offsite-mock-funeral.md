@@ -1,6 +1,7 @@
 ---
 title: A team offsite activity nobody's done: the mock funeral
-description: Tired of escape rooms and trust falls? Here's how a Mock (ur) Funeral works as a Nashville team offsite activity, with a toast, a roast and a goodbye to the way you used to work.
+description: Tired of escape rooms and trust falls? A Mock (ur) Funeral team offsite in Nashville: a toast, a roast and a goodbye to the way you used to work.
+seo_title: Unique Team Building in Nashville: A Mock Funeral
 date: 2026-11-24
 ---
 

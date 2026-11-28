@@ -7,7 +7,7 @@ Prints "CHECK OK" and exits 0, or lists every problem and exits 1.
 Yeha never pushes when this fails.
 
 Checks each guide source against the Page rules in YEHA.md:
-- front matter has title, description (50-180 chars) and a YYYY-MM-DD date not in the future
+- front matter has title, description (50-155 chars) and a YYYY-MM-DD date not in the future
 - body is 400-800 words
 - says "ceremony, not therapy"
 - links to booking (/mock-ur-funeral/#book) in the built page
@@ -52,8 +52,11 @@ def main():
             if not meta.get(key):
                 problems.append(f"{name}: front matter needs {key}")
         desc = meta.get("description", "")
-        if desc and not 50 <= len(desc) <= 180:
-            problems.append(f"{name}: description is {len(desc)} chars (want 50-180)")
+        st = meta.get("seo_title", "")
+        if st and len(st) > 60:
+            problems.append(f"{name}: seo_title is {len(st)} chars (want 60 or fewer)")
+        if desc and not 50 <= len(desc) <= 155:
+            problems.append(f"{name}: description is {len(desc)} chars (want 50-155)")
         try:
             if dt.date.fromisoformat(meta.get("date", "")) > today:
                 problems.append(f"{name}: date is in the future")

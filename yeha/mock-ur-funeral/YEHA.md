@@ -52,8 +52,11 @@ about the offer. Any outside fact needs a linked source. No medical, legal or gr
 
 ### Guide backlog (take the top one, then delete it from this list)
 
-- what-to-say-at-a-mock-funeral — What to say when it's your turn to toast or roast
-- mock-funeral-vs-celebration-of-life — Mock funeral vs. celebration of life vs. living funeral
+- what-is-a-living-funeral — What is a living funeral? (and how it differs from a celebration of life and a Mock (ur) Funeral). Merges the old "vs. celebration of life" item: same search, one page. seo_title "What Is a Living Funeral? A Nashville Guide" or similar (60 max). Link any outside fact (Dignity Memorial's explainer and WSMV's Oct 2026 "FOMO funeral" story both came up in search; read them before citing). Competitor gap, 2026-11-28.
+- what-to-say-at-a-mock-funeral — What to say when it's your turn to toast or roast. Link to /find-your-words/.
+- mock-funeral-breakup-divorce — A mock funeral for a breakup or divorce: laying the old life to rest (blue ocean: no competitor covers it). Keep it light and respectful; no counseling advice.
+
+Every guide gets an `seo_title` (60 characters max, main search phrase first) and a description of 50–155 characters in front matter. See yeha/SITE-PLAN.md for the site map and competitor notes.
 
 ## Reading sources and getting unstuck (added 2026-11-26)
 

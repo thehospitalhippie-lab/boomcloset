@@ -43,10 +43,10 @@ PAGE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · Golden Soul Circus</title>
+<title>{seo_title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
-<meta property="og:title" content="{title}">
+<meta property="og:title" content="{seo_title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="article">
@@ -84,6 +84,14 @@ def parse(path):
     return meta
 
 
+def seo_title(g):
+    """Search-result title: seo_title from front matter, else the title plus the brand if it fits in 60."""
+    if g.get("seo_title"):
+        return g["seo_title"]
+    full = f"{g['title']} | Golden Soul Circus"
+    return full if len(full) <= 60 else g["title"]
+
+
 def main():
     guides = sorted((parse(p) for p in SRC.glob("*.md")), key=lambda g: g["date"], reverse=True)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -98,7 +106,7 @@ def main():
         d = OUT / g["slug"]
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(PAGE.format(
-            title=html.escape(g["title"]), desc=html.escape(g["description"], quote=True),
+            title=html.escape(g["title"]), seo_title=html.escape(seo_title(g)), desc=html.escape(g["description"], quote=True),
             url=url, css=CSS, body=body))
     cards = "\n".join(
         f'<div class="card"><h2><a href="/mock-ur-funeral/guides/{g["slug"]}/">{html.escape(g["title"])}</a></h2>'
@@ -108,8 +116,8 @@ def main():
                 'hosted by hospice nurses in Nashville.</p>\n' + cards +
                 '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>')
     (OUT / "index.html").write_text(PAGE.format(
-        title="Mock (ur) Funeral ideas &amp; guides",
-        desc="Ideas for living-funeral parties: milestone birthdays, retirements and team events in Nashville.",
+        title="Mock (ur) Funeral ideas &amp; guides", seo_title="Living Funeral Party Ideas | Golden Soul Circus",
+        desc="Mock funeral ideas for milestone birthdays, bachelorettes, retirements and team offsites in Nashville, from the hospice nurses who host them.",
         url=f"{SITE}/mock-ur-funeral/guides/", css=CSS, body=idx_body))
 
     pages = sorted(p for p in ROOT.rglob("index.html")

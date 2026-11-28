@@ -1,6 +1,7 @@
 ---
 title: A mock funeral for your 40th? How a living-funeral birthday party works
-description: Throw a milestone birthday where the guest of honor gets toasted, roasted and says goodbye to their old self. Here's how a Mock (ur) Funeral party works in Nashville.
+description: A milestone birthday where the guest of honor gets toasted, roasted and says goodbye to their old self. How a Mock (ur) Funeral party works.
+seo_title: Living Funeral Birthday Party: A 40th to Remember
 date: 2026-11-19
 ---
 
