@@ -361,7 +361,7 @@ var CATALOG = [
  { id:"directories", name:"Helpful resources", sub:"Free, independent finders we think you'll find useful.", color:"var(--blue)", icon:"compass",
    shelves:[
    { name:"Find it near you", note:"These sites are run independently by one of our founders and are not programs of Golden Soul Circus. The nonprofit receives no money from them; the founder may earn referral income.", items:[
-     { id:"closet-compass", name:"Closet Compass", status:"preview", preview:"61fA3E7amPCHa43FHSrLnJ", site:"closet-compass/", line:"Medical equipment loan closets: borrow or donate wheelchairs, walkers and more. Tennessee first.", facts:["Free"], extra:[["Suggest a closet or a fix","https://tally.so/r/1WkL5W"]] },
+     { id:"closet-compass", name:"Closet Compass", status:"hold", preview:"61fA3E7amPCHa43FHSrLnJ", site:"closet-compass/", line:"Medical equipment loan closets: borrow or donate wheelchairs, walkers and more. Tennessee first.", facts:["Free"], extra:[["Suggest a closet or a fix","https://tally.so/r/1WkL5W"]] },
      { id:"curbwise", name:"Curbwise", status:"preview", publicSite:false, preview:"VMvEnaC26dQJjDrRoUQQ7u", site:"curbwise/", line:"City-by-city guide to getting rid of junk the right way.", facts:["Free"], extra:[["Suggest a fix or a city","https://tally.so/r/vXrlpQ"]] },
      { id:"dumpcheck", name:"DumpCheck", status:"preview", publicSite:false, preview:"XW3bFJU9tccGffv6TcZNX3", site:"dumpcheck/", line:"RV dump stations you can count on.", facts:["Free"], extra:[["Report a station","https://tally.so/r/LDzey1"]] }
    ]}
@@ -385,7 +385,7 @@ var ICONS = {
   compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
   heart:'<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>'
 };
-var STATUS = { open:["st-open","Open now"], book:["st-book","Bookable"], preview:["st-preview","Preview"], soon:["st-soon","Coming soon"] };
+var STATUS = { open:["st-open","Open now"], book:["st-book","Bookable"], preview:["st-preview","Preview"], soon:["st-soon","Coming soon"], hold:["st-preview","Independent resource"] };
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function listUrl(id){ return SETTINGS.emailList + "?interest=" + encodeURIComponent(id || "general") + "&source=catalog"; }
@@ -399,7 +399,7 @@ function ext(url){ return /^https?:/.test(url) && url.indexOf("claude.ai") === -
 function actionsFor(it){
   var out = [], main = linkFor(it.site, it.preview);
   var openLabel = (it.status === "preview" && it.book) ? "Try the preview" : it.status === "book" ? "See details" : it.status === "open" ? "Open it" : "Take a peek";
-  if (main && it.status !== "soon") out.push('<a class="btn '+(it.book?'btn--outline':'btn--primary')+' btn--sm" href="'+esc(main)+'">'+openLabel+'</a>');
+  if (main && it.status !== "soon" && !(it.status === "hold" && SETTINGS.mode === "site")) out.push('<a class="btn '+(it.book?'btn--outline':'btn--primary')+' btn--sm" href="'+esc(main)+'">'+openLabel+'</a>');
   (it.extra || []).forEach(function(x){
     var u = ext(x[1]) ? x[1] : linkFor(x[2], null, x[1]);
     if (u) out.push('<a class="btn btn--outline btn--sm" href="'+esc(u)+'">'+esc(x[0])+'</a>');
@@ -412,6 +412,7 @@ function actionsFor(it){
 }
 function howFor(it){
   var main = linkFor(it.site, it.preview);
+  if (it.status === "hold") return "Run independently by one of our founders, so it isn't linked from this site yet. We'll add the link once our board has reviewed it. Leave your email and we'll write when it's listed.";
   if (it.status === "soon") return "Still in the oven. Get it by email and we'll write when it opens.";
   if (it.status === "preview" && it.book) return "Try the Toast free. Send a request for a Mock (ur) Funeral and we'll send your private link to the full version once it's booked.";
   if (it.status === "preview") return main ? "A preview while we finish it. Join the email list to hear when the full version opens." : "Get it by email and we'll write when it opens.";
@@ -425,7 +426,7 @@ function render(){
     s.items = s.items.filter(function(it){ return it.publicSite !== false; });
     s.items.forEach(function(it){ if ((it.status === "open" || it.status === "preview") && !linkFor(it.site, it.preview)) it.status = "soon"; });
   }); });
-  var RANK = {open:0, book:1, preview:2, soon:3};
+  var RANK = {open:0, book:1, preview:2, hold:2, soon:3};
   CATALOG.forEach(function(c){ c.shelves.forEach(function(s){ s.items = s.items.map(function(it,i){ return [it,i]; }).sort(function(a,b){ return (RANK[a[0].status]-RANK[b[0].status]) || (a[1]-b[1]); }).map(function(x){ return x[0]; }); }); });
   CATALOG.forEach(function(c, ci){
     var n = c.shelves.reduce(function(a,s){ return a + s.items.length; }, 0);
