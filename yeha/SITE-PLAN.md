@@ -22,7 +22,7 @@ Search titles and descriptions: every page's `<title>` is at most 60 characters 
   - `/palliative-pal/` — "online end-of-life caregiver course" → `/palliative-pal/companion/`
   - `/rowd-map/book/` — "hospice nurse speaker"
   - Tools: `/root-breath-atlas/`, `/7-magic-secrets/`
-- **Show up** `/events/` — "Death Cafe Nashville", "grief support group Nashville", "Nashville memorial events". Linked from the home menu (Events tab and footer), a catalog callout and the Mock (ur) Funeral footer. Updated nightly by Yeha (yeha/events/YEHA.md).
+- **Show up** `/events/` — "Death Cafe Nashville", "grief support group Nashville", "Nashville memorial events". Linked from the home menu (Events tab and footer), a catalog callout and the Mock (ur) Funeral footer. Updated nightly by Yeha (yeha/events/YEHA.md). One page with anchored FAQ sections for Death Cafes, grief groups, holiday grief and vigils (FAQPage + Event schema); a type gets its own sub-page only at 4+ current dated listings. Keyword map and leads in yeha/events/YEHA.md.
 - Not for search: `/pal/` (redirect, canonical to /palliative-pal/), `/find-your-words/full-*` (noindex).
 
 ## Who ranks (searches run 2026-11-28)

@@ -70,6 +70,18 @@
       "source_url": "https://www.meetup.com/nashville-mortal-matters",
       "source_title": "Nashville Mortal Matters on Meetup",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "griefshare-nashville",
+      "title": "GriefShare groups at Nashville churches",
+      "host": "Nashville-area churches, through GriefShare",
+      "type": "grief-support",
+      "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
+      "next": "Start dates vary by church; GriefShare's Nashville page lists current and upcoming groups.",
+      "contact": "find.griefshare.org → Nashville, TN",
+      "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
+      "source_title": "GriefShare: groups in Nashville, Tennessee",
+      "checked": "2026-11-28"
     }
   ],
   "annual": [
@@ -86,16 +98,92 @@
       "checked": "2026-11-28"
     },
     {
-      "id": "alive-longest-night",
-      "title": "Longest Night service and holiday grief workshops",
+      "id": "alive-holiday-grief",
+      "title": "Holiday grief events: Hope for the Holidays, Tinsel and Tears, Night of Lights and the Longest Night service",
       "host": "Alive Hospice",
-      "type": "remembrance",
-      "when": "December. Alive's past December calendars list a Longest Night service for people of all faiths near the winter solstice, plus Hope for the Holidays workshops.",
-      "status": "The December 2026 calendar wasn't posted as of Nov 28.",
-      "how_to_show_up": "RSVP first; Alive's events require it.",
-      "source_url": "https://www.alivehospice.org/wp-content/uploads/2022/11/Dec-2022-Community-Calendar.pdf",
-      "source_title": "Alive Hospice: December 2022 community calendar (past example)",
+      "type": "grief-support",
+      "when": "Each November–December. In past years: Hope for the Holidays (a free seminar for anyone grieving this season), Tinsel and Tears (a memory-craft workshop for grieving children and adults at Alive's Grief Center, 1721 Patterson St.), a family-friendly Night of Lights at Alive's Nashville and Murfreesboro residences, and a Longest Night service near the winter solstice for people of all faiths.",
+      "status": "The 2026 dates weren't posted as of Nov 28. RSVP is required for Alive's grief events: 615-963-4732.",
+      "how_to_show_up": "RSVP first. Tinsel and Tears is made for kids and adults together.",
+      "source_url": "https://www.alivehospice.org/wp-content/uploads/2023/11/Dec-2023-Community-Calendar.pdf",
+      "source_title": "Alive Hospice: December 2023 community calendar (past example)",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "griefshare-surviving-holidays",
+      "title": "Surviving the Holidays (GriefShare seminars)",
+      "host": "Nashville-area churches, through GriefShare",
+      "type": "grief-support",
+      "when": "Each November–December, several Nashville churches host a one-time Surviving the Holidays seminar for people grieving a loved one, in person or online. Faith-based.",
+      "status": "Look up this year's sessions on GriefShare's Nashville page; we add each one here once its church posts the date.",
+      "how_to_show_up": "Register through the church's GriefShare listing.",
+      "source_url": "https://griefshare.org/groups/247360",
+      "source_title": "GriefShare: Grace Church of the Nazarene, Surviving the Holidays (past example)",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "vicc-holiday-grief",
+      "title": "Navigating Grief During the Holidays (virtual)",
+      "host": "Vanderbilt-Ingram Cancer Center",
+      "type": "grief-support",
+      "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
+      "status": "The 2026 session wasn't posted as of Nov 28.",
+      "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
+      "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
+      "checked": "2026-11-28"
+    }
+  ],
+  "faq": [
+    {
+      "id": "death-cafe",
+      "q": "Is there a Death Cafe in Nashville?",
+      "a": "Yes. Larkspur Conservation hosts Death Over Donuts, its own monthly Death Cafe, at the Larkspur Library in Nashville, and Nashville Mortal Matters hosts Dying to Discuss conversations, including dinner editions. Older Nashville Death Cafe groups on deathcafe.com have gone quiet; their last listings are from 2022. We add each new date here as soon as the organizer posts it.",
+      "links": [
+        "larkspur-death-over-donuts",
+        "nashville-mortal-matters"
+      ]
+    },
+    {
+      "id": "grief-groups",
+      "q": "Where can I find a free grief support group in Nashville?",
+      "a": "Alive Hospice runs free grief support groups for anyone in the community, in person in Nashville and Murfreesboro and online; RSVP at 615-963-4732. Many churches also host free 13-week GriefShare groups, which are faith-based. Paid therapy groups are a different thing and aren't listed here.",
+      "links": [
+        "alive-grief-support",
+        "griefshare-nashville"
+      ]
+    },
+    {
+      "id": "holiday-grief",
+      "q": "Are there grief events for the holidays in Nashville?",
+      "a": "Yes. Most years Alive Hospice holds Hope for the Holidays, Tinsel and Tears for kids and adults, a Night of Lights and a Longest Night service; churches host GriefShare Surviving the Holidays seminars and Longest Night services; and Vanderbilt-Ingram Cancer Center has held a virtual session for people affected by cancer. Dated ones appear under Coming up.",
+      "links": [
+        "west-end-umc-longest-night-2026",
+        "alive-holiday-grief",
+        "griefshare-surviving-holidays",
+        "vicc-holiday-grief"
+      ]
+    },
+    {
+      "id": "vigils",
+      "q": "Is there a memorial for people who died homeless in Nashville?",
+      "a": "Yes. Open Table Nashville holds an annual Homeless Memorial each December, near Homeless Persons' Memorial Day, where names are read aloud downtown. Come as a neighbor; no filming or promotion unless organizers invite it.",
+      "links": [
+        "open-table-homeless-memorial"
+      ]
+    },
+    {
+      "id": "kids",
+      "q": "Can I bring kids?",
+      "a": "Some events are made for families, like Alive's Tinsel and Tears; others are adults-only conversations. Each card links to the organizer, so ask them before you go.",
+      "links": [
+        "alive-holiday-grief"
+      ]
+    },
+    {
+      "id": "add-event",
+      "q": "How do I get an event listed?",
+      "a": "Send it through our suggestion form. We list public community events only, after we confirm them on the organizer's own page. Private funerals and memorials for one person aren't listed.",
+      "links": []
     }
   ]
 }

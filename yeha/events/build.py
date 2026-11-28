@@ -51,6 +51,9 @@ EXTRA_CSS = """
 .src{font-size:.82rem;color:#555}
 .empty{font-style:italic}
 .norms li{margin:.3rem 0}
+.jump{background:#fff6e6;border:2px dashed #1d2b53;border-radius:14px;padding:.6rem .9rem;margin:1rem 0;font-size:.95rem}
+.faq h3{margin-bottom:.2rem}
+.jump a{color:#1d2b53;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 """
 
 FILTER_JS = """
@@ -125,6 +128,24 @@ def card_series(s, kind):
     return "\n".join(out)
 
 
+def faq_html(data):
+    names = {x["id"]: x["title"] for x in data["events"] + data["series"] + data["annual"]}
+    out = ['<h2 id="questions">Common questions</h2>']
+    for f in data.get("faq", []):
+        links = " · ".join(f'<a href="#{esc(i)}">{esc(names[i])}</a>' for i in f.get("links", []) if i in names)
+        out.append(f'<section class="faq" id="faq-{esc(f["id"])}"><h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p>'
+                   + (f'<p class="src">See: {links}</p>' if links else "") + "</section>")
+    return "\n".join(out)
+
+
+def faq_jsonld(data):
+    if not data.get("faq"):
+        return ""
+    d = {"@context": "https://schema.org", "@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in data["faq"]]}
+    return f'<script type="application/ld+json">{json.dumps(d)}</script>'
+
+
 def jsonld(events):
     items = []
     for e in events:
@@ -186,6 +207,9 @@ def main():
 <h1>Death Cafes, grief groups &amp; memorials in Nashville</h1>
 <p class="lede">Places to talk about death, carry grief together, and remember people, around Nashville and Middle Tennessee. Every listing is checked on the organizer's own page and dated, and past events drop off on their own.</p>
 <p><a class="btn" href="/events/events.ics">Add dated events to your calendar</a> &nbsp; <a href="{esc(form)}">Suggest an event →</a></p>
+<nav class="jump" aria-label="Jump to">
+<p><b>Looking for:</b> <a href="#faq-death-cafe">a Death Cafe</a> · <a href="#faq-grief-groups">a free grief group</a> · <a href="#faq-holiday-grief">holiday grief events</a> · <a href="#faq-vigils">the homeless memorial</a> · <a href="#questions">all questions</a></p>
+</nav>
 {chips}
 <h2>Coming up</h2>
 {dated}
@@ -194,6 +218,7 @@ def main():
 {"".join(card_series(s, "series") for s in data["series"])}
 <h2>Every year, watch for</h2>
 {"".join(card_series(a, "annual") for a in data["annual"])}
+{faq_html(data)}
 <h2>How to show up</h2>
 <ul class="norms">
 <li>Come as a neighbor. At vigils and memorials, no filming, costumes, branding or promotion unless the organizers invite it.</li>
@@ -206,7 +231,7 @@ def main():
     page = _muf.PAGE.format(title=esc("Nashville death-positive & grief events"), seo_title=esc(SEO_TITLE),
                             desc=esc(SEO_DESC), url=f"{SITE}/events/", css=BASE_CSS + EXTRA_CSS, body=body)
     page = page.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
-    page = page.replace("</head>", jsonld(upcoming) + "\n</head>", 1).replace("</body>", FILTER_JS + "</body>", 1)
+    page = page.replace("</head>", jsonld(upcoming) + faq_jsonld(data) + "\n</head>", 1).replace("</body>", FILTER_JS + "</body>", 1)
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(page)
     (OUT / "events.ics").write_text(ics(upcoming))

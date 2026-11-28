@@ -33,6 +33,11 @@ for e in data["events"]:
 for s in data["series"]: common(s, "series", ["id","title","host","type","schedule","next","source_url","source_title","checked"])
 for a in data["annual"]: common(a, "annual", ["id","title","host","type","when","status","source_url","source_title","checked"])
 
+for f in data.get("faq", []):
+    if not f.get("q") or not f.get("a"): problems.append(f"faq {f.get('id')}: needs q and a")
+    for i in f.get("links", []):
+        if i not in ids: problems.append(f"faq {f.get('id')}: links to unknown id {i}")
+
 page = ROOT / "events/index.html"
 if not page.exists(): problems.append("events/index.html missing: run build.py")
 else:

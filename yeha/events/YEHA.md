@@ -30,3 +30,27 @@ Types: death-cafe, grief-support, remembrance, vigil, talk, gsc.
 
 ## Reading sources
 The shell has no internet. Use WebSearch, then WebFetch only a URL that came back as a search result in this run; a typed or copied URL will be refused at night. If a page won't load, move on.
+
+## Search plan (2026-11-28)
+Title "Nashville Death Cafes, Grief Groups & Memorial Events" (53 chars) and the description live in build.py (SEO_TITLE, SEO_DESC); keep them at most 60 and 155 characters if you ever change them.
+
+**Keyword map: one page, with anchored sections, not thin sub-pages.**
+| Cluster | Main search | Also answers | Where on the page |
+|---|---|---|---|
+| Death Cafes | death cafe Nashville | death over dinner Nashville, death conversation group, Death Over Donuts | `#faq-death-cafe`, death-cafe cards |
+| Grief groups | grief support groups Nashville | free grief group Nashville, GriefShare Nashville, Alive Hospice grief support | `#faq-grief-groups`, grief-support cards |
+| Holiday grief | holiday grief events Nashville | Longest Night service Nashville, Blue Christmas Nashville, Surviving the Holidays Nashville, Hope for the Holidays | `#faq-holiday-grief`, remembrance cards |
+| Vigils & memorials | Nashville homeless memorial | Homeless Persons' Memorial Day Nashville, Nashville candlelight vigil | `#faq-vigils`, vigil cards |
+| Talks & workshops | death doula events Nashville | end-of-life workshop Nashville, death book club | talk cards |
+
+A type earns its own sub-page (e.g. `/events/death-cafes/`, `/events/grief-groups/`) only once it has 4+ current dated listings. Until then, keep everything on `/events/` so it doesn't compete with itself. When you add a sub-page, give it its own title, description and FAQ, and link it from the matching FAQ answer.
+
+**Who ranks (Nov 2026) and our edge:** GriefShare's Nashville directory (church groups, faith-based) and Psychology Today (paid therapy groups) own "grief support groups Nashville"; deathcafe.com's Nashville listings are stale (last 2022); Alive Hospice's own posts own holiday grief. Nobody combines them, dated and checked. Keep FAQ answers factual and current; update them when a fact in them changes.
+
+**Leads to verify on the organizer's own page (news and directories are leads only):**
+- Nashville Grief: free peer-led grief groups for LGBTQ adults, in person and online (named in a Nashville Scene story). Find their own site before listing.
+- Nashville Death Cafe (Meetup/Facebook group, last deathcafe.com listing 2022): list only if a new date is posted.
+- GriefShare Surviving the Holidays seminars: check each Nashville church's GriefShare listing each November; add dated ones.
+- Alive Hospice: December calendar (Hope for the Holidays, Tinsel and Tears, Night of Lights, Longest Night), and Culture and Mourning community events.
+- Larkspur Conservation: Death Over Donuts dates; other public Larkspur events.
+- Psychology Today therapy groups are paid clinical services: don't list them.
