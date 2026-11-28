@@ -1,0 +1,101 @@
+{
+  "updated": "2026-11-28",
+  "suggest_form_url": "https://tally.so/r/e5Rzpq",
+  "events": [
+    {
+      "id": "west-end-umc-longest-night-2026",
+      "title": "Service of the Longest Night",
+      "host": "West End United Methodist Church",
+      "type": "remembrance",
+      "start": "2026-12-18T18:30",
+      "end": "",
+      "venue": "Sanctuary, West End United Methodist Church",
+      "address": "2200 West End Avenue, Nashville, TN 37203",
+      "format": "In person",
+      "cost": "Not stated",
+      "summary": "A quiet service for anyone carrying grief, loneliness or struggle through the holidays, with scripture, candles, music and prayer.",
+      "how_to_show_up": "Come as you are. Questions go to Rev. Erin Racine, 615-321-8500, per the church's page.",
+      "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
+      "source_url": "https://westendumc.org/events/service-of-the-longest-night",
+      "source_title": "West End UMC: Service of the Longest Night",
+      "checked": "2026-11-28",
+      "confidence": "official"
+    }
+  ],
+  "series": [
+    {
+      "id": "alive-grief-support",
+      "title": "Grief support groups and holiday grief events",
+      "host": "Alive Hospice",
+      "type": "grief-support",
+      "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
+      "next": "Alive's online calendar showed no December 2026 events yet on Nov 28. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
+      "contact": "615-963-4732 · AliveHospice.org/Calendar",
+      "source_url": "https://www.alivehospice.org/Calendar/",
+      "source_title": "Alive Hospice events calendar",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "larkspur-death-over-donuts",
+      "title": "Death Over Donuts",
+      "host": "Larkspur Conservation",
+      "type": "death-cafe",
+      "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
+      "next": "No date after Nov 12 was posted as of Nov 28.",
+      "contact": "Eventbrite: Larkspur Conservation",
+      "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
+      "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "until-death-last-chapter",
+      "title": "The Last Chapter Book Club",
+      "host": "Until Death Doulas",
+      "type": "talk",
+      "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, at The BookShop, 1043 West Eastland Ave, Nashville. Buy the month's book at The BookShop to join.",
+      "next": "No upcoming date was posted as of Nov 28.",
+      "contact": "Until Death Doulas events page",
+      "source_url": "https://untildeathdoulas1.squarespace.com/events-services",
+      "source_title": "Until Death Doulas: Events & Gatherings",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "nashville-mortal-matters",
+      "title": "Dying to Discuss",
+      "host": "Nashville Mortal Matters (Meetup)",
+      "type": "death-cafe",
+      "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
+      "next": "No upcoming date was posted as of Nov 28.",
+      "contact": "Meetup: Nashville Mortal Matters",
+      "source_url": "https://www.meetup.com/nashville-mortal-matters",
+      "source_title": "Nashville Mortal Matters on Meetup",
+      "checked": "2026-11-28"
+    }
+  ],
+  "annual": [
+    {
+      "id": "open-table-homeless-memorial",
+      "title": "Annual Homeless Memorial",
+      "host": "Open Table Nashville",
+      "type": "vigil",
+      "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
+      "status": "The 2026 date wasn't posted as of Nov 28.",
+      "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
+      "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
+      "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "alive-longest-night",
+      "title": "Longest Night service and holiday grief workshops",
+      "host": "Alive Hospice",
+      "type": "remembrance",
+      "when": "December. Alive's past December calendars list a Longest Night service for people of all faiths near the winter solstice, plus Hope for the Holidays workshops.",
+      "status": "The December 2026 calendar wasn't posted as of Nov 28.",
+      "how_to_show_up": "RSVP first; Alive's events require it.",
+      "source_url": "https://www.alivehospice.org/wp-content/uploads/2022/11/Dec-2022-Community-Calendar.pdf",
+      "source_title": "Alive Hospice: December 2022 community calendar (past example)",
+      "checked": "2026-11-28"
+    }
+  ]
+}

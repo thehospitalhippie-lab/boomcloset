@@ -22,6 +22,7 @@ Search titles and descriptions: every page's `<title>` is at most 60 characters 
   - `/palliative-pal/` — "online end-of-life caregiver course" → `/palliative-pal/companion/`
   - `/rowd-map/book/` — "hospice nurse speaker"
   - Tools: `/root-breath-atlas/`, `/7-magic-secrets/`
+- **Show up** `/events/` — "Death Cafe Nashville", "grief support group Nashville", "Nashville memorial events". Linked from the home menu (Events tab and footer), a catalog callout and the Mock (ur) Funeral footer. Updated nightly by Yeha (yeha/events/YEHA.md).
 - Not for search: `/pal/` (redirect, canonical to /palliative-pal/), `/find-your-words/full-*` (noindex).
 
 ## Who ranks (searches run 2026-11-28)
@@ -50,6 +51,6 @@ Search titles and descriptions: every page's `<title>` is at most 60 characters 
 | Pri | Gap | Who covers it | Value | Content type |
 |---|---|---|---|---|
 | 1 | Tennessee advance directive, step by step | tn.gov, Vanderbilt, BCBST, CaringInfo | High (feeds Say It Once) | Pillar under The Talk; official form and FAQ only, "not legal advice" |
-| 1 | Death-positive events in Nashville (blue ocean: no one keeps a dated calendar) | Scattered meetups and Death Cafe listings | High (community, bookings) | Monthly-updated events page: Death Cafes, Death Over Dinner, our own sessions; each event from its organizer's own page |
+| 1 | Death-positive events in Nashville (blue ocean: no one keeps a dated calendar) | Scattered meetups and Death Cafe listings | High (community, bookings) | Done 2026-11-28: `/events/`, nightly-updated, with an .ics feed, Event schema and a suggestion form |
 | 2 | Online end-of-life caregiver training: what's out there | Pallium LEAP, INELDA, HFA, Alison | Medium (PAL waitlist) | Comparison page with Palliative PAL listed honestly next to free options |
 | 3 | Living funeral for a seriously ill loved one | Dignity Memorial, WaPo, Parkview | High but sensitive | Micaiah decides: touches hospice families, so not for the nightly run |

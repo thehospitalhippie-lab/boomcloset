@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Golden Soul Circus//Nashville events//EN
+X-WR-CALNAME:Nashville death-positive & grief events
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:west-end-umc-longest-night-2026@goldensoulcircus.org
+DTSTAMP:20261128T194357Z
+DTSTART;TZID=America/Chicago:20261218T183000
+DTEND;TZID=America/Chicago:20261218T193000
+SUMMARY:Service of the Longest Night (West End United Methodist Church)
+LOCATION:Sanctuary\, West End United Methodist Church\, 2200 West End Avenue\, Nashville\, TN 37203
+DESCRIPTION:A quiet service for anyone carrying grief\, loneliness or struggle through the holidays\, with scripture\, candles\, music and prayer. Source: https://westendumc.org/events/service-of-the-longest-night
+URL:https://westendumc.org/events/service-of-the-longest-night
+END:VEVENT
+END:VCALENDAR
