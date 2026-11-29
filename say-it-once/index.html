@@ -136,7 +136,7 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
         <div class="loading" aria-hidden="true"><span>Loading the form…</span><i></i><i></i><i></i><i></i></div>
         <iframe id="tally" data-tally-src="https://tally.so/embed/OQGBJA?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Say It Once waitlist"></iframe>
       </div>
-      <p class="fallback">Form not showing? <a href="https://tally.so/r/OQGBJA">Open it here</a>.</p>
+      <p class="fallback">Form not showing? <a id="fallback" href="https://tally.so/r/OQGBJA">Open it here</a>.</p>
     </div>
   </section>
 
@@ -234,6 +234,12 @@ footer p{margin:0 0 8px} footer p:last-child{margin:0}
   // Tally's embed script forwards this page's own ?utm_ params; only add the referrer when there are none.
   if(!q.get('utm_source')&&document.referrer&&new URL(document.referrer).hostname!==location.hostname){try{src+='&utm_source='+encodeURIComponent(new URL(document.referrer).hostname);}catch(e){}}
   f.setAttribute('data-tally-src',src);
+  // Give the 'Open it here' link the same tracking as the embedded form.
+  var fb=document.getElementById('fallback');
+  if(fb){var p=new URLSearchParams();var m=src.match(/[?&]utm_source=([^&]*)/);
+    if(q.get('utm_source'))p.set('utm_source',q.get('utm_source'));else if(m)p.set('utm_source',decodeURIComponent(m[1]));
+    if(q.get('utm_content'))p.set('utm_content',q.get('utm_content'));
+    if(p.toString())fb.href='https://tally.so/r/OQGBJA?'+p.toString();}
   var frame=document.getElementById('frame');
   f.addEventListener('load',function(){if(f.src)frame.classList.add('ready');});
   setTimeout(function(){frame.classList.add('ready');},12000);
