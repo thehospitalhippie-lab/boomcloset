@@ -4,13 +4,33 @@ PRODID:-//Golden Soul Circus//Nashville events//EN
 X-WR-CALNAME:Nashville death-positive & grief events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
+UID:christpres-blue-christmas-2026@goldensoulcircus.org
+DTSTAMP:20261129T155841Z
+DTSTART;TZID=America/Chicago:20261216T183000
+DTEND;TZID=America/Chicago:20261216T193000
+SUMMARY:Blue Christmas Service (Christ Presbyterian Church (Cool Springs campus))
+LOCATION:Christ Presbyterian Church\, Cool Springs campus
+DESCRIPTION:A Blue Christmas service at the church's Cool Springs campus\, a quieter service for people finding the holidays hard. Source: https://christpres.org/christmas/
+URL:https://christpres.org/christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:west-end-umc-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261129T152959Z
+DTSTAMP:20261129T155841Z
 DTSTART;TZID=America/Chicago:20261218T183000
 DTEND;TZID=America/Chicago:20261218T193000
 SUMMARY:Service of the Longest Night (West End United Methodist Church)
 LOCATION:Sanctuary\, West End United Methodist Church\, 2200 West End Avenue\, Nashville\, TN 37203
 DESCRIPTION:A quiet service for anyone carrying grief\, loneliness or struggle through the holidays\, with scripture\, candles\, music and prayer. Source: https://westendumc.org/events/service-of-the-longest-night
 URL:https://westendumc.org/events/service-of-the-longest-night
+END:VEVENT
+BEGIN:VEVENT
+UID:fpc-nashville-longest-night-2026@goldensoulcircus.org
+DTSTAMP:20261129T155841Z
+DTSTART;TZID=America/Chicago:20261220T183000
+DTEND;TZID=America/Chicago:20261220T193000
+SUMMARY:Longest Night Service (First Presbyterian Church Nashville)
+LOCATION:Sanctuary\, First Presbyterian Church Nashville\, 4815 Franklin Pike\, Nashville\, TN 37220
+DESCRIPTION:A quiet service of worship\, prayer and scripture near the longest night of the year\, for anyone carrying darkness into the holidays. Source: https://fpcnashville.org/ministry/advent
+URL:https://fpcnashville.org/ministry/advent
 END:VEVENT
 END:VCALENDAR
