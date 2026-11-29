@@ -17,7 +17,7 @@ Search titles and descriptions: every page's `<title>` is at most 60 characters 
   - `/advocates-act/` — "how to file a hospital complaint in Tennessee"
 - **Pillar: The Talk** `/say-it-once/` — "how to talk about end-of-life wishes"
   - `/rowd-map/` — the four stops at the end of life (take-home map)
-  - Planned: Tennessee advance directive, step by step (official tn.gov form and FAQ only)
+  - `/say-it-once/advance-directive/` — "how to make an advance directive in [state], free": one state a night by Yeha, Tennessee and its neighbors first, official sources only, behind a legal gate (yeha/say-it-once/YEHA.md). Tennessee live 2026-11-29.
 - **Pillar: Learn & book us**
   - `/palliative-pal/` — "online end-of-life caregiver course" → `/palliative-pal/companion/`
   - `/rowd-map/book/` — "hospice nurse speaker"

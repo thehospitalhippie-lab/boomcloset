@@ -1,0 +1,20 @@
+{
+  "_about": "Say It Once state guides. Only Micaiah changes app_url, waitlist_form_id and official_domains for a state already published. See YEHA.md.",
+  "app_url": null,
+  "waitlist_url": "/say-it-once/",
+  "waitlist_form_id": "OQGBJA",
+  "recheck_due_days": 90,
+  "recheck_hard_limit_days": 180,
+  "queue": ["TN", "KY", "GA", "NC", "VA", "AL", "MO", "MS", "AR"],
+  "states": {
+    "TN": {"name": "Tennessee", "slug": "tennessee", "official_domains": ["tn.gov", "tennessee.gov"]},
+    "KY": {"name": "Kentucky", "slug": "kentucky", "official_domains": ["ky.gov"]},
+    "GA": {"name": "Georgia", "slug": "georgia", "official_domains": ["georgia.gov", "ga.gov"]},
+    "NC": {"name": "North Carolina", "slug": "north-carolina", "official_domains": ["nc.gov", "ncleg.gov", "sosnc.gov"]},
+    "VA": {"name": "Virginia", "slug": "virginia", "official_domains": ["virginia.gov"]},
+    "AL": {"name": "Alabama", "slug": "alabama", "official_domains": ["alabama.gov", "alabamapublichealth.gov", "state.al.us"]},
+    "MO": {"name": "Missouri", "slug": "missouri", "official_domains": ["mo.gov"]},
+    "MS": {"name": "Mississippi", "slug": "mississippi", "official_domains": ["ms.gov"]},
+    "AR": {"name": "Arkansas", "slug": "arkansas", "official_domains": ["arkansas.gov", "state.ar.us"]}
+  }
+}

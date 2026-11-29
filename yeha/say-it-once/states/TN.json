@@ -1,0 +1,120 @@
+{
+  "code": "TN",
+  "status": "verified",
+  "form": {
+    "title": "Advance Directive for Health Care (Tennessee)",
+    "url": "https://www.tn.gov/content/dam/tn/hfc/documents/Advance_Directive_for_Health_Care.pdf",
+    "source": "form"
+  },
+  "facts": [
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Any adult who can make their own health care decisions. The state's FAQ says this includes mature or emancipated minors.",
+      "source": "faq"
+    },
+    {
+      "id": "form",
+      "label": "The official form",
+      "text": "Tennessee's two-page Advance Directive for Health Care. It names your health care agent and records your wishes in one form, free to download from the state's website, and it replaces the old living will, advance care plan and medical power of attorney forms.",
+      "source": "form"
+    },
+    {
+      "id": "lawyer",
+      "label": "Do you need a lawyer?",
+      "text": "No. The state says you can make one without a lawyer.",
+      "source": "faq"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "Sign it, and have your signature either witnessed by two competent adults (Block A) or notarized by a notary public (Block B). One or the other, not both.",
+      "source": "form"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "Neither witness can be your agent or your alternate agent. At least one witness must not be related to you by blood, marriage or adoption, and must not stand to inherit any part of your estate.",
+      "source": "form"
+    },
+    {
+      "id": "notary",
+      "label": "Finding a notary",
+      "text": "The state says banks, insurance agents, government offices, hospitals, doctors' offices and automobile associations have a notary or can point you to one.",
+      "source": "faq"
+    },
+    {
+      "id": "agent",
+      "label": "Choosing your agent",
+      "text": "Name one agent and one alternate. The state advises against naming your doctor or someone likely to become your health care provider.",
+      "source": "faq"
+    },
+    {
+      "id": "when",
+      "label": "When it takes effect",
+      "text": "It guides your care when you can no longer make those decisions yourself. On the form, you can also choose to let your agent decide for you even while you still can.",
+      "source": "form"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "A photocopy is legally valid. Give copies to your agent, your alternate, your doctor and your local hospital, and keep the original somewhere safe that people can get to. The state warns that a safe deposit box may not work if no one can open it for you.",
+      "source": "faq"
+    },
+    {
+      "id": "change",
+      "label": "Changing it",
+      "text": "Make a new one. A new advance directive cancels the old one. Tell everyone who has a copy, and collect and destroy the old copies.",
+      "source": "faq"
+    },
+    {
+      "id": "old",
+      "label": "Already have an old living will?",
+      "text": "Living wills and medical powers of attorney made on the older forms before July 1, 2004 are still honored.",
+      "source": "faq"
+    },
+    {
+      "id": "required",
+      "label": "Can anyone make you sign one?",
+      "text": "No. A doctor or provider can't require an advance directive before giving you care.",
+      "source": "faq"
+    },
+    {
+      "id": "post",
+      "label": "Advance directive vs. POST form",
+      "text": "Your advance directive is yours to fill out. A POST (Physician Orders for Scope of Treatment) is a medical order that a health care provider fills out and signs, usually for someone with a serious illness. Ask your care team if a POST fits you.",
+      "source": "health"
+    }
+  ],
+  "not_stated": [
+    "Whether health care workers may serve as witnesses (the official form and FAQ don't say; the app's legal review has this as an open question).",
+    "What a notary charges."
+  ],
+  "sources": {
+    "form": {
+      "title": "Advance Directive for Health Care (official form), Tennessee Health Facilities Commission",
+      "url": "https://www.tn.gov/content/dam/tn/hfc/documents/Advance_Directive_for_Health_Care.pdf",
+      "read": "2026-11-29",
+      "note": "Text read from the official PDF (sha256 81fc44d9358335e9ed56963ce426db80f5acb28bc16417af737e869e739b7183, same file as say-it-once forms/TN/form.pdf)."
+    },
+    "faq": {
+      "title": "Advance Directives for Health Care Decision Making FAQ, Tennessee Health Facilities Commission",
+      "url": "https://www.tennessee.gov/hfc/health-care-decision-making/advanced-directives-for-health-care-decision-making--english-.html",
+      "read": "2026-11-29"
+    },
+    "health": {
+      "title": "Healthcare Decisions, Tennessee Department of Health",
+      "url": "https://www.tn.gov/health/healthyaging/healthcare-decisions.html",
+      "read": "2026-11-29"
+    }
+  },
+  "verified": {
+    "date": "2026-11-29",
+    "by": "Yeha, setup run",
+    "independent_check": {
+      "date": "2026-11-29",
+      "result": "pass",
+      "notes": "Separate agent read the official form PDF (sha256 match), the HFC FAQ and the Health Dept page; all 13 facts PASS. Applied its notes: pre-July 1, 2004 date on old forms; 'when' worded to the form; 'free' tied to the free download."
+    }
+  }
+}
