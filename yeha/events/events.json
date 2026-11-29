@@ -1,189 +1,243 @@
 {
-  "updated": "2026-11-29",
-  "suggest_form_url": "https://tally.so/r/e5Rzpq",
-  "events": [
-    {
-      "id": "west-end-umc-longest-night-2026",
-      "title": "Service of the Longest Night",
-      "host": "West End United Methodist Church",
-      "type": "remembrance",
-      "start": "2026-12-18T18:30",
-      "end": "",
-      "venue": "Sanctuary, West End United Methodist Church",
-      "address": "2200 West End Avenue, Nashville, TN 37203",
-      "format": "In person",
-      "cost": "Not stated",
-      "summary": "A quiet service for anyone carrying grief, loneliness or struggle through the holidays, with scripture, candles, music and prayer.",
-      "how_to_show_up": "Come as you are. Questions go to Rev. Erin Racine, 615-321-8500, per the church's page.",
-      "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
-      "source_url": "https://westendumc.org/events/service-of-the-longest-night",
-      "source_title": "West End UMC: Service of the Longest Night",
-      "checked": "2026-11-29",
-      "confidence": "official"
-    }
-  ],
-  "series": [
-    {
-      "id": "alive-grief-support",
-      "title": "Grief support groups and holiday grief events",
-      "host": "Alive Hospice",
-      "type": "grief-support",
-      "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
-      "next": "Alive's online calendar showed no December 2026 events yet on Nov 28. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
-      "contact": "615-963-4732 · AliveHospice.org/Calendar",
-      "source_url": "https://www.alivehospice.org/Calendar/",
-      "source_title": "Alive Hospice events calendar",
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "larkspur-death-over-donuts",
-      "title": "Death Over Donuts",
-      "host": "Larkspur Conservation",
-      "type": "death-cafe",
-      "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-      "next": "No date after Nov 12 was posted as of Nov 29.",
-      "contact": "Eventbrite: Larkspur Conservation",
-      "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
-      "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
-      "checked": "2026-11-29"
-    },
-    {
-      "id": "until-death-last-chapter",
-      "title": "The Last Chapter Book Club",
-      "host": "Until Death Doulas",
-      "type": "talk",
-      "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, at The BookShop, 1043 West Eastland Ave, Nashville. Buy the month's book at The BookShop to join.",
-      "next": "No upcoming date was posted as of Nov 28.",
-      "contact": "Until Death Doulas events page",
-      "source_url": "https://untildeathdoulas1.squarespace.com/events-services",
-      "source_title": "Until Death Doulas: Events & Gatherings",
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "nashville-mortal-matters",
-      "title": "Dying to Discuss",
-      "host": "Nashville Mortal Matters (Meetup)",
-      "type": "death-cafe",
-      "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
-      "next": "No upcoming date was posted as of Nov 28.",
-      "contact": "Meetup: Nashville Mortal Matters",
-      "source_url": "https://www.meetup.com/nashville-mortal-matters",
-      "source_title": "Nashville Mortal Matters on Meetup",
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "griefshare-nashville",
-      "title": "GriefShare groups at Nashville churches",
-      "host": "Nashville-area churches, through GriefShare",
-      "type": "grief-support",
-      "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
-      "next": "Start dates vary by church; GriefShare's Nashville page lists current and upcoming groups.",
-      "contact": "find.griefshare.org → Nashville, TN",
-      "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
-      "source_title": "GriefShare: groups in Nashville, Tennessee",
-      "checked": "2026-11-29"
-    }
-  ],
-  "annual": [
-    {
-      "id": "open-table-homeless-memorial",
-      "title": "Annual Homeless Memorial",
-      "host": "Open Table Nashville",
-      "type": "vigil",
-      "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-      "status": "The 2026 date wasn't posted as of Nov 28.",
-      "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
-      "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
-      "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "alive-holiday-grief",
-      "title": "Holiday grief events: Hope for the Holidays, Tinsel and Tears, Night of Lights and the Longest Night service",
-      "host": "Alive Hospice",
-      "type": "grief-support",
-      "when": "Each November–December. In past years: Hope for the Holidays (a free seminar for anyone grieving this season), Tinsel and Tears (a memory-craft workshop for grieving children and adults at Alive's Grief Center, 1721 Patterson St.), a family-friendly Night of Lights at Alive's Nashville and Murfreesboro residences, and a Longest Night service near the winter solstice for people of all faiths.",
-      "status": "The 2026 dates weren't posted as of Nov 28. RSVP is required for Alive's grief events: 615-963-4732.",
-      "how_to_show_up": "RSVP first. Tinsel and Tears is made for kids and adults together.",
-      "source_url": "https://www.alivehospice.org/wp-content/uploads/2023/11/Dec-2023-Community-Calendar.pdf",
-      "source_title": "Alive Hospice: December 2023 community calendar (past example)",
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "griefshare-surviving-holidays",
-      "title": "Surviving the Holidays (GriefShare seminars)",
-      "host": "Nashville-area churches, through GriefShare",
-      "type": "grief-support",
-      "when": "Each November–December, several Nashville churches host a one-time Surviving the Holidays seminar for people grieving a loved one, in person or online. Faith-based.",
-      "status": "Look up this year's sessions on GriefShare's Nashville page; we add each one here once its church posts the date.",
-      "how_to_show_up": "Register through the church's GriefShare listing.",
-      "source_url": "https://griefshare.org/groups/247360",
-      "source_title": "GriefShare: Grace Church of the Nazarene, Surviving the Holidays (past example)",
-      "checked": "2026-11-28"
-    },
-    {
-      "id": "vicc-holiday-grief",
-      "title": "Navigating Grief During the Holidays (virtual)",
-      "host": "Vanderbilt-Ingram Cancer Center",
-      "type": "grief-support",
-      "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-      "status": "The 2026 session wasn't posted as of Nov 28.",
-      "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
-      "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-      "checked": "2026-11-28"
-    }
-  ],
-  "faq": [
-    {
-      "id": "death-cafe",
-      "q": "Is there a Death Cafe in Nashville?",
-      "a": "Yes. Larkspur Conservation hosts Death Over Donuts, its own monthly Death Cafe, at the Larkspur Library in Nashville, and Nashville Mortal Matters hosts Dying to Discuss conversations, including dinner editions. Older Nashville Death Cafe groups on deathcafe.com have gone quiet; their last listings are from 2022. We add each new date here as soon as the organizer posts it.",
-      "links": [
-        "larkspur-death-over-donuts",
-        "nashville-mortal-matters"
-      ]
-    },
-    {
-      "id": "grief-groups",
-      "q": "Where can I find a free grief support group in Nashville?",
-      "a": "Alive Hospice runs free grief support groups for anyone in the community, in person in Nashville and Murfreesboro and online; RSVP at 615-963-4732. Many churches also host free 13-week GriefShare groups, which are faith-based. Paid therapy groups are a different thing and aren't listed here.",
-      "links": [
-        "alive-grief-support",
-        "griefshare-nashville"
-      ]
-    },
-    {
-      "id": "holiday-grief",
-      "q": "Are there grief events for the holidays in Nashville?",
-      "a": "Yes. Most years Alive Hospice holds Hope for the Holidays, Tinsel and Tears for kids and adults, a Night of Lights and a Longest Night service; churches host GriefShare Surviving the Holidays seminars and Longest Night services; and Vanderbilt-Ingram Cancer Center has held a virtual session for people affected by cancer. Dated ones appear under Coming up.",
-      "links": [
-        "west-end-umc-longest-night-2026",
-        "alive-holiday-grief",
-        "griefshare-surviving-holidays",
-        "vicc-holiday-grief"
-      ]
-    },
-    {
-      "id": "vigils",
-      "q": "Is there a memorial for people who died homeless in Nashville?",
-      "a": "Yes. Open Table Nashville holds an annual Homeless Memorial each December, near Homeless Persons' Memorial Day, where names are read aloud downtown. Come as a neighbor; no filming or promotion unless organizers invite it.",
-      "links": [
-        "open-table-homeless-memorial"
-      ]
-    },
-    {
-      "id": "kids",
-      "q": "Can I bring kids?",
-      "a": "Some events are made for families, like Alive's Tinsel and Tears; others are adults-only conversations. Each card links to the organizer, so ask them before you go.",
-      "links": [
-        "alive-holiday-grief"
-      ]
-    },
-    {
-      "id": "add-event",
-      "q": "How do I get an event listed?",
-      "a": "Send it through our suggestion form. We list public community events only, after we confirm them on the organizer's own page. Private funerals and memorials for one person aren't listed.",
-      "links": []
-    }
-  ]
+ "updated": "2026-11-29",
+ "suggest_form_url": "https://tally.so/r/e5Rzpq",
+ "events": [
+  {
+   "id": "west-end-umc-longest-night-2026",
+   "title": "Service of the Longest Night",
+   "host": "West End United Methodist Church",
+   "type": "remembrance",
+   "start": "2026-12-18T18:30",
+   "end": "",
+   "venue": "Sanctuary, West End United Methodist Church",
+   "address": "2200 West End Avenue, Nashville, TN 37203",
+   "format": "In person",
+   "cost": "Not stated",
+   "summary": "A quiet service for anyone carrying grief, loneliness or struggle through the holidays, with scripture, candles, music and prayer.",
+   "how_to_show_up": "Come as you are. Questions go to Rev. Erin Racine, 615-321-8500, per the church's page.",
+   "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
+   "source_url": "https://westendumc.org/events/service-of-the-longest-night",
+   "source_title": "West End UMC: Service of the Longest Night",
+   "checked": "2026-11-29",
+   "confidence": "official"
+  },
+  {
+   "id": "christpres-blue-christmas-2026",
+   "title": "Blue Christmas Service",
+   "host": "Christ Presbyterian Church (Cool Springs campus)",
+   "type": "remembrance",
+   "start": "2026-12-16T18:30",
+   "end": "",
+   "venue": "Christ Presbyterian Church, Cool Springs campus",
+   "address": "",
+   "format": "In person",
+   "cost": "Not stated",
+   "summary": "A Blue Christmas service at the church's Cool Springs campus, a quieter service for people finding the holidays hard.",
+   "how_to_show_up": "Check the church's locations page for the Cool Springs address before you go.",
+   "caveat": "The church's page lists \"Wednesday, Dec. 16\" without a description; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
+   "source_url": "https://christpres.org/christmas/",
+   "source_title": "Christ Presbyterian Church: Christmas services",
+   "checked": "2026-11-29",
+   "confidence": "official"
+  },
+  {
+   "id": "fpc-nashville-longest-night-2026",
+   "title": "Longest Night Service",
+   "host": "First Presbyterian Church Nashville",
+   "type": "remembrance",
+   "start": "2026-12-20T18:30",
+   "end": "",
+   "venue": "Sanctuary, First Presbyterian Church Nashville",
+   "address": "4815 Franklin Pike, Nashville, TN 37220",
+   "format": "In person",
+   "cost": "Not stated",
+   "summary": "A quiet service of worship, prayer and scripture near the longest night of the year, for anyone carrying darkness into the holidays.",
+   "how_to_show_up": "Come as you are; it's a quiet service in the sanctuary.",
+   "caveat": "The church's Advent page lists \"Sunday, Dec. 20\"; Dec. 20 falls on a Sunday in 2026. Confirm with the church before you go.",
+   "source_url": "https://fpcnashville.org/ministry/advent",
+   "source_title": "First Presbyterian Church Nashville: Advent",
+   "checked": "2026-11-29",
+   "confidence": "official"
+  }
+ ],
+ "series": [
+  {
+   "id": "alive-grief-support",
+   "title": "Grief support groups and holiday grief events",
+   "host": "Alive Hospice",
+   "type": "grief-support",
+   "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
+   "next": "Alive's online calendar showed no December 2026 events yet on Nov 28. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
+   "contact": "615-963-4732 · AliveHospice.org/Calendar",
+   "source_url": "https://www.alivehospice.org/Calendar/",
+   "source_title": "Alive Hospice events calendar",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "larkspur-death-over-donuts",
+   "title": "Death Over Donuts",
+   "host": "Larkspur Conservation",
+   "type": "death-cafe",
+   "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
+   "next": "No date after Nov 12 was posted as of Nov 29.",
+   "contact": "Eventbrite: Larkspur Conservation",
+   "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
+   "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "until-death-last-chapter",
+   "title": "The Last Chapter Book Club",
+   "host": "Until Death Doulas",
+   "type": "talk",
+   "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, at The BookShop, 1043 West Eastland Ave, Nashville. Buy the month's book at The BookShop to join.",
+   "next": "No upcoming date was posted as of Nov 28.",
+   "contact": "Until Death Doulas events page",
+   "source_url": "https://untildeathdoulas1.squarespace.com/events-services",
+   "source_title": "Until Death Doulas: Events & Gatherings",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "nashville-mortal-matters",
+   "title": "Dying to Discuss",
+   "host": "Nashville Mortal Matters (Meetup)",
+   "type": "death-cafe",
+   "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
+   "next": "No upcoming date was posted as of Nov 28.",
+   "contact": "Meetup: Nashville Mortal Matters",
+   "source_url": "https://www.meetup.com/nashville-mortal-matters",
+   "source_title": "Nashville Mortal Matters on Meetup",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "griefshare-nashville",
+   "title": "GriefShare groups at Nashville churches",
+   "host": "Nashville-area churches, through GriefShare",
+   "type": "grief-support",
+   "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
+   "next": "Start dates vary by church; GriefShare's Nashville page lists current and upcoming groups.",
+   "contact": "find.griefshare.org → Nashville, TN",
+   "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
+   "source_title": "GriefShare: groups in Nashville, Tennessee",
+   "checked": "2026-11-29"
+  }
+ ],
+ "annual": [
+  {
+   "id": "mnpd-season-to-remember",
+   "title": "Season to Remember (homicide victims' memorial)",
+   "host": "Metro Nashville Police Department Family Intervention Program, with the District Attorney's Office and partners",
+   "type": "vigil",
+   "when": "Each December, an evening ceremony in Centennial Park where families who lost someone to homicide hang ornaments on an evergreen tree; Hanukkah and Kwanzaa candles are lit too. Last year (2025) it was Thursday, Dec. 11 at 5:45 p.m.",
+   "status": "Fox 17 reported on Nov 18 that the 32nd ceremony is Tuesday, Dec. 1, 2026, 5:45 p.m., in Centennial Park. MNPD hadn't posted it on its own page as of Nov 29, so confirm before you go.",
+   "how_to_show_up": "Come as a neighbor and stand with the families. No filming, costumes, branding or promotion unless the organizers invite it. It's outdoors after dark; dress warmly.",
+   "source_url": "https://www.nashville.gov/departments/police/news/annual-season-remember-ceremony-set-december-11-ornament-making-gathering-families-thursday",
+   "source_title": "MNPD: Annual Season to Remember ceremony (2025 announcement)",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "open-table-homeless-memorial",
+   "title": "Annual Homeless Memorial",
+   "host": "Open Table Nashville",
+   "type": "vigil",
+   "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
+   "status": "The 2026 date wasn't posted as of Nov 28.",
+   "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
+   "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
+   "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "alive-holiday-grief",
+   "title": "Holiday grief events: Hope for the Holidays, Tinsel and Tears, Night of Lights and the Longest Night service",
+   "host": "Alive Hospice",
+   "type": "grief-support",
+   "when": "Each November–December. In past years: Hope for the Holidays (a free seminar for anyone grieving this season), Tinsel and Tears (a memory-craft workshop for grieving children and adults at Alive's Grief Center, 1721 Patterson St.), a family-friendly Night of Lights at Alive's Nashville and Murfreesboro residences, and a Longest Night service near the winter solstice for people of all faiths.",
+   "status": "The 2026 dates weren't posted as of Nov 28. RSVP is required for Alive's grief events: 615-963-4732.",
+   "how_to_show_up": "RSVP first. Tinsel and Tears is made for kids and adults together.",
+   "source_url": "https://www.alivehospice.org/wp-content/uploads/2023/11/Dec-2023-Community-Calendar.pdf",
+   "source_title": "Alive Hospice: December 2023 community calendar (past example)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "griefshare-surviving-holidays",
+   "title": "Surviving the Holidays (GriefShare seminars)",
+   "host": "Nashville-area churches, through GriefShare",
+   "type": "grief-support",
+   "when": "Each November–December, several Nashville churches host a one-time Surviving the Holidays seminar for people grieving a loved one, in person or online. Faith-based.",
+   "status": "Look up this year's sessions on GriefShare's Nashville page; we add each one here once its church posts the date.",
+   "how_to_show_up": "Register through the church's GriefShare listing.",
+   "source_url": "https://griefshare.org/groups/247360",
+   "source_title": "GriefShare: Grace Church of the Nazarene, Surviving the Holidays (past example)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "vicc-holiday-grief",
+   "title": "Navigating Grief During the Holidays (virtual)",
+   "host": "Vanderbilt-Ingram Cancer Center",
+   "type": "grief-support",
+   "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
+   "status": "The 2026 session wasn't posted as of Nov 28.",
+   "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
+   "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
+   "checked": "2026-11-28"
+  }
+ ],
+ "faq": [
+  {
+   "id": "death-cafe",
+   "q": "Is there a Death Cafe in Nashville?",
+   "a": "Yes. Larkspur Conservation hosts Death Over Donuts, its own monthly Death Cafe, at the Larkspur Library in Nashville, and Nashville Mortal Matters hosts Dying to Discuss conversations, including dinner editions. Older Nashville Death Cafe groups on deathcafe.com have gone quiet; their last listings are from 2022. We add each new date here as soon as the organizer posts it.",
+   "links": [
+    "larkspur-death-over-donuts",
+    "nashville-mortal-matters"
+   ]
+  },
+  {
+   "id": "grief-groups",
+   "q": "Where can I find a free grief support group in Nashville?",
+   "a": "Alive Hospice runs free grief support groups for anyone in the community, in person in Nashville and Murfreesboro and online; RSVP at 615-963-4732. Many churches also host free 13-week GriefShare groups, which are faith-based. Paid therapy groups are a different thing and aren't listed here.",
+   "links": [
+    "alive-grief-support",
+    "griefshare-nashville"
+   ]
+  },
+  {
+   "id": "holiday-grief",
+   "q": "Are there grief events for the holidays in Nashville?",
+   "a": "Yes. Most years Alive Hospice holds Hope for the Holidays, Tinsel and Tears for kids and adults, a Night of Lights and a Longest Night service; churches host GriefShare Surviving the Holidays seminars and Longest Night services; and Vanderbilt-Ingram Cancer Center has held a virtual session for people affected by cancer. Dated ones appear under Coming up.",
+   "links": [
+    "west-end-umc-longest-night-2026",
+    "christpres-blue-christmas-2026",
+    "fpc-nashville-longest-night-2026",
+    "west-end-umc-longest-night-2026",
+    "alive-holiday-grief",
+    "griefshare-surviving-holidays",
+    "vicc-holiday-grief"
+   ]
+  },
+  {
+   "id": "vigils",
+   "q": "Are there vigils and memorials in Nashville in December?",
+   "a": "Yes. Each December the Metro Nashville Police Department's Family Intervention Program holds Season to Remember in Centennial Park for families who lost someone to homicide, and Open Table Nashville holds an annual Homeless Memorial near Homeless Persons' Memorial Day, where names are read aloud downtown. Come as a neighbor; no filming or promotion unless organizers invite it.",
+   "links": [
+    "mnpd-season-to-remember",
+    "open-table-homeless-memorial"
+   ]
+  },
+  {
+   "id": "kids",
+   "q": "Can I bring kids?",
+   "a": "Some events are made for families, like Alive's Tinsel and Tears; others are adults-only conversations. Each card links to the organizer, so ask them before you go.",
+   "links": [
+    "alive-holiday-grief"
+   ]
+  },
+  {
+   "id": "add-event",
+   "q": "How do I get an event listed?",
+   "a": "Send it through our suggestion form. We list public community events only, after we confirm them on the organizer's own page. Private funerals and memorials for one person aren't listed.",
+   "links": []
+  }
+ ]
 }
