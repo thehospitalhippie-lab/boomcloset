@@ -37,36 +37,93 @@ _spec.loader.exec_module(_muf)
 BASE_CSS = _muf.CSS
 
 EXTRA_CSS = """
+:root{--card:#fff;--ink-btn:#16233B;--chip-bg:#fff6e6;--chip-on:#1d2b53;--chip-on-text:#fff;--note:#fff6e6;--note-edge:#e8b23a;
+--accent:#1d2b53;--tag:#0f7f7f;--border:#16233B;--today:#F5B700;--cell:#fff;--cell-out:rgba(22,35,59,.04)}
+@media (prefers-color-scheme:dark){:root{--card:#18263D;--chip-bg:#1f3050;--chip-on:#F5B700;--chip-on-text:#16233B;--note:#2a2a1c;--note-edge:#F5B700;
+--accent:#9cc7ff;--tag:#1aa6a6;--border:rgba(234,251,239,.35);--cell:#18263D;--cell-out:rgba(234,251,239,.03)}}
 .lede{font-size:1.1rem}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
-.chip{font:600 .8rem/1 'Work Sans',sans-serif;padding:.45rem .7rem;border:2px solid #1a1a1a;border-radius:999px;background:#fff6e6;cursor:pointer}
-.chip[aria-pressed=true]{background:#1d2b53;color:#fff}
+.chip{font:600 .8rem/1 'Work Sans',sans-serif;padding:.5rem .75rem;border:2px solid var(--border);border-radius:999px;background:var(--chip-bg);color:var(--text);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--chip-on);color:var(--chip-on-text);border-color:var(--chip-on)}
 .month{margin-top:2rem}
-.ev{border:2px solid #1a1a1a;border-radius:18px;padding:1rem 1.1rem;margin:1rem 0;background:#fff}
+.ev{border:2px solid var(--border);border-radius:18px;padding:1rem 1.1rem;margin:1rem 0;background:var(--card);color:var(--text)}
 .ev h3{margin:.2rem 0 .3rem}
-.when{font:500 .85rem/1.3 'IBM Plex Mono',monospace;color:#1d2b53}
-.tag{display:inline-block;font:600 .72rem/1 'Work Sans',sans-serif;text-transform:uppercase;letter-spacing:.04em;background:#1aa6a6;color:#fff;border-radius:6px;padding:.3rem .45rem}
+.when{font:500 .85rem/1.3 'IBM Plex Mono',monospace;color:var(--accent)}
+.tag{display:inline-block;font:600 .72rem/1 'Work Sans',sans-serif;text-transform:uppercase;letter-spacing:.04em;background:var(--tag);color:#fff;border-radius:6px;padding:.3rem .45rem}
 .meta{font-size:.92rem;margin:.4rem 0}
-.caveat{font-size:.88rem;background:#fff6e6;border-left:4px solid #e8b23a;padding:.4rem .6rem}
-.src{font-size:.82rem;color:#555}
+.caveat{font-size:.88rem;background:var(--note);color:var(--text);border-left:4px solid var(--note-edge);padding:.4rem .6rem}
+.src{font-size:.82rem;color:var(--soft)}
+.src a,.ev a{color:var(--accent)}
 .empty{font-style:italic}
 .norms li{margin:.3rem 0}
-.jump{background:#fff6e6;border:2px dashed #1d2b53;border-radius:14px;padding:.6rem .9rem;margin:1rem 0;font-size:.95rem}
+.jump{background:var(--note);border:2px dashed var(--accent);border-radius:14px;padding:.6rem .9rem;margin:1rem 0;font-size:.95rem;display:block}
 .faq h3{margin-bottom:.2rem}
-.jump a{color:#1d2b53;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.jump a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.views{display:inline-flex;border:2px solid var(--border);border-radius:999px;overflow:hidden;margin:.4rem 0 0}
+.views button{font:600 .9rem/1 'Work Sans',sans-serif;padding:.6rem 1.1rem;border:0;background:var(--chip-bg);color:var(--text);cursor:pointer}
+.views button[aria-pressed=true]{background:var(--chip-on);color:var(--chip-on-text)}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin:1.2rem 0 .6rem}
+.cal-head h3{margin:0;font-family:'Fraunces',Georgia,serif;font-size:1.3rem}
+.cal-nav{font:700 1.1rem/1 'Work Sans',sans-serif;width:44px;height:44px;border-radius:50%;border:2px solid var(--border);background:var(--card);color:var(--text);cursor:pointer}
+.cal-nav:disabled{opacity:.3;cursor:default}
+.cal{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed}
+.cal th{font:500 .72rem 'IBM Plex Mono',monospace;text-transform:uppercase;color:var(--soft);padding:.2rem 0}
+.cal td{vertical-align:top;background:var(--cell);border:1px solid var(--line);border-radius:8px;height:5.2rem;padding:.25rem .3rem;font-size:.78rem;overflow:hidden}
+.cal td.out{background:var(--cell-out);border-color:transparent}
+.cal td.past .d{opacity:.45}
+.cal .d{display:block;font:500 .78rem 'IBM Plex Mono',monospace;color:var(--soft)}
+.cal td.today{outline:3px solid var(--today);outline-offset:-3px}
+.cal td.today .d{color:var(--text);font-weight:700}
+.cal a.ce{display:block;margin-top:.2rem;padding:.15rem .3rem;border-radius:5px;background:var(--tag);color:#fff;text-decoration:none;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cal a.ce b{display:block;font-weight:700}
+.agenda{list-style:none;padding:0;margin:.8rem 0}
+.agenda li{display:flex;gap:.8rem;align-items:baseline;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.agenda .ad{font:500 .85rem 'IBM Plex Mono',monospace;color:var(--accent);min-width:5.5rem}
+.agenda a{color:var(--text);font-weight:600}
+.cal-note{font-size:.88rem;color:var(--soft)}
+@media (max-width:560px){.cal td{height:3.2rem;padding:.2rem}.cal a.ce{font-size:0;display:block;height:8px;width:8px;padding:0;border-radius:50%;margin:.25rem auto 0}}
+[hidden]{display:none!important}
 """
 
 FILTER_JS = """
 <script>
 (function(){
-  var chips=document.querySelectorAll('.chip');
-  chips.forEach(function(c){c.addEventListener('click',function(){
-    var t=c.getAttribute('data-type');
-    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
-    document.querySelectorAll('[data-type-card]').forEach(function(card){
-      card.hidden = !(t==='all' || card.getAttribute('data-type-card')===t);
+  var chips=document.querySelectorAll('.chip'), cur='all';
+  function apply(){
+    document.querySelectorAll('[data-type-card]').forEach(function(el){
+      el.hidden = !(cur==='all' || el.getAttribute('data-type-card')===cur);
     });
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    cur=c.getAttribute('data-type');
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+    apply();
   });});
+  // List / Month toggle
+  var vb=document.querySelectorAll('.views button'), list=document.getElementById('list-view'), cal=document.getElementById('month-view');
+  function show(v){
+    vb.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-view')===v?'true':'false')});
+    list.hidden = v!=='list'; cal.hidden = v!=='month';
+    try{localStorage.setItem('gsc-events-view',v)}catch(e){}
+  }
+  vb.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-view'))})});
+  // Month paging
+  var months=[].slice.call(document.querySelectorAll('.cal-month')), i=0;
+  function page(n){
+    i=Math.max(0,Math.min(months.length-1,n));
+    months.forEach(function(m,k){m.hidden=k!==i});
+    document.querySelectorAll('.cal-prev').forEach(function(b){b.disabled=i===0});
+    document.querySelectorAll('.cal-next').forEach(function(b){b.disabled=i===months.length-1});
+  }
+  document.querySelectorAll('.cal-prev').forEach(function(b){b.addEventListener('click',function(){page(i-1)})});
+  document.querySelectorAll('.cal-next').forEach(function(b){b.addEventListener('click',function(){page(i+1)})});
+  if(months.length){var f=months.findIndex(function(m){return m.querySelector('.ce')}); page(f<0?0:f);}
+  // Event links in the calendar open the full card in the list
+  document.querySelectorAll('#month-view a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){
+    show('list'); cur='all'; chips.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-type')==='all'?'true':'false')}); apply();
+  });});
+  var saved=null; try{saved=localStorage.getItem('gsc-events-view')}catch(e){}
+  show(saved==='month'?'month':'list');
 })();
 </script>
 """
@@ -91,6 +148,53 @@ def fmt_when(e):
 
 def esc(s):
     return html.escape(s or "", quote=True)
+
+
+def short_time(e):
+    return parse_start(e["start"]).strftime("%-I:%M%p").replace(":00", "").lower()
+
+
+def month_view(upcoming, t):
+    """Server-rendered month grids, from this month through the last month with a dated event.
+    Without JavaScript every month shows, stacked; with it, one month at a time."""
+    last = max([parse_start(e["start"]).date() for e in upcoming], default=t)
+    ym, end = (t.year, t.month), (last.year, last.month)
+    by_day = {}
+    for e in upcoming:
+        by_day.setdefault(parse_start(e["start"]).date(), []).append(e)
+    out = []
+    while ym <= end:
+        y, m = ym
+        first = dt.date(y, m, 1)
+        nxt = dt.date(y + (m == 12), m % 12 + 1, 1)
+        label = first.strftime("%B %Y")
+        rows, day = [], first - dt.timedelta(days=(first.weekday() + 1) % 7)  # weeks start Sunday
+        while day < nxt:
+            cells = []
+            for _ in range(7):
+                cls = []
+                if day.month != m: cls.append("out")
+                elif day < t: cls.append("past")
+                if day == t and day.month == m: cls.append("today")
+                evs = "".join(f'<a class="ce" data-type-card="{esc(e["type"])}" href="#{esc(e["id"])}" title="{esc(e["title"])}, {esc(short_time(e))}">'
+                              f'<b>{esc(short_time(e))}</b>{esc(e["title"])}</a>' for e in by_day.get(day, []) if day.month == m)
+                aria = f' aria-label="{day.strftime("%B %-d")}' + (f', {len(by_day[day])} event(s)' if day in by_day and day.month == m else "") + '"'
+                cells.append(f'<td class="{" ".join(cls)}"{aria}><span class="d">{day.day if day.month == m else ""}</span>{evs}</td>')
+                day += dt.timedelta(days=1)
+            rows.append("<tr>" + "".join(cells) + "</tr>")
+        month_evs = sorted((e for e in upcoming if parse_start(e["start"]).date().replace(day=1) == first), key=lambda e: e["start"])
+        agenda = ("<ul class=\"agenda\">" + "".join(
+            f'<li data-type-card="{esc(e["type"])}"><span class="ad">{esc(parse_start(e["start"]).strftime("%a %b %-d"))}<br>{esc(short_time(e))}</span>'
+            f'<span><a href="#{esc(e["id"])}">{esc(e["title"])}</a><br><span class="src">{esc(e["host"])}</span></span></li>' for e in month_evs) + "</ul>"
+            if month_evs else '<p class="empty">No dated events confirmed this month yet.</p>')
+        out.append(f'<section class="cal-month" aria-label="{esc(label)}">'
+                   f'<div class="cal-head"><button class="cal-nav cal-prev" type="button" aria-label="Previous month">&larr;</button>'
+                   f'<h3>{esc(label)}</h3><button class="cal-nav cal-next" type="button" aria-label="Next month">&rarr;</button></div>'
+                   '<table class="cal"><thead><tr>' + "".join(f'<th scope="col"><abbr title="{d}">{d[:3]}</abbr></th>' for d in
+                   ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]) + '</tr></thead><tbody>'
+                   + "".join(rows) + f'</tbody></table>{agenda}</section>')
+        ym = (y + (m == 12), m % 12 + 1)
+    return "\n".join(out)
 
 
 def card_event(e):
@@ -211,6 +315,13 @@ def main():
 <p><b>Looking for:</b> <a href="#faq-death-cafe">a Death Cafe</a> · <a href="#faq-grief-groups">a free grief group</a> · <a href="#faq-holiday-grief">holiday grief events</a> · <a href="#faq-vigils">the homeless memorial</a> · <a href="#questions">all questions</a></p>
 </nav>
 {chips}
+<div class="views" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="month" aria-pressed="false">Month</button></div>
+<div id="month-view">
+<h2>Month view</h2>
+{month_view(upcoming, t)}
+<p class="cal-note">Only events with a confirmed date are on the calendar. Groups that meet regularly, and yearly events whose dates aren't posted yet, are in the list view.</p>
+</div>
+<div id="list-view">
 <h2>Coming up</h2>
 {dated}
 <h2>Regular gatherings</h2>
@@ -218,6 +329,7 @@ def main():
 {"".join(card_series(s, "series") for s in data["series"])}
 <h2>Every year, watch for</h2>
 {"".join(card_series(a, "annual") for a in data["annual"])}
+</div>
 {faq_html(data)}
 <h2>How to show up</h2>
 <ul class="norms">
