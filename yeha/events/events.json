@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "suggest_form_url": "https://tally.so/r/e5Rzpq",
   "events": [
     {
@@ -18,7 +18,7 @@
       "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
       "source_url": "https://westendumc.org/events/service-of-the-longest-night",
       "source_title": "West End UMC: Service of the Longest Night",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "confidence": "official"
     }
   ],
@@ -41,11 +41,11 @@
       "host": "Larkspur Conservation",
       "type": "death-cafe",
       "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-      "next": "No date after Nov 12 was posted as of Nov 28.",
+      "next": "No date after Nov 12 was posted as of Nov 29.",
       "contact": "Eventbrite: Larkspur Conservation",
       "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
       "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "until-death-last-chapter",
@@ -81,7 +81,7 @@
       "contact": "find.griefshare.org → Nashville, TN",
       "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
       "source_title": "GriefShare: groups in Nashville, Tennessee",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     }
   ],
   "annual": [
