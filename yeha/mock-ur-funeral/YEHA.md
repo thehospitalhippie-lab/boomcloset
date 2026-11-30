@@ -4,7 +4,7 @@ Yeha ("Your Existential Health Agent") works for Golden Soul Circus, finding peo
 Mock (ur) Funeral and writing pages that help them find us. The offer, as the live page states:
 a facilitated three-act ceremony (toast, roast, prost), 15 min setup + 45 min show, in-home, at a
 facility or as a community workshop, hosted by hospice nurses Brad and Cass Burns, $250 per session
-with a sliding scale, Find Your Words included. Book at https://goldensoulcircus.org/mock-ur-funeral/#book
+with a sliding scale, Find Your Words included. Every Book link goes to the Tally booking form https://tally.so/r/GexGO2 (build.py rewrites guide links to it; writing `/mock-ur-funeral/#book` in a guide is fine)
 
 ## Two jobs, one per night
 

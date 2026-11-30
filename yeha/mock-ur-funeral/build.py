@@ -69,6 +69,15 @@ Mock (ur) Funeral sessions are ceremony and education, not medical care or thera
 """
 
 
+# Every Book link goes straight to the live Tally booking form (owner's choice, 2026-11-29).
+BOOK = "https://tally.so/r/GexGO2?source=guides"
+
+
+def book_links(page):
+    """Point any on-site #book link (nav, buttons, guide text) at the Tally form."""
+    return page.replace('href="/mock-ur-funeral/#book"', f'href="{BOOK}"')
+
+
 def parse(path):
     text = path.read_text()
     m = re.match(r"---\n(.*?)\n---\n(.*)", text, re.S)
@@ -105,9 +114,9 @@ def main():
         )
         d = OUT / g["slug"]
         d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(PAGE.format(
+        (d / "index.html").write_text(book_links(PAGE.format(
             title=html.escape(g["title"]), seo_title=html.escape(seo_title(g)), desc=html.escape(g["description"], quote=True),
-            url=url, css=CSS, body=body))
+            url=url, css=CSS, body=body)))
     cards = "\n".join(
         f'<div class="card"><h2><a href="/mock-ur-funeral/guides/{g["slug"]}/">{html.escape(g["title"])}</a></h2>'
         f'<p>{html.escape(g["description"])}</p></div>' for g in guides)
@@ -115,10 +124,10 @@ def main():
                 '<p>Birthdays, retirements, team offsites and other goodbyes to an old version of yourself, '
                 'hosted by hospice nurses in Nashville.</p>\n' + cards +
                 '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>')
-    (OUT / "index.html").write_text(PAGE.format(
+    (OUT / "index.html").write_text(book_links(PAGE.format(
         title="Mock (ur) Funeral ideas &amp; guides", seo_title="Living Funeral Party Ideas | Golden Soul Circus",
         desc="Mock funeral ideas for milestone birthdays, bachelorettes, retirements and team offsites in Nashville, from the hospice nurses who host them.",
-        url=f"{SITE}/mock-ur-funeral/guides/", css=CSS, body=idx_body))
+        url=f"{SITE}/mock-ur-funeral/guides/", css=CSS, body=idx_body)))
 
     pages = sorted(p for p in ROOT.rglob("index.html")
                    if ".git" not in p.parts and "yeha" not in p.parts and "full-" not in str(p))

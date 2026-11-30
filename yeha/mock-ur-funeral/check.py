@@ -10,7 +10,7 @@ Checks each guide source against the Page rules in YEHA.md:
 - front matter has title, description (50-155 chars) and a YYYY-MM-DD date not in the future
 - body is 400-800 words
 - says "ceremony, not therapy"
-- links to booking (/mock-ur-funeral/#book) in the built page
+- links to booking (the Tally form, BOOK below) in the built page, and no leftover on-site #book links
 - states no price other than $250 (the live offer)
 - no unfinished placeholders ([Insert ...], TODO, TK, lorem) and no medical/legal advice phrasing
 - every outside link is https
@@ -26,6 +26,7 @@ SRC = ROOT / "yeha" / "mock-ur-funeral" / "guides"
 OUT = ROOT / "mock-ur-funeral" / "guides"
 SITE = "https://" + (ROOT / "CNAME").read_text().strip()
 
+BOOK = "https://tally.so/r/GexGO2?source=guides"
 PLACEHOLDER = re.compile(r"\[(insert|add|todo|tbd|placeholder)[^\]]*\]|\bTODO\b|\bTBD\b|\bTK\b|lorem ipsum", re.I)
 ADVICE = re.compile(r"\b(you should (see|stop|start) (a|your) (doctor|therapist)|this is legal advice)\b", re.I)
 
@@ -81,8 +82,10 @@ def main():
         built = OUT / slug / "index.html"
         if not built.exists():
             problems.append(f"{name}: not built (run build.py)")
-        elif "/mock-ur-funeral/#book" not in built.read_text():
-            problems.append(f"{name}: built page has no booking link")
+        elif BOOK not in built.read_text():
+            problems.append(f"{name}: built page has no Tally booking link")
+        elif "/mock-ur-funeral/#book" in built.read_text():
+            problems.append(f"{name}: built page still has an on-site #book link (should go to Tally)")
         if f"{SITE}/mock-ur-funeral/guides/{slug}/" not in sitemap:
             problems.append(f"{name}: missing from sitemap.xml")
         if f"/mock-ur-funeral/guides/{slug}/" not in index:
