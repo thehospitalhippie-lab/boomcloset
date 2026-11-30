@@ -123,7 +123,9 @@ def main():
     idx_body = ('<p class="eyebrow">Golden Soul Circus</p>\n<h1>Mock (ur) Funeral ideas &amp; guides</h1>\n'
                 '<p>Birthdays, retirements, team offsites and other goodbyes to an old version of yourself, '
                 'hosted by hospice nurses in Nashville.</p>\n' + cards +
-                '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>')
+                '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>'
+                '\n<p>Run a venue, coworking space or planning business? '
+                '<a href="/mock-ur-funeral/partners/">Partner with us</a>.</p>')
     (OUT / "index.html").write_text(book_links(PAGE.format(
         title="Mock (ur) Funeral ideas &amp; guides", seo_title="Living Funeral Party Ideas | Golden Soul Circus",
         desc="Mock funeral ideas for milestone birthdays, bachelorettes, retirements and team offsites in Nashville, from the hospice nurses who host them.",
