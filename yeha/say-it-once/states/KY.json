@@ -1,0 +1,131 @@
+{
+  "code": "KY",
+  "status": "draft",
+  "form": {
+    "title": "Kentucky Living Will Directive and Health Care Surrogate Designation (Attorney General's Living Will Packet)",
+    "url": "https://ag.ky.gov/AG%20Publications/livingwillpacket.pdf",
+    "source": "packet"
+  },
+  "facts": [
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "The Kentucky Attorney General's office says everyone 18 or older can have a living will.",
+      "source": "ag"
+    },
+    {
+      "id": "form",
+      "label": "The official form",
+      "text": "The Kentucky Living Will Directive and Health Care Surrogate Designation, in the Attorney General's Living Will Packet, a free download from the Attorney General's website. On it you can name a health care surrogate and a backup, and record your choices about life-prolonging treatment, artificially provided food and fluids, and organ, tissue and eye donation.",
+      "source": "packet"
+    },
+    {
+      "id": "parts",
+      "label": "Fill in what you want",
+      "text": "The Attorney General's office says you may complete the whole form or only the parts you want to use.",
+      "source": "ag"
+    },
+    {
+      "id": "lawyer",
+      "label": "Do you need a lawyer?",
+      "text": "No. The packet says you don't need an attorney to draw up your living will. It suggests seeing one if you make changes to the form itself.",
+      "source": "packet"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "Sign and date it in front of two witnesses over the age of 18, or in front of a notary public. Either one works.",
+      "source": "packet"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness (or notarize)",
+      "text": "None of these may be a witness or the notary: a blood relative of yours; anyone who would inherit from you under Kentucky law; an employee of a health care facility where you are a patient (unless that employee is serving as the notary); your attending physician; or anyone directly financially responsible for your health care.",
+      "source": "packet"
+    },
+    {
+      "id": "witnesses_ag",
+      "label": "Playing it safe with witnesses",
+      "text": "The Attorney General's web page words the rule more broadly: it says the law bars relatives, heirs, health care providers and guardians from witnessing.",
+      "source": "ag"
+    },
+    {
+      "id": "agent",
+      "label": "Choosing your surrogate",
+      "text": "You can name one or more health care surrogates, plus a backup in case your first choice refuses or can't act. The form says signing it revokes any earlier surrogate designation.",
+      "source": "packet"
+    },
+    {
+      "id": "when",
+      "label": "When it takes effect",
+      "text": "Your surrogate acts for you when you no longer have decisional capacity. As long as you can express your own decisions, your living will is not used.",
+      "source": "packet"
+    },
+    {
+      "id": "pregnancy",
+      "label": "During pregnancy",
+      "text": "The form says it has no force or effect during a pregnancy that has been diagnosed and is known to your attending physician.",
+      "source": "packet"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "Give a copy to your doctor and to the people named in it, and have a copy put in your medical records. Telling your hospital or nursing home that you have one is your job. Don't send it to the Attorney General's office.",
+      "source": "packet"
+    },
+    {
+      "id": "required",
+      "label": "Can anyone make you sign one?",
+      "text": "No. The packet says you are not required to make a living will to receive health care.",
+      "source": "packet"
+    },
+    {
+      "id": "languages",
+      "label": "Spanish and large print",
+      "text": "The Attorney General's office also offers the packet in Spanish and in large print.",
+      "source": "ag"
+    },
+    {
+      "id": "most",
+      "label": "Living will vs. MOST form",
+      "text": "A MOST (medical orders for scope of treatment) is a medical order directing your treatment. Kentucky law says it is always voluntary and usually for people with advanced illness. If an enforceable living will and a MOST form conflict, the living will wins.",
+      "source": "most"
+    }
+  ],
+  "not_stated": [
+    "How to revoke or cancel a living will (the packet and AG page read tonight don't say, beyond the form revoking earlier surrogate designations).",
+    "Whether living wills made on older forms are still honored.",
+    "Whether a surrogate may also serve as a witness.",
+    "Any state registry for living wills.",
+    "What a notary charges."
+  ],
+  "sources": {
+    "packet": {
+      "title": "Living Will Packet: Kentucky Living Will Directive and Health Care Surrogate Designation (official form and instructions), Office of the Kentucky Attorney General",
+      "url": "https://ag.ky.gov/AG%20Publications/livingwillpacket.pdf",
+      "read": "2026-11-30",
+      "note": "PDF text read through WebFetch; it cites KRS 311.625 as the statute that sets the form."
+    },
+    "ag": {
+      "title": "Living Wills in Kentucky, Office of the Kentucky Attorney General",
+      "url": "https://ag.ky.gov/Resources/Consumer-Resources/seniors/Pages/Living-Wills-in-Kentucky.aspx",
+      "read": "2026-11-30"
+    },
+    "most": {
+      "title": "2024 Ky. Acts ch. 164 (HB 174), amending KRS 311.6225 (MOST form), Kentucky General Assembly",
+      "url": "https://apps.legislature.ky.gov/law/acts/24RS/documents/0164.pdf",
+      "read": "2026-11-30",
+      "note": "Kentucky Board of Medical Licensure MOST page (kbml.ky.gov/Pages/MOST-Form.aspx) also read; it calls the MOST a standardized medical order under 201 KAR 9:470."
+    }
+  },
+  "verified": {
+    "date": "2026-11-30",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-11-30",
+      "result": "pass",
+      "notes": "Separate agent read the AG Living Will Packet PDF, the AG 'Living Wills in Kentucky' page and 2024 Ky. Acts ch. 164; all 14 facts PASS (2 light rewords applied: 'over the age of 18', food and fluids / organ, tissue and eye; optional rewords applied to pregnancy and MOST). Prose fixes applied: witness section reworded to the packet's list (relatives, attending physician, anyone who stands to inherit, anyone financially responsible, AG's broader providers/guardians, same limits for the notary); dropped unsourced 'tell the old surrogate'; 'works just fine' → valid once signed the right way."
+    }
+  },
+  "hold": "2026-11-30: research and independent check passed, but held as draft because yeha/mock-ur-funeral/check.py fails on main (4 pages: 'built page has no booking link', since commit 237cff6 moved Book links to Tally). Flip status to verified once all four checks print CHECK OK; re-read sources if verified.date is over 90 days old by then."
+}
