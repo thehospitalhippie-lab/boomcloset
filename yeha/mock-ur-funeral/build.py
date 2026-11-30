@@ -11,6 +11,9 @@ import sys
 
 import markdown
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import art  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SRC = ROOT / "yeha" / "mock-ur-funeral" / "guides"
 OUT = ROOT / "mock-ur-funeral" / "guides"
@@ -36,7 +39,14 @@ a{color:inherit}
 .btn{display:inline-block;background:var(--amber);color:#16233B;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px;margin-top:10px}
 footer{text-align:center;color:var(--soft);font-size:.85rem;padding:24px 18px 32px}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-"""
+.nav-r{display:flex;gap:14px;align-items:center;font-size:.92rem}
+.nav-book{background:var(--amber);color:#16233B!important;border-radius:999px;padding:6px 12px}
+.lead{font-size:1.08rem}
+.hero-art{margin:6px 0 22px;border-radius:18px;overflow:hidden;border:2px solid var(--navy);box-shadow:6px 6px 0 var(--navy)}
+.hero-art svg{display:block;width:100%;height:auto}
+.hero-art svg>rect:first-child{rx:0}
+@media (max-width:420px){.mark{font-size:.9rem}.nav-r{gap:10px;font-size:.85rem}}
+""" + art.CSS
 
 PAGE = """<!DOCTYPE html>
 <html lang="en">
@@ -57,7 +67,7 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
 <div class="stripe" aria-hidden="true"></div>
-<nav><a class="mark" href="/">Golden Soul Circus</a><a href="/mock-ur-funeral/#book">Book →</a></nav>
+<nav><a class="mark" href="/">Golden Soul Circus</a><span class="nav-r"><a href="/mock-ur-funeral/guides/">Ideas</a><a href="/mock-ur-funeral/partners/">Partners</a><a class="nav-book" href="/mock-ur-funeral/#book">Book →</a></span></nav>
 <main>
 {body}
 </main>
@@ -101,6 +111,56 @@ def seo_title(g):
     return full if len(full) <= 60 else g["title"]
 
 
+PARTNER = "https://tally.so/r/kbELqM?source=partners-page"
+
+
+def build_partners():
+    """The public 'Partner with us' page for venues, coworking spaces, planners and team-building companies."""
+    body = f'''<p class="eyebrow"><a href="/mock-ur-funeral/">Mock (ur) Funeral</a> · For venues, coworking spaces &amp; planners</p>
+<div class="hero-art">{art.TENT}</div>
+<h1>Partner with us: the goodbye your guests will talk about for years</h1>
+<p class="lead">Your members have done every networking happy hour. Your clients have seen every photo booth. A Mock (ur) Funeral
+is something new: a facilitated, three-act ceremony where people say the things usually saved for a eulogy, while
+everyone is still in the room to hear them. It's hosted by hospice nurses Brad and Cass Burns, and it's
+equal parts sacred and silly.</p>
+<p><a class="btn" href="{PARTNER}">Start a partnership</a></p>
+{art.GAP}
+<h2>What your people get</h2>
+<div class="card"><h2>Act I · The Toast</h2><p>"Give your flowers while you live." Guests name a quality in someone they might never say out loud.</p></div>
+<div class="card"><h2>Act II · The Roast</h2><p>"Hold cold feet to the fire." Honest, loving ribbing from people who know them best.</p></div>
+<div class="card"><h2>Act III · The Prost</h2><p>"Rip sleeves off grief." Saying the last thing, while there's still time.</p></div>
+<p>15 minutes to set up, a 45-minute show. It works in a home, at a facility or venue, or as a community workshop.
+Every guest chooses how far in they go, from <b>All in</b> to <b>witness only</b>, so nobody is put on the spot.</p>
+
+<h2>Three ways to partner</h2>
+<div class="card"><h2>Host a night</h2><p>Put a member workshop or a public Mock (ur) Funeral night on your calendar. Coworking spaces, studios and venues: this one's for you.</p></div>
+<div class="card"><h2>Add us to your vendor list</h2><p>When someone rents your space for a milestone birthday, retirement or send-off, we're the centerpiece you can recommend.</p></div>
+<div class="card"><h2>Offer it to your clients</h2><p>Planners and team-building companies: add a 45-minute ceremony to a retreat, offsite, bachelorette weekend or birthday package.</p></div>
+
+<h2>The events it fits</h2>
+<p>Share these with your members and clients. Each guide shows how the ceremony works for that occasion.</p>
+{art.occasion_cards()}
+
+<h2>What it costs</h2>
+<p>$250 per session, with a sliding scale available. Every booking includes <a href="/find-your-words/">Find Your Words</a>,
+a guided prep page for the host and every guest. Full-price sessions help fund free and reduced-price sessions for
+families who can't pay full rate, so every event you host helps someone else say goodbye too.</p>
+
+<h2>One honest note</h2>
+<p>This is ceremony, not therapy. Brad and Cass are your hosts for the hour, not anyone's nurses. They hold space for
+saying goodbye to an old version of yourself. They don't diagnose, counsel or treat.</p>
+
+<h2>Let's talk</h2>
+<p>Tell us about your space or your clients and we'll get back to you.</p>
+<p><a class="btn" href="{PARTNER}">Start a partnership</a></p>'''
+    d = ROOT / "mock-ur-funeral" / "partners"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(book_links(PAGE.format(
+        title="Partner with us", seo_title="Partner With Us: Mock (ur) Funeral Nashville",
+        desc="For Nashville venues, coworking spaces, planners and team-building companies: host or refer a Mock (ur) Funeral, a three-act ceremony from hospice nurses.",
+        url=f"{SITE}/mock-ur-funeral/partners/", css=CSS, body=body)))
+
+
 def main():
     guides = sorted((parse(p) for p in SRC.glob("*.md")), key=lambda g: g["date"], reverse=True)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -111,25 +171,33 @@ def main():
             f"<h1>{html.escape(g['title'])}</h1>\n"
             + markdown.markdown(g["body"])
             + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>'
+            + '\n<h2>More ways to say goodbye</h2>\n' + art.occasion_cards(skip=g["slug"])
+            + '\n<p><a href="/mock-ur-funeral/guides/">See all ideas &amp; guides →</a></p>\n' + art.partner_strip()
         )
         d = OUT / g["slug"]
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(book_links(PAGE.format(
             title=html.escape(g["title"]), seo_title=html.escape(seo_title(g)), desc=html.escape(g["description"], quote=True),
             url=url, css=CSS, body=body)))
-    cards = "\n".join(
+    illustrated = {o[0] for o in art.OCCASIONS}
+    more = "\n".join(
         f'<div class="card"><h2><a href="/mock-ur-funeral/guides/{g["slug"]}/">{html.escape(g["title"])}</a></h2>'
-        f'<p>{html.escape(g["description"])}</p></div>' for g in guides)
-    idx_body = ('<p class="eyebrow">Golden Soul Circus</p>\n<h1>Mock (ur) Funeral ideas &amp; guides</h1>\n'
-                '<p>Birthdays, retirements, team offsites and other goodbyes to an old version of yourself, '
-                'hosted by hospice nurses in Nashville.</p>\n' + cards +
-                '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>'
-                '\n<p>Run a venue, coworking space or planning business? '
-                '<a href="/mock-ur-funeral/partners/">Partner with us</a>.</p>')
+        f'<p>{html.escape(g["description"])}</p></div>' for g in guides if g["slug"] not in illustrated)
+    idx_body = ('<p class="eyebrow">Mock (ur) Funeral · Ideas &amp; guides</p>\n'
+                '<h1>Every goodbye deserves a send-off</h1>\n'
+                '<p class="lead">Most parties end with a card everyone signed in a hurry. Yours can end with every guest '
+                'saying the thing they\'d save for a eulogy, out loud, while the guest of honor is right there to hear it. '
+                'Hosted by hospice nurses Brad and Cass Burns, in Nashville.</p>\n'
+                + art.GAP + '\n<h2>Pick your occasion</h2>\n' + art.occasion_cards()
+                + (('\n<h2>More guides</h2>\n' + more) if more else '')
+                + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>\n'
+                + art.partner_strip())
     (OUT / "index.html").write_text(book_links(PAGE.format(
         title="Mock (ur) Funeral ideas &amp; guides", seo_title="Living Funeral Party Ideas | Golden Soul Circus",
         desc="Mock funeral ideas for milestone birthdays, bachelorettes, retirements and team offsites in Nashville, from the hospice nurses who host them.",
         url=f"{SITE}/mock-ur-funeral/guides/", css=CSS, body=idx_body)))
+
+    build_partners()
 
     pages = sorted(p for p in ROOT.rglob("index.html")
                    if ".git" not in p.parts and "yeha" not in p.parts and "full-" not in str(p))
