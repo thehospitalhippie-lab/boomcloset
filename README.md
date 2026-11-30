@@ -11,6 +11,7 @@ Public site for Golden Soul Circus, Nashville.
 | Find Your Words (The Talk) | `/find-your-words/` |
 | Patients, Right? 8 rights (printed on the deck's teaser card) | `/rights/` |
 | Say It Once waitlist (Tally form OQGBJA) | `/say-it-once/` |
+| Next Right Care (home care navigator; callback Tally form Kp12Q8) | `/care/` |
 | Short link to Palliative PAL (printed on the pamphlet) | `/pal/` → `/palliative-pal/` |
 
 Static HTML, served by GitHub Pages from `main` / root.
