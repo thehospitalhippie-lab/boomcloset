@@ -5,7 +5,7 @@ X-WR-CALNAME:Nashville death-positive & grief events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:christpres-blue-christmas-2026@goldensoulcircus.org
-DTSTAMP:20261129T155841Z
+DTSTAMP:20261130T090946Z
 DTSTART;TZID=America/Chicago:20261216T183000
 DTEND;TZID=America/Chicago:20261216T193000
 SUMMARY:Blue Christmas Service (Christ Presbyterian Church (Cool Springs campus))
@@ -15,7 +15,7 @@ URL:https://christpres.org/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:west-end-umc-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261129T155841Z
+DTSTAMP:20261130T090946Z
 DTSTART;TZID=America/Chicago:20261218T183000
 DTEND;TZID=America/Chicago:20261218T193000
 SUMMARY:Service of the Longest Night (West End United Methodist Church)
@@ -25,7 +25,7 @@ URL:https://westendumc.org/events/service-of-the-longest-night
 END:VEVENT
 BEGIN:VEVENT
 UID:fpc-nashville-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261129T155841Z
+DTSTAMP:20261130T090946Z
 DTSTART;TZID=America/Chicago:20261220T183000
 DTEND;TZID=America/Chicago:20261220T193000
 SUMMARY:Longest Night Service (First Presbyterian Church Nashville)
