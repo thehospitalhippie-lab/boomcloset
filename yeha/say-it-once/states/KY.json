@@ -1,6 +1,6 @@
 {
   "code": "KY",
-  "status": "draft",
+  "status": "verified",
   "form": {
     "title": "Kentucky Living Will Directive and Health Care Surrogate Designation (Attorney General's Living Will Packet)",
     "url": "https://ag.ky.gov/AG%20Publications/livingwillpacket.pdf",
@@ -16,7 +16,7 @@
     {
       "id": "form",
       "label": "The official form",
-      "text": "The Kentucky Living Will Directive and Health Care Surrogate Designation, in the Attorney General's Living Will Packet, a free download from the Attorney General's website. On it you can name a health care surrogate and a backup, and record your choices about life-prolonging treatment, artificially provided food and fluids, and organ, tissue and eye donation.",
+      "text": "The Kentucky Living Will Directive and Health Care Surrogate Designation, in the Attorney General's Living Will Packet, which you can download from the Attorney General's website. On it you can name a health care surrogate and a backup, and record your choices about life-prolonging treatment, artificially provided food and fluids, and organ, tissue and eye donation.",
       "source": "packet"
     },
     {
@@ -46,7 +46,7 @@
     {
       "id": "witnesses_ag",
       "label": "Playing it safe with witnesses",
-      "text": "The Attorney General's web page words the rule more broadly: it says the law bars relatives, heirs, health care providers and guardians from witnessing.",
+      "text": "The Attorney General's web page and the packet's introduction word the rule more broadly: they say the law bars relatives, heirs, health care providers and guardians from witnessing.",
       "source": "ag"
     },
     {
@@ -103,29 +103,28 @@
     "packet": {
       "title": "Living Will Packet: Kentucky Living Will Directive and Health Care Surrogate Designation (official form and instructions), Office of the Kentucky Attorney General",
       "url": "https://ag.ky.gov/AG%20Publications/livingwillpacket.pdf",
-      "read": "2026-11-30",
+      "read": "2026-12-01",
       "note": "PDF text read through WebFetch; it cites KRS 311.625 as the statute that sets the form."
     },
     "ag": {
       "title": "Living Wills in Kentucky, Office of the Kentucky Attorney General",
       "url": "https://ag.ky.gov/Resources/Consumer-Resources/seniors/Pages/Living-Wills-in-Kentucky.aspx",
-      "read": "2026-11-30"
+      "read": "2026-12-01"
     },
     "most": {
       "title": "2024 Ky. Acts ch. 164 (HB 174), amending KRS 311.6225 (MOST form), Kentucky General Assembly",
       "url": "https://apps.legislature.ky.gov/law/acts/24RS/documents/0164.pdf",
-      "read": "2026-11-30",
+      "read": "2026-12-01",
       "note": "Kentucky Board of Medical Licensure MOST page (kbml.ky.gov/Pages/MOST-Form.aspx) also read; it calls the MOST a standardized medical order under 201 KAR 9:470."
     }
   },
   "verified": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "by": "Yeha, nightly run",
     "independent_check": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "result": "pass",
-      "notes": "Separate agent read the AG Living Will Packet PDF, the AG 'Living Wills in Kentucky' page and 2024 Ky. Acts ch. 164; all 14 facts PASS (2 light rewords applied: 'over the age of 18', food and fluids / organ, tissue and eye; optional rewords applied to pregnancy and MOST). Prose fixes applied: witness section reworded to the packet's list (relatives, attending physician, anyone who stands to inherit, anyone financially responsible, AG's broader providers/guardians, same limits for the notary); dropped unsourced 'tell the old surrogate'; 'works just fine' → valid once signed the right way."
+      "notes": "Re-read tonight: AG Living Will Packet PDF, AG 'Living Wills in Kentucky' page, 2024 Ky. Acts ch. 164. Separate agent read the same ky.gov sources: 13/14 PASS, 1 NEEDS REWORD (form: no source says 'free'; now 'you can download it from the Attorney General's website'). witnesses_ag now notes the packet introduction words it the same way. Prose fixes applied: facility employee may serve as notary (old text said the same people can't be notary); 'stands to inherit' narrowed to 'would inherit under Kentucky law if you died without a will'; 'pays for' → 'directly financially responsible for'; witnesses must be over 18; 'the official form' → the form set out in state law; 'valid once you sign it' → ready to use once signed before two qualified witnesses or a notary. Previous check 2026-11-30 also passed."
     }
-  },
-  "hold": "2026-11-30: research and independent check passed, but held as draft because yeha/mock-ur-funeral/check.py fails on main (4 pages: 'built page has no booking link', since commit 237cff6 moved Book links to Tally). Flip status to verified once all four checks print CHECK OK; re-read sources if verified.date is over 90 days old by then."
+  }
 }

@@ -103,6 +103,15 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   repeated reason. Never send that alert two nights in a row for the same reason. Always push the log line,
   even on an empty night, so the next run and the Sunday report can see it.
 
+## Writing the rules into prose (added 2026-12-01)
+
+- Witness and notary prose uses the form's exact categories and keeps every exception (for example, an
+  employee who may serve as the notary). Never "family" for "blood relative", "pays for" for "directly
+  financially responsible", or "stands to inherit" for heirs under the state's law. Check each exception
+  against the sentence you wrote, not just the list.
+- No official page says "free": in facts write that you can download the form from the office's website;
+  the title's "free" and the prose's "free download" describe the download only.
+
 ## Weekly report (Sundays)
 
 The Sunday Yeha report has a Say It Once section: guides shipped this week and states live; waitlist
