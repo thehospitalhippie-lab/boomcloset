@@ -1,0 +1,148 @@
+{
+  "code": "GA",
+  "status": "verified",
+  "form": {
+    "title": "Georgia Advance Directive for Health Care (Georgia Division of Aging Services)",
+    "url": "https://aging.georgia.gov/document/document/georgia-advance-directive-health-care-07pdf/download",
+    "source": "form"
+  },
+  "facts": [
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "The form's instructions say you must be of sound mind and either 18 or older or an emancipated minor.",
+      "source": "form"
+    },
+    {
+      "id": "form",
+      "label": "The official form",
+      "text": "The Georgia Advance Directive for Health Care, which you can download from the Georgia Division of Aging Services' website. Part One names a health care agent. Part Two records your treatment preferences about life-sustaining treatment and nutrition and hydration if you have a terminal condition or are in a state of permanent unconsciousness. Part Three lets you nominate a guardian, should one ever be needed. Part Four is for the signatures.",
+      "source": "form"
+    },
+    {
+      "id": "parts",
+      "label": "Fill in what you want",
+      "text": "If you fill out any part of the form, you must also complete Part Four, the signature part.",
+      "source": "form"
+    },
+    {
+      "id": "lawyer",
+      "label": "Do you need a lawyer?",
+      "text": "No. The Division of Aging Services says the law does not require you to consult an attorney or a physician to sign one.",
+      "source": "das_news"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "Sign it (or expressly direct someone else to sign it for you) and have two witnesses sign it. Each witness must be of sound mind and 18 or older. The witnesses don't have to watch you sign or watch each other sign, but you must see both witnesses sign.",
+      "source": "form"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "The form says it does not need to be notarized.",
+      "source": "form"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness",
+      "text": "A witness may not be someone you selected as your health care agent or backup health care agent, someone who will knowingly inherit anything from you or otherwise knowingly gain a financial benefit from your death, or someone directly involved in your health care. If you are receiving health care in a hospital, skilled nursing facility, hospice or other health care facility, only one of the two witnesses may be an employee, agent or medical staff member of that facility.",
+      "source": "form"
+    },
+    {
+      "id": "when",
+      "label": "When it takes effect",
+      "text": "Part One applies when you can't communicate your health care decisions, or when you choose to have your health care agent communicate them. Part Two applies only if you are unable to communicate your treatment preferences.",
+      "source": "form"
+    },
+    {
+      "id": "pregnancy",
+      "label": "During pregnancy",
+      "text": "If you are pregnant, Part Two generally has no force and effect. The exception is if the fetus is not viable and you have initialed the line saying you want Part Two carried out in that case.",
+      "source": "form"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "You can revoke it at any time, regardless of your mental state or competency: by making a new one; by burning, tearing up or otherwise destroying it; by writing a clear statement that you revoke it; or by saying so out loud in front of a witness 18 or older, who must confirm it in writing within 30 days. A spoken revocation takes effect when your treating physician records it in your medical record.",
+      "source": "form"
+    },
+    {
+      "id": "marriage",
+      "label": "Marriage and divorce",
+      "text": "A future marriage revokes your choice of health care agent unless the person you chose is your new spouse. A future divorce or annulment revokes your choice of your current spouse as agent.",
+      "source": "form"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "A copy of a validly signed directive carries the same meaning and effect as the original. Give copies to people who may need them, such as your agent, family and doctor, and keep one at home where it can easily be found.",
+      "source": "form"
+    },
+    {
+      "id": "old",
+      "label": "Older living wills and powers of attorney",
+      "text": "This form replaced Georgia's living will and durable power of attorney for health care on July 1, 2007. The Division of Aging Services says people may keep those older forms and they stay legally binding until revoked.",
+      "source": "das_news"
+    },
+    {
+      "id": "required",
+      "label": "Can anyone make you sign one?",
+      "text": "The form says a Georgia Advance Directive for Health Care is never required.",
+      "source": "form"
+    },
+    {
+      "id": "polst",
+      "label": "Advance directive vs. POLST",
+      "text": "Georgia's Department of Public Health developed a separate form called the Physician Order for Life-Sustaining Treatment (POLST).",
+      "source": "polst"
+    }
+  ],
+  "not_stated": [
+    "A newer 2016 copy of the form is also on aging.georgia.gov but could not be read tonight (WebFetch client_error); facts come from the July 2007 form the Division links.",
+    "Whether relatives (who are not heirs or beneficiaries) may witness: the form's list doesn't name relatives, so the page doesn't claim either way.",
+    "Who a POLST is for, who signs it, or how it relates to the advance directive (the DPH page doesn't say).",
+    "Any state registry for advance directives.",
+    "A Spanish version on an official Georgia site.",
+    "What a notary charges (not needed; no notary required)."
+  ],
+  "sources": {
+    "form": {
+      "title": "Georgia Advance Directive for Health Care (form and instructions, July 2007), Georgia Department of Human Services, Division of Aging Services",
+      "url": "https://aging.georgia.gov/document/document/georgia-advance-directive-health-care-07pdf/download",
+      "read": "2026-12-02",
+      "note": "PDF text read through WebFetch; implements O.C.G.A. Title 31, Chapter 32."
+    },
+    "das_news": {
+      "title": "The new Georgia Advance Directive for Healthcare replaces Living Wills and Durable Power of Attorney, Georgia Division of Aging Services (Oct. 16, 2007)",
+      "url": "https://aging.georgia.gov/node/121",
+      "read": "2026-12-02"
+    },
+    "das_booklet": {
+      "title": "Alternatives to Guardianship with Advance Directives (rev. April 2012), Georgia Division of Aging Services",
+      "url": "https://aging.georgia.gov/documents/alternatives-guardianship-advance-directives",
+      "read": "2026-12-02",
+      "note": "Repeats the form's eligibility, witness and revocation rules; read as a second official check."
+    },
+    "ag_consumer": {
+      "title": "Advance Directives, Georgia Attorney General's Consumer Protection Division",
+      "url": "https://consumer.georgia.gov/node/3976",
+      "read": "2026-12-02",
+      "note": "Says the directive must be signed and witnessed, points to the Division of Aging Services for the form."
+    },
+    "polst": {
+      "title": "Physician Orders For Life-Sustaining Treatment (POLST), Georgia Department of Public Health",
+      "url": "https://dph.georgia.gov/POLST",
+      "read": "2026-12-02"
+    }
+  },
+  "verified": {
+    "date": "2026-12-02",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-02",
+      "result": "pass",
+      "notes": "Separate agent read the Division of Aging Services form (July 2007), the DAS 2007 release and the DPH POLST page itself. First pass: 12/15 PASS, 3 NEEDS REWORD: witnesses (form says 'financial benefit' and 'will knowingly inherit', and bars the backup agent too), when (Part One also applies when you choose to have your agent speak), pregnancy (initialed line only applies if the fetus is not viable; first draft said 'anyway'). Prose fixes: facility-witness rule tied to where you receive care, not where you sign; 'official form' instead of 'set out in state law'; marriage/divorce 'can cancel' your choice of agent; guardian named as the third job; POLST line softened. Added 'or annulment' to marriage. Second pass on the reworded facts and prose: all PASS."
+    }
+  }
+}

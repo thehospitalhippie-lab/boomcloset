@@ -2,7 +2,7 @@
 
 ## Next states (follow config.json → queue; Tennessee's neighbors first)
 
-Georgia, North Carolina, Virginia, Alabama, Missouri, Mississippi, Arkansas.
+North Carolina, Virginia, Alabama, Missouri, Mississippi, Arkansas.
 After the neighbors: Micaiah picks, or follow the states people choose most on the waitlist form.
 
 ## Leads to check (not sources)
@@ -19,3 +19,4 @@ After the neighbors: Micaiah picks, or follow the states people choose most on t
 
 - 2026-11-29: Tennessee.
 - 2026-12-01: Kentucky (checked 2026-11-30, re-read and re-checked 2026-12-01).
+- 2026-12-02: Georgia. At its re-check, try the 2016 form file on aging.georgia.gov (failed tonight) and compare it with the 2007 form.
