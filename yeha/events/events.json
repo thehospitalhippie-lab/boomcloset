@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -103,11 +103,11 @@
    "host": "Nashville Mortal Matters (Meetup)",
    "type": "death-cafe",
    "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
-   "next": "No upcoming date was posted as of Nov 28.",
+   "next": "No upcoming date was posted as of Dec 2; the Meetup page returned \"Group not found\" when checked Dec 2.",
    "contact": "Meetup: Nashville Mortal Matters",
    "source_url": "https://www.meetup.com/nashville-mortal-matters",
    "source_title": "Nashville Mortal Matters on Meetup",
-   "checked": "2026-11-28"
+   "checked": "2026-12-02"
   },
   {
    "id": "griefshare-nashville",
@@ -129,7 +129,7 @@
    "host": "Metro Nashville Police Department Family Intervention Program, with the District Attorney's Office and partners",
    "type": "vigil",
    "when": "Each December, an evening ceremony in Centennial Park where families who lost someone to homicide hang ornaments on an evergreen tree; Hanukkah and Kwanzaa candles are lit too. Last year (2025) it was Thursday, Dec. 11 at 5:45 p.m.",
-   "status": "Fox 17 reported the 32nd ceremony for Tuesday, Dec. 1, 2026, 5:45 p.m., in Centennial Park; MNPD hadn't posted it on its own page as of Dec. 1. Next year's date goes here once MNPD posts it.",
+   "status": "The 32nd ceremony was reported (Fox 17) for Tuesday, Dec. 1, 2026, in Centennial Park. Next year's date goes here once MNPD posts it.",
    "how_to_show_up": "Come as a neighbor and stand with the families. No filming, costumes, branding or promotion unless the organizers invite it. It's outdoors after dark; dress warmly.",
    "source_url": "https://www.nashville.gov/departments/police/news/annual-season-remember-ceremony-set-december-11-ornament-making-gathering-families-thursday",
    "source_title": "MNPD: Annual Season to Remember ceremony (2025 announcement)",
@@ -141,11 +141,11 @@
    "host": "Open Table Nashville",
    "type": "vigil",
    "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-   "status": "The 2026 date wasn't posted as of Nov 28.",
+   "status": "The 2026 date wasn't posted as of Dec 2.",
    "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
    "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
    "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-   "checked": "2026-11-28"
+   "checked": "2026-12-02"
   },
   {
    "id": "alive-holiday-grief",
@@ -153,11 +153,11 @@
    "host": "Alive Hospice",
    "type": "grief-support",
    "when": "Each November–December. In past years: Hope for the Holidays (a free seminar for anyone grieving this season), Tinsel and Tears (a memory-craft workshop for grieving children and adults at Alive's Grief Center, 1721 Patterson St.), a family-friendly Night of Lights at Alive's Nashville and Murfreesboro residences, and a Longest Night service near the winter solstice for people of all faiths.",
-   "status": "Alive's Hope for the Holidays page (updated Nov. 11) lists a virtual session on Nov. 18. No 2026 dates for Tinsel and Tears, Night of Lights or the Longest Night service were posted as of Dec. 1. RSVP is required for Alive's grief events: 615-963-4732.",
+   "status": "Alive's Hope for the Holidays page (updated Nov. 11) lists a virtual session on Nov. 18. No 2026 dates for Tinsel and Tears, Night of Lights or the Longest Night service were posted as of Dec. 2 (Alive's Night of Lights page still shows 2023). RSVP is required for Alive's grief events: 615-963-4732.",
    "how_to_show_up": "RSVP first. Tinsel and Tears is made for kids and adults together.",
    "source_url": "https://www.alivehospice.org/wp-content/uploads/2023/11/Dec-2023-Community-Calendar.pdf",
    "source_title": "Alive Hospice: December 2023 community calendar (past example)",
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   {
    "id": "griefshare-surviving-holidays",
@@ -177,10 +177,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "The 2026 session wasn't posted as of Nov 30.",
+   "status": "The 2026 session wasn't posted as of Dec 2 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-11-30"
+   "checked": "2026-12-02"
   }
  ],
  "faq": [
