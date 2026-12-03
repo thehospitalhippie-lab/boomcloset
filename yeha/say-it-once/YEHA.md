@@ -112,6 +112,15 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
 - No official page says "free": in facts write that you can download the form from the office's website;
   the title's "free" and the prose's "free download" describe the download only.
 
+## Reading statutes and unreadable forms (added 2026-12-03)
+
+- WebFetch won't quote more than about 125 characters and its summaries drop words. For every rule with a
+  condition, exception or list (witnesses, notary, revocation, when it applies), ask for each clause as
+  consecutive short verbatim quotes before writing the fact.
+- If the official form file won't load, use the statute on the legislature's site (it usually contains the
+  statutory form) or the agency page you did read; cite only what you read, link the agency's forms page,
+  and log the unread file in `not_stated` for the re-check.
+
 ## Weekly report (Sundays)
 
 The Sunday Yeha report has a Say It Once section: guides shipped this week and states live; waitlist

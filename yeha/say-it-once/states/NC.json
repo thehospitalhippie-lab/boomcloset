@@ -1,0 +1,200 @@
+{
+  "code": "NC",
+  "status": "verified",
+  "form": {
+    "title": "North Carolina advance directive forms (Department of the Secretary of State, Advance Health Care Directives forms page)",
+    "url": "https://www.sosnc.gov/forms/by_title/_advance_healthcare_directives",
+    "source": "sos_forms"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The official forms",
+      "text": "North Carolina uses two main forms. The Health Care Power of Attorney names your health care agent. The Advance Directive for a Natural Death (\"Living Will\") says you don't want life-prolonging measures in certain situations. You can download both, in PDF or Word, from the Secretary of State's Advance Health Care Directives forms page, which also lists an Advance Directive for Mental Health Treatment.",
+      "source": "sos_forms"
+    },
+    {
+      "id": "optional_form",
+      "label": "Do you have to use the state's wording? Health care power of attorney",
+      "text": "No. The law says the statutory form is an optional and nonexclusive way to make a health care power of attorney, and it doesn't affect the use of other forms, including previous statutory forms.",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "optional_form_lw",
+      "label": "Do you have to use the state's wording? Living will",
+      "text": "No. The law says the statutory form is an optional and nonexclusive way to make a declaration, and it doesn't affect the use of other forms, including previous statutory forms.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Health care power of attorney: anyone 18 or older who has the understanding and capacity to make and communicate health care decisions.",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "who_lw",
+      "label": "Who can make a living will",
+      "text": "The living will law requires two witnesses who believe you to be of sound mind. That section doesn't state a minimum age.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "agent",
+      "label": "Who can be your health care agent",
+      "text": "Any competent person who is 18 or older and is not engaged in providing health care to you for pay (the law says \"for remuneration\").",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal: health care power of attorney",
+      "text": "Sign it in the presence of two qualified witnesses, who must believe you to be of sound mind, and acknowledge it before a notary public.",
+      "source": "gs_32a_16"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to make it legal: living will",
+      "text": "Sign it in the presence of two witnesses who believe you to be of sound mind, and have it proved before a clerk or assistant clerk of superior court, or a notary public. The statutory form's witness statement covers a declarant who signed or directed another to sign on the declarant's behalf.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness: health care power of attorney",
+      "text": "Each qualified witness must state that they: are not related within the third degree to you or to your spouse; do not know or have a reasonable expectation that they would be entitled to any portion of your estate when you die, under any existing will or codicil of yours or under the Intestate Succession Act; are not your attending physician or mental health treatment provider, a licensed health care provider who is a paid employee of your attending physician or mental health treatment provider, a paid employee of a health facility in which you are a patient, or a paid employee of a nursing home or any adult care home in which you reside; and do not have a claim against any portion of your estate when you sign.",
+      "source": "gs_32a_16"
+    },
+    {
+      "id": "witnesses_lw",
+      "label": "Who can't witness: living will",
+      "text": "Each witness must state that they: are not related within the third degree to you or to your spouse; do not know or have a reasonable expectation that they would be entitled to any portion of your estate when you die, under any will or codicil of yours then existing or under the Intestate Succession Act; are not your attending physician, a licensed health care provider who is a paid employee of your attending physician, a paid employee of a health facility in which you are a patient, or a paid employee of a nursing home or any adult care home in which you reside; and do not have a claim against any portion of your estate at the time you sign.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "notary",
+      "label": "The notary can be staff: health care power of attorney",
+      "text": "The notary may, but is not required to, be a paid employee of your attending physician or mental health treatment provider, of a health facility in which you are a patient, or of a nursing home or adult care home in which you reside.",
+      "source": "gs_32a_16"
+    },
+    {
+      "id": "notary_lw",
+      "label": "The notary can be staff: living will",
+      "text": "A notary who takes the acknowledgement may, but is not required to, be a paid employee of your attending physician, of a health facility in which you are a patient, or of a nursing home or adult care home in which you reside.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can act",
+      "text": "Your health care agent's authority begins when the physician or physicians you named (or, for mental health treatment, a physician or eligible psychologist) determine in writing that you lack sufficient understanding or capacity to make or communicate health care decisions. If you named no one, or that person is unavailable or unable or unwilling, your attending physician or eligible psychologist makes the determination.",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "living_will_when",
+      "label": "When the living will applies",
+      "text": "The statutory living will covers three situations: an incurable or irreversible condition that will result in your death within a relatively short period of time; you are unconscious and your health care providers determine that, to a high degree of medical certainty, you will never regain consciousness; or advanced dementia or any other condition resulting in substantial loss of your cognitive ability, and your health care providers determine that, to a high degree of medical certainty, this loss is not reversible. The form also lets you say you DO want artificial hydration, artificial nutrition, or both in those situations.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind: health care power of attorney",
+      "text": "You can revoke it at any time while you are capable of making and communicating health care decisions: by signing and acknowledging a revocation, by signing and acknowledging a new health care power of attorney, or in any other way you can communicate an intent to revoke. The revocation takes effect only when you communicate it to each health care agent named in it and to your attending physician or eligible psychologist.",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "change_lw",
+      "label": "Changing your mind: living will",
+      "text": "You can revoke it in writing or in any manner by which you are able to communicate your intent to revoke, in a clear and consistent manner, without regard to your mental or physical condition. A health care agent can't revoke it unless your health care power of attorney explicitly allows that, and a guardian can't revoke it.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "divorce",
+      "label": "Divorce or separation",
+      "text": "If your health care agent is your spouse, their authority is revoked when a court enters a decree of divorce or separation between you. If your health care power of attorney names a successor agent, the successor serves and the document is not revoked.",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "registry",
+      "label": "The state registry (optional)",
+      "text": "The Secretary of State keeps an Advance Health Care Directive Registry where you may file a health care power of attorney, a living will, an advance instruction for mental health treatment or a declaration of an anatomical gift. Not registering does not affect a document's validity. A registered document can be opened only by someone who enters both its file number and password.",
+      "source": "gs_130a_art21"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Made in another state? Health care power of attorney",
+      "text": "A health care power of attorney or similar document made outside North Carolina is valid here if it appears to have been executed in accordance with the requirements of that place or of North Carolina.",
+      "source": "gs_32a_art3"
+    },
+    {
+      "id": "out_of_state_lw",
+      "label": "Made in another state? Living will",
+      "text": "A declaration or similar document made outside North Carolina is valid here if it appears to have been executed in accordance with the requirements of that place or of North Carolina.",
+      "source": "gs_90_321"
+    },
+    {
+      "id": "most",
+      "label": "Seriously ill? The MOST form",
+      "text": "North Carolina's Office of Emergency Medical Services has adopted Medical Orders for Scope of Treatment (MOST) forms, for use by physicians and licensed health care facilities.",
+      "source": "oems_most"
+    }
+  ],
+  "not_stated": [
+    "The official form files on sosnc.gov (PDF and Word) could not be read tonight (WebFetch client_error / binary); facts come from the statutes on ncleg.gov, which contain the statutory forms.",
+    "A minimum age for making a living will: G.S. 90-321 doesn't state one.",
+    "Whether you need a lawyer: no official page read tonight says either way.",
+    "What 'related within the third degree' includes: the statutes read tonight don't define it, so the page doesn't list relatives.",
+    "Who signs a MOST form or how it relates to an advance directive (the OEMS page doesn't say).",
+    "Registry filing fees and steps (no prices on these pages).",
+    "Pending bill: 2025 House Bill 349 (Modify HC POA/Adv Direct.) would change the witness and notary rules for both forms, effective Oct. 1, 2026 in the Senate version; per ncleg.gov its last action was 06/25/2026, referred to House Rules, so it is not law tonight. Re-check its status at every NC re-check.",
+    "Electronic or video notarization for these forms (the Secretary of State pages mention emergency video notarization dates that disagree; not claimed).",
+    "G.S. 90-321(c)(3) begins 'Except as provided in G.S. 90-321.1'; that section's text wasn't read tonight (likely the expired 2020 emergency waiver matching 32A-16.1, not confirmed). Read it at the next re-check."
+  ],
+  "sources": {
+    "sos_forms": {
+      "title": "Advance Health Care Directives forms, North Carolina Department of the Secretary of State",
+      "url": "https://www.sosnc.gov/forms/by_title/_advance_healthcare_directives",
+      "read": "2026-12-03"
+    },
+    "gs_90_321": {
+      "title": "N.C. Gen. Stat. 90-321, Right to a natural death; brain death (includes the statutory Advance Directive for a Natural Death form)",
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-321.html",
+      "read": "2026-12-03",
+      "note": "Read through WebFetch in clause-by-clause verbatim quotes; history note ends 2020-3, s. 4.10(c)."
+    },
+    "gs_32a_16": {
+      "title": "N.C. Gen. Stat. 32A-16, Health care powers of attorney: definitions (health care power of attorney; qualified witness)",
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_32A/GS_32A-16.html",
+      "read": "2026-12-03"
+    },
+    "gs_32a_16_1": {
+      "title": "N.C. Gen. Stat. 32A-16.1 (temporary COVID-19 notary-only option; expired Aug. 1, 2020)",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_32A/GS_32A-16.1.pdf",
+      "read": "2026-12-03"
+    },
+    "gs_32a_art3": {
+      "title": "N.C. Gen. Stat. Chapter 32A, Article 3, Health Care Powers of Attorney (32A-15 to 32A-27)",
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_32A/Article_3.html",
+      "read": "2026-12-03"
+    },
+    "gs_130a_art21": {
+      "title": "N.C. Gen. Stat. Chapter 130A, Article 21, Advance Health Care Directive Registry",
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_130A/Article_21.html",
+      "read": "2026-12-03"
+    },
+    "oems_most": {
+      "title": "DNR / MOST, North Carolina Office of Emergency Medical Services",
+      "url": "https://oems.nc.gov/dnr-most/",
+      "read": "2026-12-03"
+    },
+    "h349_status": {
+      "title": "House Rules, Calendar, and Operations committee bill list (H 349 last action), North Carolina General Assembly",
+      "url": "https://www.ncleg.gov/Committees/CommitteeInfo/HouseStanding/2/Bills",
+      "read": "2026-12-03"
+    }
+  },
+  "verified": {
+    "date": "2026-12-03",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-03",
+      "result": "pass",
+      "notes": "Separate agent read G.S. 90-321, 32A-16, 32A-16.1, Chapter 32A Article 3, Chapter 130A Article 21, the SOS forms page, the OEMS MOST page and the House Rules committee bill list itself. First pass: 20/21 PASS, 1 NEEDS REWORD (out_of_state_lw: 'or similar document', 'executed in accordance with'). Applied optional fixes: sound mind added to HCPOA signing; 'your health care providers determine' in living-will situations. Prose fixes: spouse-agent authority ends on divorce/separation decree even if a successor is named (successor serves, document stays); Living Will can be proved before a clerk, not only notarized; agent must be competent; witnesses must believe you of sound mind; notary-employee categories spelled out (not the physician). H 349 confirmed not law (last action 06/25/2026, House Rules). Caveat logged: G.S. 90-321.1 not read. Second pass on all changed items: all PASS."
+    }
+  }
+}
