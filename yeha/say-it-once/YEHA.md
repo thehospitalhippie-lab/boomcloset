@@ -109,6 +109,7 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   employee who may serve as the notary). Never "family" for "blood relative", "pays for" for "directly
   financially responsible", or "stands to inherit" for heirs under the state's law. Check each exception
   against the sentence you wrote, not just the list.
+- Every "unless" or other exception goes in its own sentence, right next to the one requirement it relaxes, and is re-read against the statute's exact proviso. A proviso tacked onto the end of a long sentence can read as cancelling the whole rule (added 2026-12-04, from the NC 2026-12-03 and VA 2026-12-04 lessons).
 - No official page says "free": in facts write that you can download the form from the office's website;
   the title's "free" and the prose's "free download" describe the download only.
 

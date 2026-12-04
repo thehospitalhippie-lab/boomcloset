@@ -2,7 +2,7 @@
 
 ## Next states (follow config.json → queue; Tennessee's neighbors first)
 
-Virginia, Alabama, Missouri, Mississippi, Arkansas.
+Alabama, Missouri, Mississippi, Arkansas.
 After the neighbors: Micaiah picks, or follow the states people choose most on the waitlist form.
 
 ## Leads to check (not sources)
@@ -19,4 +19,5 @@ After the neighbors: Micaiah picks, or follow the states people choose most on t
 - 2026-11-29: Tennessee.
 - 2026-12-01: Kentucky (checked 2026-11-30, re-read and re-checked 2026-12-01).
 - 2026-12-02: Georgia. At its re-check, try the 2016 form file on aging.georgia.gov (failed tonight) and compare it with the 2007 form.
-- 2026-12-03: North Carolina. At its re-check: check 2025 H 349's status on ncleg.gov (would change witness/notary rules), read G.S. 90-321.1, and retry the sosnc.gov form PDFs.
+- 2026-12-03: North Carolina. At its re-check: read 2025 H 1115 (surfaced 2026-12-04), check 2025 H 349's status on ncleg.gov (would change witness/notary rules), read G.S. 90-321.1, and retry the sosnc.gov form PDFs.
+- 2026-12-04: Virginia. At its re-check: confirm 2026 SB 71 / SB 359 status on lis.virginia.gov, read the Virginia POST form (ris.dls.virginia.gov PDF) and the VDH POLST links, and re-read who runs registry filing (VDH page lists a third-party contact).

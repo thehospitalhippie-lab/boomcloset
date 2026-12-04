@@ -1,0 +1,190 @@
+{
+  "code": "VA",
+  "status": "verified",
+  "form": {
+    "title": "Advance Medical Directive, the suggested form in Code of Virginia § 54.1-2984 (Legislative Information System)",
+    "url": "https://law.lis.virginia.gov/pdf/vacode/54.1-2984/",
+    "source": "va_2984"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The official form",
+      "text": "Virginia's law includes a suggested form called the Advance Medical Directive (Code of Virginia § 54.1-2984). You can read and print it from the Code of Virginia on the General Assembly's Legislative Information System website. Its options let you appoint an agent, set your agent's powers, give health care instructions, give end-of-life instructions, and appoint an agent to make an anatomical gift or organ, tissue or eye donation.",
+      "source": "va_art8"
+    },
+    {
+      "id": "optional_form",
+      "label": "Do you have to use the state's wording?",
+      "text": "No. The law says an advance directive \"may, but need not, be in the following form.\"",
+      "source": "va_art8"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Any adult capable of making an informed decision may, at any time, make a written advance directive.",
+      "source": "va_2983"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "You sign the written advance directive in the presence of two subscribing witnesses.",
+      "source": "va_2983"
+    },
+    {
+      "id": "form_signature_block",
+      "label": "What the form's signature block looks like",
+      "text": "The suggested form has lines for the date, your signature and two witnesses, who sign under the statement that you signed the advance directive in their presence. It has no notary line.",
+      "source": "va_art8"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "A witness is any person over the age of 18, including your spouse or a blood relative. Employees of health care facilities and physician's offices, who act in good faith, are permitted to serve as witnesses.",
+      "source": "va_2982"
+    },
+    {
+      "id": "agent",
+      "label": "Who can be your agent",
+      "text": "Your agent is an adult you appoint in your advance directive to make health care decisions for you.",
+      "source": "va_2982"
+    },
+    {
+      "id": "oral",
+      "label": "Oral advance directives",
+      "text": "An adult capable of making an informed decision who has been diagnosed by their attending physician as being in a terminal condition may also make an oral advance directive. It must be made in the presence of the attending physician and two witnesses.",
+      "source": "va_2983"
+    },
+    {
+      "id": "tell_doctor",
+      "label": "Telling your doctor",
+      "text": "It is your responsibility to let your attending physician know that you've made an advance directive. If you are comatose, incapacitated or otherwise unable to communicate, any other person may tell the physician. A physician who is told must promptly make a written advance directive (or a copy), or the fact of an oral one, part of your medical records.",
+      "source": "va_2983"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can act",
+      "text": "Under the suggested form, your agent's authority is effective as long as you are incapable of making an informed decision. Under § 54.1-2983.2, every adult is presumed capable unless determined incapable. To determine that, your attending physician must certify in writing, after personally examining you, that you are incapable of making an informed decision about health care, and must get written certification from a capacity reviewer who has also personally examined you. The capacity reviewer must not be otherwise currently involved in your treatment, unless an independent capacity reviewer isn't reasonably available. The capacity reviewer isn't required if you are unconscious or experiencing a profound impairment of consciousness due to trauma, stroke, or another acute physiological condition.",
+      "source": "va_art8"
+    },
+    {
+      "id": "living_will_when",
+      "label": "The end-of-life instructions",
+      "text": "In Option IV of the suggested form, you can direct that if your attending physician determines you have a terminal condition where life-prolonging procedures (including artificial respiration, cardiopulmonary resuscitation, and artificially administered nutrition and hydration) would serve only to artificially prolong the dying process, those procedures be withheld or withdrawn, and that you be permitted to die naturally with only medication or medical procedures deemed necessary to provide comfort care or to alleviate pain.",
+      "source": "va_art8"
+    },
+    {
+      "id": "terminal",
+      "label": "What \"terminal condition\" means",
+      "text": "Virginia law defines a terminal condition as one caused by injury, disease or illness from which, to a reasonable degree of medical probability, a patient cannot recover and either the patient's death is imminent or the patient is in a persistent vegetative state.",
+      "source": "va_2982"
+    },
+    {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "text": "The suggested form has an optional section on life-prolonging procedures during pregnancy, where you can write how your decision should be modified if you are pregnant when your attending physician determines you have a terminal condition.",
+      "source": "va_art8"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "If you are capable of understanding the nature and consequences of your actions, you can revoke your advance directive at any time: by a signed, dated writing; by physically cancelling or destroying it, yourself or by someone else in your presence and at your direction; or by saying out loud that you intend to revoke it. You can also revoke just part of it; the remaining provisions that don't conflict stay in effect. A revocation takes effect when it is communicated to your attending physician.",
+      "source": "va_art8"
+    },
+    {
+      "id": "divorce",
+      "label": "Divorce, annulment or a custody filing",
+      "text": "If your agent is your spouse, filing an action for divorce or annulment of your marriage revokes the agent's authority. Filing a petition for custody or visitation of a child born to you and your agent also revokes the agent's authority, whether or not you are married to them.",
+      "source": "va_art8"
+    },
+    {
+      "id": "registry",
+      "label": "The state registry (optional)",
+      "text": "The Virginia Department of Health provides a secure online central registry for advance health care planning. Only the person who made a document, or their legal representative or designee, may submit it for filing. Failing to register a document doesn't affect its validity, and data in the registry stays confidential.",
+      "source": "va_art9"
+    },
+    {
+      "id": "registry_access",
+      "label": "If you register it",
+      "text": "If you submit your advance directive to the registry, it's your responsibility to give your attending physician, legal representative or another person the information needed to access it.",
+      "source": "va_2983"
+    },
+    {
+      "id": "registry_revoke",
+      "label": "Revoking a registered directive",
+      "text": "If your advance directive is in the registry, a revocation must also be notarized before it is submitted to the Department of Health for removal from the registry. But failing to notify the Department doesn't affect the revocation's validity, as long as it meets the regular revocation rules.",
+      "source": "va_art8"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Made in another state?",
+      "text": "An advance directive made in another state is considered validly executed in Virginia if it was executed in compliance with Virginia law or the law of the state where it was made. It is interpreted under Virginia law.",
+      "source": "va_art8"
+    },
+    {
+      "id": "ddnr",
+      "label": "Seriously ill? Durable DNR orders",
+      "text": "The Virginia Department of Health runs a Durable Do Not Resuscitate program. A Durable DNR Order is a written physician's order to withhold cardiopulmonary resuscitation. The program's page also points to POLST resources.",
+      "source": "vdh_ddnr"
+    }
+  ],
+  "not_stated": [
+    "Notarization for signing: § 54.1-2983 as read requires two subscribing witnesses and the suggested form has no notary line; the page says only that, and claims nothing more about notaries except for registry revocations (§ 54.1-2985 B).",
+    "Who may not be an agent (for example, a health care provider): the sections read tonight say only that an agent is an adult.",
+    "The Virginia POST form (rev. 5 2017 PDF on ris.dls.virginia.gov) was not read tonight; the page names only the Durable DNR program and that its page points to POLST resources.",
+    "How to file with the registry (steps, online or mail) and any filing fee: the VDH registry page gives contacts only; Article 9 authorizes fees but no prices go on the page.",
+    "The DBHDS copy of the Advance Medical Directive (dbhds.virginia.gov) names no publisher or date, so it isn't used as the form link.",
+    "2026 bills (leads, not confirmed on lis.virginia.gov): SB 71 (patient care consulting committee decisions) was stricken at the patron's request on 2026-02-09; SB 359 (medical aid in dying, new Article 11) didn't amend §§ 54.1-2982 to 2993 and stayed at the introduced stage. Re-check at the VA re-check.",
+    "Whether you need a lawyer: no official page read tonight says either way.",
+    "A Spanish version of the form on a Virginia government site."
+  ],
+  "sources": {
+    "va_2982": {
+      "title": "Code of Virginia § 54.1-2982, Definitions (Health Care Decisions Act)",
+      "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2982/",
+      "read": "2026-12-04",
+      "note": "History note ends 2021, Sp. Sess. I, c. 465."
+    },
+    "va_2983": {
+      "title": "Code of Virginia § 54.1-2983, Procedure for making advance directive; notice to physician",
+      "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2983/",
+      "read": "2026-12-04",
+      "note": "History note ends 2021, Sp. Sess. I, c. 465."
+    },
+    "va_art8": {
+      "title": "Code of Virginia, Title 54.1, Chapter 29, Article 8, Health Care Decisions Act (§§ 54.1-2983.2, 54.1-2984 suggested form, 54.1-2985, 54.1-2993)",
+      "url": "https://law.lis.virginia.gov/vacodefull/title54.1/chapter29/article8/",
+      "read": "2026-12-04",
+      "note": "Read in clause-by-clause verbatim quotes; § 54.1-2985 history note ends 2024, c. 81."
+    },
+    "va_2984": {
+      "title": "Code of Virginia § 54.1-2984, Suggested form of written advance directives (printable PDF)",
+      "url": "https://law.lis.virginia.gov/pdf/vacode/54.1-2984/",
+      "read": "2026-12-04"
+    },
+    "va_art9": {
+      "title": "Code of Virginia, Title 54.1, Chapter 29, Article 9, Advance Health Care Planning Registry (§§ 54.1-2994 to 54.1-2996)",
+      "url": "https://law.lis.virginia.gov/vacodefull/title54.1/chapter29/article9/",
+      "read": "2026-12-04"
+    },
+    "vdh_registry": {
+      "title": "Advance Health Care Directive Registry, Virginia Department of Health",
+      "url": "https://www.vdh.virginia.gov/commissioner/advance-health-care-directive-registry/",
+      "read": "2026-12-04"
+    },
+    "vdh_ddnr": {
+      "title": "Durable Do Not Resuscitate Program, Virginia Department of Health Office of EMS",
+      "url": "https://www.vdh.virginia.gov/emergency-medical-services/trauma-critical-care/durable-do-not-resuscitate-program/",
+      "read": "2026-12-04"
+    }
+  },
+  "verified": {
+    "date": "2026-12-04",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-04",
+      "result": "pass",
+      "notes": "Separate agent read Code of Virginia §§ 54.1-2982, 54.1-2983, the Article 8 page (§§ 54.1-2983.2, 54.1-2984 form, 54.1-2985, 54.1-2993), the § 54.1-2984 PDF, Article 9 (§§ 54.1-2994 to 2996) and the VDH registry and Durable DNR pages itself, quoting word by word. First pass: 17/20 PASS, 2 NEEDS REWORD (when: missing 'unless an independent capacity reviewer is not reasonably available'; divorce: custody/visitation petition revokes the agent whether or not married), 1 optional (tell_doctor: written copy or the fact of an oral directive). Prose fixes: custody sentence used 'a child the two of you share' (law: born to the declarant and agent) and tied it to spouses; 'no sneaking signatures in later' unsupported, now 'no adding a witness who wasn't there when you signed'; 'watch you sign' now 'with you when you sign'; witnesses 'then sign it too'. Second pass: the 'when' fix was placed so it read as if no reviewer were needed; split into its own sentence. Third pass: all PASS."
+    }
+  }
+}
