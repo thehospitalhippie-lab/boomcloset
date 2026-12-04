@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -67,11 +67,11 @@
    "host": "Alive Hospice",
    "type": "grief-support",
    "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
-   "next": "Alive's online calendar showed no December 2026 events yet on Nov 28. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
+   "next": "Alive's online calendar listed no individual December 2026 events when checked Dec 4; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
    "contact": "615-963-4732 · AliveHospice.org/Calendar",
    "source_url": "https://www.alivehospice.org/Calendar/",
    "source_title": "Alive Hospice events calendar",
-   "checked": "2026-11-28"
+   "checked": "2026-12-04"
   },
   {
    "id": "larkspur-death-over-donuts",
@@ -119,7 +119,7 @@
    "contact": "find.griefshare.org → Nashville, TN",
    "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
    "source_title": "GriefShare: groups in Nashville, Tennessee",
-   "checked": "2026-11-29"
+   "checked": "2026-12-04"
   }
  ],
  "annual": [
@@ -141,11 +141,11 @@
    "host": "Open Table Nashville",
    "type": "vigil",
    "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-   "status": "The 2026 date wasn't posted as of Dec 2.",
+   "status": "The 2026 date wasn't posted as of Dec 4.",
    "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
    "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
    "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-   "checked": "2026-12-02"
+   "checked": "2026-12-04"
   },
   {
    "id": "alive-holiday-grief",
@@ -153,11 +153,11 @@
    "host": "Alive Hospice",
    "type": "grief-support",
    "when": "Each November–December. In past years: Hope for the Holidays (a free seminar for anyone grieving this season), Tinsel and Tears (a memory-craft workshop for grieving children and adults at Alive's Grief Center, 1721 Patterson St.), a family-friendly Night of Lights at Alive's Nashville and Murfreesboro residences, and a Longest Night service near the winter solstice for people of all faiths.",
-   "status": "Alive's Hope for the Holidays page (updated Nov. 11) lists a virtual session on Nov. 18. No 2026 dates for Tinsel and Tears, Night of Lights or the Longest Night service were posted as of Dec. 2 (Alive's Night of Lights page still shows 2023). RSVP is required for Alive's grief events: 615-963-4732.",
+   "status": "Alive's Hope for the Holidays page (updated Nov. 11) lists a virtual session on Nov. 18. No 2026 dates for Tinsel and Tears, Night of Lights or the Longest Night service were found on Alive's site as of Dec. 4 (its newest Night of Lights post is from 2024). RSVP is required for Alive's grief events: 615-963-4732.",
    "how_to_show_up": "RSVP first. Tinsel and Tears is made for kids and adults together.",
    "source_url": "https://www.alivehospice.org/wp-content/uploads/2023/11/Dec-2023-Community-Calendar.pdf",
    "source_title": "Alive Hospice: December 2023 community calendar (past example)",
-   "checked": "2026-12-02"
+   "checked": "2026-12-04"
   },
   {
    "id": "griefshare-surviving-holidays",
@@ -177,10 +177,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "The 2026 session wasn't posted as of Dec 2 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
+   "status": "The 2026 session wasn't posted as of Dec 4 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-12-02"
+   "checked": "2026-12-04"
   }
  ],
  "faq": [
