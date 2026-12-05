@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -79,11 +79,11 @@
    "host": "Larkspur Conservation",
    "type": "death-cafe",
    "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-   "next": "Larkspur's Eventbrite page lists Death Over Donuts: Wintering on Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the listing shows no year). Nothing posted for December as of Dec 3.",
+   "next": "Larkspur's Eventbrite page lists Death Over Donuts: Wintering on Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the listing shows no year). Nothing posted for December as of Dec 5.",
    "contact": "Eventbrite: Larkspur Conservation",
    "source_url": "https://www.eventbrite.co.uk/o/larkspur-conservation-58158156153",
    "source_title": "Larkspur Conservation (Eventbrite organizer page)",
-   "checked": "2026-12-03"
+   "checked": "2026-12-05"
   },
   {
    "id": "until-death-last-chapter",
@@ -91,11 +91,11 @@
    "host": "Until Death Doulas",
    "type": "talk",
    "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, with Alive Hospice and The BookShop. Meets at The BookShop, 1043 West Eastland Ave, East Nashville, and also in Goodlettsville and Murfreesboro. Buy the month's book to join.",
-   "next": "Save-the-dates on Until Death Doulas' page: East Nashville, Wednesday, Dec. 9, and Goodlettsville, Thursday, Dec. 17 (times not posted yet; the page shows no year). No December meeting in Murfreesboro.",
+   "next": "Save-the-dates on Until Death Doulas' page: East Nashville, Wednesday, Dec. 9, and Goodlettsville, Thursday, Dec. 17 (times and venues not posted yet as of Dec 5; the page shows no year). No December meeting in Murfreesboro.",
    "contact": "Until Death Doulas events page",
    "source_url": "https://untildeathdoulas1.squarespace.com/events",
    "source_title": "Until Death Doulas: The Last Chapter Book Club",
-   "checked": "2026-12-03"
+   "checked": "2026-12-05"
   },
   {
    "id": "nashville-mortal-matters",
@@ -103,11 +103,11 @@
    "host": "Nashville Mortal Matters (Meetup)",
    "type": "death-cafe",
    "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
-   "next": "No upcoming date was posted as of Dec 2; the Meetup page returned \"Group not found\" when checked Dec 2.",
+   "next": "No upcoming date was posted as of Dec 5; the Meetup page returned \"Group not found\" when checked Dec 5.",
    "contact": "Meetup: Nashville Mortal Matters",
    "source_url": "https://www.meetup.com/nashville-mortal-matters",
    "source_title": "Nashville Mortal Matters on Meetup",
-   "checked": "2026-12-02"
+   "checked": "2026-12-05"
   },
   {
    "id": "griefshare-nashville",
