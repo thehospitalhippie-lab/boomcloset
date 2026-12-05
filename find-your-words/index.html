@@ -286,9 +286,11 @@ const STOPS = [
   {id:'prost', label:'PROST', c:'var(--blue)'},
   {id:'words', label:'YOUR WORDS', c:'var(--rouge)'}
 ];
-const BOOK_URL = 'https://tally.so/r/GexGO2?source=find-your-words';
+const BOOK_URL = 'https://tally.so/r/peOv9y?source=find-your-words';
 const EXTRINSIC = /\b(money|rich|salary|paid|paycheck|income|job|career|title|promotion|boss|ceo|house|houses|car|cars|truck|boat|degree|grades|gpa|weight|pounds|followers|likes|trophy|trophies|award|awards|bought|buys|dollars?|millionaire|net worth)\b|\$\s?\d/i;
 const WPM = 130;
+const PART_LABEL={all:'All in',listen:'No engagement (listen only)',witness:'No interaction (witness only)'};
+const planNote=()=>`For Brad and Cass\nTaking part: ${PART_LABEL[st.part]||'not chosen yet'}\nOff-limits: ${st.off.trim()||'nothing named'}`;
 
 function trimEnd(s){ return String(s).trim().replace(/[\s.!?…,;:]+$/,''); }
 function lowerFirst(s){ return s && /^[A-Z][a-z]/.test(s) && !/^I\b/.test(s) ? s[0].toLowerCase()+s.slice(1) : s; }
@@ -299,7 +301,7 @@ function timeLabel(n){ if(!n) return 'nothing yet'; const s=Math.max(5, Math.rou
 function title(l){ return l[0]+l.slice(1).toLowerCase(); }
 
 const KEY='gsc-find-your-words-v1';
-const fresh=()=>({step:0, role:'other', name:'', old:'', depth:'core', ans:{toast:{},roast:{},prost:{}}, drafts:{}, edited:{}, checks:{}, visited:[0]});
+const fresh=()=>({step:0, role:'other', name:'', old:'', depth:'core', part:'', off:'', ans:{toast:{},roast:{},prost:{}}, drafts:{}, edited:{}, checks:{}, visited:[0]});
 let st=fresh();
 try{ const s=JSON.parse(localStorage.getItem(KEY)); if(s && typeof s==='object'){ st=Object.assign(st,s); st.ans=Object.assign({toast:{},roast:{},prost:{}}, s.ans||{}); } }catch(e){}
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){} }
@@ -350,6 +352,14 @@ function renderStart(){
         <button type="button" class="choice" data-depth="core" aria-pressed="${st.depth==='core'}"><b>Quick</b><span>Three questions per act.</span></button>
         <button type="button" class="choice" data-depth="deep" aria-pressed="${st.depth==='deep'}"><b>Deep dive</b><span>Four questions per act, including the hard ones.</span></button>
       </div>
+      <span class="group-label" id="partLabel">How do you want to take part?</span>
+      <p class="care" style="margin-top:0">Each guest can choose their own level on the day.</p>
+      <div class="choices" role="group" aria-labelledby="partLabel">
+        <button type="button" class="choice" data-part="all" aria-pressed="${st.part==='all'}"><b>All in</b><span>Speak, be toasted and roasted, join every act.</span></button>
+        <button type="button" class="choice" data-part="listen" aria-pressed="${st.part==='listen'}"><b>No engagement</b><span>Be there and listen. You won’t be called on to speak, share or perform, though others may still say kind things about you.</span></button>
+        <button type="button" class="choice" data-part="witness" aria-pressed="${st.part==='witness'}"><b>No interaction</b><span>Witness only. No one will address you, speak about you or approach you during the ceremony.</span></button>
+      </div>
+      <div class="field-wrap"><label class="field-label" for="offIn">Anything off-limits? <span class="req">(optional)</span></label><input class="field" type="text" id="offIn" value="${esc(st.off)}" placeholder="Topics, names or moments to steer clear of" autocomplete="off"></div>
       <div class="callout">
         <span class="cup-dots cup-dots--sm" aria-hidden="true"><span></span><span></span><span></span></span>
         <p class="eyebrow callout-lead">EXAMPLE · WHAT YOU’LL LEAVE WITH</p>
@@ -445,9 +455,10 @@ function renderWords(){
           ${act.id==='roast' && unchecked ? `<p class="reminder">Roast check: is it true, would they laugh with you, and does it come from love?</p>`:''}
         </section>`).join('')}
       </div>
+      <div class="callout"><p class="eyebrow callout-lead">FOR BRAD AND CASS</p><p class="callout-text">Taking part: ${esc(PART_LABEL[st.part]||'not chosen yet')}<br>Off-limits: ${esc(st.off.trim()||'nothing named')}</p><p class="care" style="margin:0">Change these on the first page any time.</p></div>
       <p class="status" id="copyStatus" role="status"></p>
       <textarea class="copyfallback field" id="copyFallback" aria-label="Your words, ready to copy" readonly></textarea>
-      <p class="care">Bring this with you, read it, or say it from memory. You can still say “pass” in the moment. Bringing it to a session? <a class="link-accent" href="${BOOK_URL}" target="_blank" rel="noopener">Share it with Brad and Cass when you book</a>.</p>
+      <p class="care">Bring this with you, read it, or say it from memory. You can still say “pass” in the moment. Already booked? Tap “Copy all three acts” and reply to your booking email with it, so Brad and Cass can plan around your choices. Not booked yet? <a class="link-accent" href="${BOOK_URL}" target="_blank" rel="noopener">Book a Mock UR Funeral</a>.</p>
     </div>
     <div class="nav">
       <button type="button" class="btn btn--outline" data-go="3">← Prost</button>
@@ -506,6 +517,7 @@ document.addEventListener('click', e=>{
   if(b.dataset.go!==undefined){ go(+b.dataset.go); return; }
   if(b.dataset.role){ st.role=b.dataset.role; save(); renderStart(); return; }
   if(b.dataset.depth){ st.depth=b.dataset.depth; save(); renderStart(); return; }
+  if(b.dataset.part){ st.part=b.dataset.part; save(); renderStart(); return; }
   if(b.id==='aboutBtn'){
     const p=$('aboutPanel'), open=b.getAttribute('aria-expanded')!=='true';
     b.setAttribute('aria-expanded', open);
@@ -521,7 +533,7 @@ document.addEventListener('click', e=>{
   if(b.id==='readBtn'){ openReader(); return; }
   if(b.dataset.rebuild){ const id=b.dataset.rebuild; st.edited[id]=false; delete st.drafts[id]; save(); renderWords(); growAll(); return; }
   if(b.dataset.copy){ const act=ACTS.find(a=>a.id===b.dataset.copy); copyText(`${act.badge} · ${act.name}\n\n${$('d-'+act.id).value.trim()}`, `${act.name} copied.`); return; }
-  if(b.id==='copyAll'){ copyText(ACTS.map(a=>`${a.badge} · ${a.name}\n\n${($('d-'+a.id).value.trim()||'(pass)')}`).join('\n\n— — —\n\n'), 'All three acts copied.'); return; }
+  if(b.id==='copyAll'){ copyText(ACTS.map(a=>`${a.badge} · ${a.name}\n\n${($('d-'+a.id).value.trim()||'(pass)')}`).join('\n\n— — —\n\n')+'\n\n— — —\n\n'+planNote(), 'All three acts copied, with your choices for Brad and Cass.'); return; }
   if(b.id==='resetBtn'){
     if(b.dataset.armed){ st=fresh(); save(); go(0); return; }
     b.dataset.armed='1'; b.textContent='Tap again to clear every answer';
@@ -534,6 +546,7 @@ document.addEventListener('input', e=>{
   if(t.tagName==='TEXTAREA' && t.classList.contains('field')) grow(t);
   if(t.id==='nameIn'){ st.name=t.value; save(); return; }
   if(t.id==='oldIn'){ st.old=t.value; save(); return; }
+  if(t.id==='offIn'){ st.off=t.value; save(); return; }
   if(t.dataset.k){
     const act=ACTS.find(a=>a.id===STOPS[st.step].id); st.ans[act.id][t.dataset.k]=t.value; save(); updatePreview(act);
     if(act.id==='toast') checkExtrinsic(t.dataset.k, t.value);
@@ -586,7 +599,7 @@ render();
 <script>
 /* Preview gate: the Toast is open to everyone. The Roast, the Prost and the read-aloud open with a booking. */
 (function(){
-  var BOOK = "https://tally.so/r/GexGO2?source=find-your-words-preview";
+  var BOOK = "https://tally.so/r/peOv9y?source=find-your-words-preview";
   var LIST = "https://tally.so/r/je6qB4?interest=find-your-words&source=find-your-words-preview";
   var LOCK = '<div class="stack"><div class="card lockcard">'+
     '<p class="eyebrow">PREVIEW · ACTS II AND III</p>'+
