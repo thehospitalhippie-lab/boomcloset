@@ -26,7 +26,7 @@ SRC = ROOT / "yeha" / "mock-ur-funeral" / "guides"
 OUT = ROOT / "mock-ur-funeral" / "guides"
 SITE = "https://" + (ROOT / "CNAME").read_text().strip()
 
-BOOK = "https://tally.so/r/GexGO2?source=guides"
+BOOK = "https://tally.so/r/peOv9y?source=guides"
 PLACEHOLDER = re.compile(r"\[(insert|add|todo|tbd|placeholder)[^\]]*\]|\bTODO\b|\bTBD\b|\bTK\b|lorem ipsum", re.I)
 ADVICE = re.compile(r"\b(you should (see|stop|start) (a|your) (doctor|therapist)|this is legal advice)\b", re.I)
 
