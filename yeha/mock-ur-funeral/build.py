@@ -80,7 +80,7 @@ Mock (ur) Funeral sessions are ceremony and education, not medical care or thera
 
 
 # Every Book link goes straight to the live Tally booking form (owner's choice, 2026-11-29).
-BOOK = "https://tally.so/r/GexGO2?source=guides"
+BOOK = "https://tally.so/r/peOv9y?source=guides"
 
 
 def book_links(page):
