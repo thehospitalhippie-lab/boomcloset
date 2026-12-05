@@ -2,7 +2,7 @@
 
 ## Next states (follow config.json → queue; Tennessee's neighbors first)
 
-Alabama, Missouri, Mississippi, Arkansas.
+Mississippi, Arkansas, Alabama (moved to the bottom 2026-12-05: Code of Alabama § 22-8A-4 unreadable through WebFetch, ROBOTS_UNREACHABLE on alisondb; ADPH form PDFs are 404 pages; find a readable official page with the full witness rules first).
 After the neighbors: Micaiah picks, or follow the states people choose most on the waitlist form.
 
 ## Leads to check (not sources)
@@ -21,3 +21,4 @@ After the neighbors: Micaiah picks, or follow the states people choose most on t
 - 2026-12-02: Georgia. At its re-check, try the 2016 form file on aging.georgia.gov (failed tonight) and compare it with the 2007 form.
 - 2026-12-03: North Carolina. At its re-check: read 2025 H 1115 (surfaced 2026-12-04), check 2025 H 349's status on ncleg.gov (would change witness/notary rules), read G.S. 90-321.1, and retry the sosnc.gov form PDFs.
 - 2026-12-04: Virginia. At its re-check: confirm 2026 SB 71 / SB 359 status on lis.virginia.gov, read the Virginia POST form (ris.dls.virginia.gov PDF) and the VDH POLST links, and re-read who runs registry filing (VDH page lists a third-party contact).
+- 2026-12-05: Missouri. At its re-check: find and read DHSS's advance health care directive form and directions (RSMo 459.016), read 404.810 and 404.805 (link between 404.705 and health care POAs), 459.025 (when a declaration is operative), 190.600 (which department), and the OHDNR form rule 19 CSR 30-40.600.

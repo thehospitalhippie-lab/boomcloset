@@ -1,0 +1,210 @@
+{
+  "code": "MO",
+  "status": "verified",
+  "form": {
+    "title": "Sample declaration (living will) in RSMo 459.015, Revisor of Statutes of Missouri",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=459.015",
+    "source": "mo_459015"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The sample form in Missouri law",
+      "text": "Missouri's law includes a sample declaration directing the withholding or withdrawal of death-prolonging procedures (a living will), in section 459.015 of the Revised Statutes of Missouri. You can read and print it from the Revisor of Statutes website.",
+      "source": "mo_459015"
+    },
+    {
+      "id": "optional_form",
+      "label": "Do you have to use the sample wording?",
+      "text": "No. The law says the declaration may be in the sample form, \"but it shall not be necessary to use this sample form.\" Your declaration may also include other specific directions.",
+      "source": "mo_459015"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Any competent person may make a declaration directing the withholding or withdrawal of death-prolonging procedures.",
+      "source": "mo_459015"
+    },
+    {
+      "id": "competent",
+      "label": "What \"competent person\" means",
+      "text": "Missouri law defines a competent person as a person eighteen years of age or older, of sound mind, who is able to receive and evaluate information and to communicate a decision.",
+      "source": "mo_459010"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "The declaration must be in writing and dated. It must be signed by you, or by another person in your presence and at your expressed direction.",
+      "source": "mo_459015"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "If the declaration is not wholly in your own handwriting, it must be signed in the presence of two or more witnesses at least eighteen years of age. Neither witness may be the person who signed the declaration for you at your direction. In the sample form, each witness states that you are known to them, are eighteen or older and of sound mind, and voluntarily signed the document in their presence.",
+      "source": "mo_459015"
+    },
+    {
+      "id": "tell_doctor",
+      "label": "Telling your doctor",
+      "text": "It is your responsibility to let your attending physician know the declaration exists. If you ask, the declaration is placed in your medical records kept by your attending physician and by any health facility where you are a patient.",
+      "source": "mo_459015"
+    },
+    {
+      "id": "what_it_covers",
+      "label": "What \"death-prolonging procedure\" means",
+      "text": "Under the declaration law, a death-prolonging procedure is a medical procedure or intervention that would serve only to prolong artificially the dying process, where, in the judgment of your attending physician under usual and customary medical standards, death will occur within a short time whether or not it is used. It does not include medication or medical procedures deemed necessary to provide comfort, care or to alleviate pain. It also does not include any procedure to provide nutrition or hydration.",
+      "source": "mo_459010"
+    },
+    {
+      "id": "terminal",
+      "label": "What \"terminal condition\" means",
+      "text": "Missouri's declaration law defines a terminal condition as an incurable or irreversible condition which, in the opinion of the attending physician, is such that death will occur within a short time regardless of the application of medical procedures.",
+      "source": "mo_459010"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind (declaration)",
+      "text": "You can revoke a declaration at any time and in any manner by which you are able to communicate your intent, without regard to your mental or physical condition. The attending physician or health care provider must make the revocation part of your medical record.",
+      "source": "mo_459020"
+    },
+    {
+      "id": "durable",
+      "label": "Naming an agent: the Durable Power of Attorney for Health Care Act",
+      "text": "Missouri's Durable Power of Attorney for Health Care Act is sections 404.800 to 404.865 of the Revised Statutes of Missouri.",
+      "source": "mo_404800"
+    },
+    {
+      "id": "durable_rules",
+      "label": "What makes a power of attorney durable",
+      "text": "Missouri's general durable power of attorney law (section 404.705) says a power of attorney's authority doesn't end if you become disabled or incapacitated if it is titled \"Durable Power of Attorney\", includes a statement in substance that it is a durable power of attorney, and is signed by you, dated and acknowledged in the manner prescribed by law for conveyances of real estate.",
+      "source": "mo_404705"
+    },
+    {
+      "id": "notary",
+      "label": "Notary for the power of attorney",
+      "text": "A Missouri Department of Social Services, Division of Aging pamphlet on these laws says a durable power of attorney for health care must be signed by the patient and notarized.",
+      "source": "mo_dss_pamphlet"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your agent",
+      "text": "Your attending physician or an employee of your attending physician may not serve as your attorney in fact. Neither may an owner, operator or employee of a health care facility where you are a resident. This doesn't apply if you and that person are related by affinity or consanguinity within the second degree. It also doesn't apply if you are both members of the same community of persons bound by vows to a religious life who conduct or assist in religious services and actually and regularly engage in religious, benevolent, charitable or educational ministry or the performance of health care services.",
+      "source": "mo_404815"
+    },
+    {
+      "id": "nutrition",
+      "label": "Tube feeding and fluids",
+      "text": "If you want your attorney in fact to be able to direct a health care provider to withhold or withdraw artificially supplied nutrition and hydration, you must specifically grant that authority in the power of attorney. This doesn't mean artificially supplied nutrition and hydration must be continued when, in your attending physician's medical judgment, you cannot tolerate it. No attorney in fact may, with the intent of causing your death, authorize withdrawing nutrition or hydration you can take in through natural means.",
+      "source": "mo_404820"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can act",
+      "text": "Unless you expressly authorize otherwise in the power of attorney, your attorney in fact's health care powers begin when two licensed physicians, based on an examination of you, certify that you are incapacitated and will continue to be incapacitated for the time treatment decisions will be required. One of them may be your attending physician. Even if your power of attorney authorizes otherwise, at least one physician must certify that you are incapacitated. The powers end on certification that you are no longer incapacitated.",
+      "source": "mo_404825"
+    },
+    {
+      "id": "change_poa",
+      "label": "Changing your mind (power of attorney)",
+      "text": "You can revoke a power of attorney for health care at any time and in any manner by which you are able to communicate the intent to revoke. The revocation takes effect when you communicate it to your attorney in fact or to your attending physician or health care provider. Unless the power of attorney says otherwise, signing a new valid power of attorney for health care revokes any earlier one.",
+      "source": "mo_404850"
+    },
+    {
+      "id": "ohdnr",
+      "label": "Outside the hospital DNR orders",
+      "text": "Missouri also has outside the hospital do-not-resuscitate orders. One is effective only if it is executed by the patient or the patient's representative and the patient's attending physician, and it is in the form promulgated by rule of the department.",
+      "source": "mo_190603"
+    }
+  ],
+  "not_stated": [
+    "The Department of Health and Senior Services' own advance health care directive form and directions (required on its website by RSMo 459.016, effective 2023): not found by search tonight, so the page links the statute's sample form instead. Find and read it at the MO re-check.",
+    "RSMo 404.810 (applicability of general law), which links 404.705's durability rules to health care powers of attorney, could not be read tonight (checker's fetch blocked); the page states 404.705 as the general durable power of attorney rule only. Read 404.810 and the 404.805 definitions at the MO re-check.",
+    "Witnesses for a durable power of attorney for health care: none of the sections read (404.705, 404.805, 404.815, 404.820, 404.825, 404.850) mention witnesses, so the page claims none either way.",
+    "Who may make a durable power of attorney for health care (age, capacity): not in the sections read.",
+    "Whether a witness to a declaration may be a relative, heir, or health care worker: 459.015 sets only age 18 and excludes the person who signed for you; the page claims nothing more.",
+    "When a declaration becomes operative (459.025) was not read tonight (no search result for its own page).",
+    "A combined official form for both the declaration and the power of attorney; any Missouri state registry; pregnancy rules; declarations or powers of attorney made in other states: not in the sections read.",
+    "The Division of Aging pamphlet (CRUZAN.pdf on health.mo.gov) is undated (cites laws from 1985 and a 1991 supplement); it is used only for its notary statement, attributed to it.",
+    "The OHDNR form itself (19 CSR 30-40.600) was not read; the page names only the 190.603 rules.",
+    "2026 HB 2372 (truly agreed) touches EMS sections of chapter 190 but, in the first 200,000 characters read, no chapter 459, 404.800-404.865 or 190.600-190.621 section; the rest was not read.",
+    "Notary fees: no price goes on the page.",
+    "Which department 'the department' in 190.603 is (defined in 190.600, not read); the page uses the statute's wording."
+  ],
+  "sources": {
+    "mo_459015": {
+      "title": "RSMo 459.015, Declaration, how made, form (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=459.015",
+      "read": "2026-12-05",
+      "note": "L. 1985 S.B. 51 § 2; effective 28 Aug 1985. Read in consecutive verbatim quotes."
+    },
+    "mo_459010": {
+      "title": "RSMo 459.010, Definitions (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=459.010",
+      "read": "2026-12-05",
+      "note": "L. 1985 S.B. 51 § 1."
+    },
+    "mo_459020": {
+      "title": "RSMo 459.020, Revocation (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=459.020",
+      "read": "2026-12-05",
+      "note": "L. 1985 S.B. 51 § 3."
+    },
+    "mo_404705": {
+      "title": "RSMo 404.705, Durable power of attorney (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=404.705",
+      "read": "2026-12-05",
+      "note": "L. 1989 H.B. 145 § 3, A.L. 1997 S.B. 265."
+    },
+    "mo_404815": {
+      "title": "RSMo 404.815, Physician, health care facility, not to serve as attorney in fact, exceptions (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=404.815",
+      "read": "2026-12-05",
+      "note": "L. 1991 S.B. 148."
+    },
+    "mo_404820": {
+      "title": "RSMo 404.820, Withdrawing or withholding treatment, specific authority required (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=404.820",
+      "read": "2026-12-05",
+      "note": "L. 1991 S.B. 148."
+    },
+    "mo_404825": {
+      "title": "RSMo 404.825, Examination of patient required, content (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=404.825",
+      "read": "2026-12-05",
+      "note": "L. 1991 S.B. 148."
+    },
+    "mo_404850": {
+      "title": "RSMo 404.850, Revocation, procedure, effect (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=404.850",
+      "read": "2026-12-05",
+      "note": "L. 1991 S.B. 148."
+    },
+    "mo_190603": {
+      "title": "RSMo 190.603, Outside the hospital do-not-resuscitate order (Revisor of Statutes of Missouri)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=190.603",
+      "read": "2026-12-05",
+      "note": "L. 2007 H.B. 182, A.L. 2023 H.B. 402 merged with S.B. 45 & 90 merged with S.B. 106."
+    },
+    "mo_dss_pamphlet": {
+      "title": "Missouri Life Support Declaration Act (Chapter 459 RSMo) pamphlet, also covering the Durable Power of Attorney for Health Care, Missouri Department of Social Services, Division of Aging (DA-518P), hosted by the Department of Health and Senior Services",
+      "url": "https://health.mo.gov/safety/homecare/pdf/CRUZAN.pdf",
+      "read": "2026-12-05",
+      "note": "Undated; cites 1985 laws and a 1991 supplement."
+    },
+    "mo_404800": {
+      "title": "RSMo 404.800, Short title, Durable Power of Attorney for Health Care Act (Revisor of Statutes of Missouri)",
+      "url": "https://www.revisor.mo.gov/main/OneSection.aspx?section=404.800",
+      "read": "2026-12-05",
+      "note": "L. 1991 S.B. 148."
+    }
+  },
+  "verified": {
+    "date": "2026-12-05",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-05",
+      "result": "pass",
+      "notes": "Separate agent read RSMo 459.010, 459.015, 459.020, 404.705, 404.800, 404.815, 404.820, 404.825, 404.850, 190.603 on revisor.mo.gov and the DSS Division of Aging pamphlet (CRUZAN.pdf) on health.mo.gov itself, quoting word by word. First pass: 10/17 PASS, 7 NEEDS REWORD (form label 'official'; death-prolonging definition dropped 'usual and customary medical standards' and label overstated; 'durable' cited 404.705 for the Act's name and tied it to health care without 404.810, now split into 404.800 name + 404.705 general rule; nutrition dropped 'cannot tolerate it'; 'Either way' unclear in when; ohdnr named a department 190.603 doesn't name), plus prose fixes (declaration covers withholding/withdrawal only; agent acts after certification; 'requires' not 'asks for'; 'resident' not 'live'; no illness condition for OHDNR; witnesses only if not wholly handwritten; no 'ready to use'). Second pass: 18/18 PASS; label and 'tube feeding' wording fixed."
+    }
+  }
+}
