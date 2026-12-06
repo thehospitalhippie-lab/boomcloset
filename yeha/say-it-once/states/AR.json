@@ -1,0 +1,153 @@
+{
+  "code": "AR",
+  "status": "verified",
+  "form": {
+    "title": "Advance Care Plan Form, one of the Health Care Decision Forms adopted by the Arkansas State Board of Health (Arkansas Department of Health)",
+    "url": "https://healthy.arkansas.gov/images/uploads/pdf/AdvanceCarePlanForm.pdf",
+    "source": "ar_adh_form"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's forms",
+      "text": "The Arkansas State Board of Health adopted Health Care Decision Forms on October 24, 2013. They include an Advance Care Plan Form and an Appointment of Health Care Agent Form. You can download them from the Arkansas Department of Health's website.",
+      "source": "ar_adh_forms_page"
+    },
+    {
+      "id": "form_parts",
+      "label": "What the Advance Care Plan Form covers",
+      "text": "The Advance Care Plan Form lets you name a person to make health care decisions for you, and an alternate if that person is unable or unwilling. It also has sections for quality of life, treatment (including CPR), other instructions and organ donation, followed by your signature and either two witnesses or a notary.",
+      "source": "ar_adh_form"
+    },
+    {
+      "id": "law",
+      "label": "The law behind it",
+      "text": "These rules come from the Arkansas Healthcare Decisions Act, sections 20-6-101 and following of the Arkansas Code.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "what_is",
+      "label": "What counts as an advance directive",
+      "text": "Under the Act, an advance directive is an individual instruction or a written statement that anticipates and directs the provision of health care. A living will is a written advance directive describing your individual instructions for health care to be provided or withheld if you later lack decision-making capacity. A durable power of attorney for health care is a written advance directive that identifies an agent who is authorized to make health care decisions.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "An adult, married minor or emancipated minor may make a durable power of attorney for health care that authorizes an agent to make a health care decision that the person could make if he or she had capacity.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "A durable power of attorney for health care must be in writing and signed by you. An advance directive, including a living will or a durable power of attorney for health care, must be either notarized or witnessed by two witnesses.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "Each witness must be a competent adult who is not your agent. At least one of the two witnesses must not be related to you by blood, marriage or adoption. That same witness also must not be entitled to any part of your estate when you die, either under a will or codicil you have made at the time you sign the advance directive or by operation of law. A written advance directive that is witnessed must contain an attestation clause stating that the witnesses meet these rules.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "lasting",
+      "label": "It keeps working if you can't speak",
+      "text": "A durable power of attorney for health care remains in effect even if you later become incapacitated, and it may include a living will or other individual instructions.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "guardian",
+      "label": "Naming a guardian",
+      "text": "A written advance directive may include your nomination of a guardian for yourself.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can act",
+      "text": "Your agent's authority begins only when it is determined that you lack capacity, and it ends when it is determined that you have recovered capacity. This is the rule unless your advance directive says otherwise. If necessary, a licensed physician determines whether you lack or have recovered capacity.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "agent_duty",
+      "label": "How your agent decides",
+      "text": "Your agent must make health care decisions following your individual instructions and other wishes, to the extent the agent knows them. If there are no instructions or other information, the agent decides based on the agent's view of your best interest, considering your personal values to the extent the agent knows them.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "not_required",
+      "label": "No one can make you sign one",
+      "text": "A health care provider, health care institution, or certain insurers and health plans may not require you to sign or revoke an advance directive as a condition of being insured or receiving health care.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Directives from other states",
+      "text": "An advance directive signed outside Arkansas is given effect in Arkansas if, when it was signed, it complied with either the Arkansas Healthcare Decisions Act or the laws of the state where it was signed.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "While you have capacity, you may revoke all or part of an advance directive at any time and in any manner that communicates an intent to revoke. An advance directive that conflicts with an earlier one revokes the earlier one to the extent of the conflict.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "divorce",
+      "label": "If your agent is your spouse",
+      "text": "A decree of annulment, divorce, dissolution of marriage or legal separation revokes an earlier designation of your spouse as your agent. This doesn't apply if the decree or your advance directive says otherwise.",
+      "source": "ar_code_compilation"
+    },
+    {
+      "id": "polst",
+      "label": "POLST (a medical order, not an advance directive)",
+      "text": "Arkansas also has a physician order for life-sustaining treatment (POLST) form for a patient who has a critical medical condition or a terminal illness and for whom a physician has determined a POLST is consistent with the patient's goals of care. The form is signed and dated by the patient or the patient's legal representative and by the patient's physician. Arkansas law says a POLST form is not intended to replace an advance directive.",
+      "source": "ar_code_compilation"
+    }
+  ],
+  "not_stated": [
+    "The Appointment of Health Care Agent Form PDF on healthy.arkansas.gov failed WebFetch (client_error) on 2026-12-06 and was not read; the page names it only from the Board of Health forms page. Read it at the AR re-check.",
+    "The Spanish versions of the forms (AdvanceCarePlanFormSp.pdf, AppointmentHealthCareAgentForm_Sp.pdf) were not read.",
+    "Whether the state's forms must be used, or other wording is fine: no source read says either way, so the page claims nothing.",
+    "The Board of Health forms were adopted October 24, 2013, before 2017 Act 974 amended sections 20-6-102 to 20-6-104; whether the Board revised the forms afterward is not stated on the forms page.",
+    "The ADH 'POLST – Advanced Directives' page says an Advance Directive must include the signatures of two witnesses and that no one else may complete the form for you; it does not mention notarization and does not say which law it describes (the Healthcare Decisions Act allows notarized or witnessed). Not used for any rule.",
+    "The Arkansas Rights of the Terminally Ill or Permanently Unconscious Act (20-17-201 and following, declarations) was not read; the page states only Healthcare Decisions Act rules.",
+    "Sections 20-6-113 to 20-6-117 of the Healthcare Decisions Act (including copies, effect of living wills and of durable powers of attorney) are not in the Medical Board compilation read; 2025 Act 202 (SB 178, surrogate access to records) was seen only on a lead site, and the compilation's history notes for 20-6-102 to 20-6-104 list only Acts 2013 No. 1264 and 2017 No. 974.",
+    "Who may be an agent (any limits on providers or facility staff serving as agent): not in the sections read.",
+    "Any Arkansas advance directive registry; notary fees: not stated, no price goes on the page.",
+    "Mississippi was tried first tonight: no official site carries the current Mississippi Code; the only official texts found were 1998 HB 546 (enacting the Uniform Health-Care Decisions Act) and 2005 SB 2420 (which rewrote the 41-41-209 form), so current rules couldn't be confirmed."
+  ],
+  "sources": {
+    "ar_code_compilation": {
+      "title": "Arkansas Medical Practices Act Statutes and Rules (Arkansas State Medical Board, revised 8/19/2025): Arkansas Code §§ 20-6-101 to 20-6-104 (Arkansas Healthcare Decisions Act) and §§ 20-6-301 to 20-6-307 (Arkansas Physician Order for Life-Sustaining Treatment Act)",
+      "url": "https://armedicalboard.adh.arkansas.gov/Professionals/pdf/mpa.pdf",
+      "read": "2026-12-06",
+      "note": "History notes: 20-6-101 Acts 2013 No. 1264; 20-6-102 to 20-6-104 Acts 2013 No. 1264 and 2017 No. 974; 20-6-301 to 20-6-307 Acts 2017 No. 504. Read in consecutive verbatim quotes (text near characters 235,000 to 390,000)."
+    },
+    "ar_act1264": {
+      "title": "Act 1264 of 2013 (SB 1013), creating the Arkansas Healthcare Decisions Act (Arkansas General Assembly)",
+      "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2013/Public/ACT1264.pdf",
+      "read": "2026-12-06",
+      "note": "Approved April 16, 2013. Section 2 (not codified) directs the State Board of Health to adopt forms. Original numbering; 2017 Act 974 later moved the witness rules to 20-6-103(c). Used as background only."
+    },
+    "ar_adh_forms_page": {
+      "title": "Healthcare Decision Forms, Arkansas State Board of Health (Arkansas Department of Health)",
+      "url": "https://healthy.arkansas.gov/boards-commissions/boards/health-arkansas-state-board-of/healthcare-decision-forms/",
+      "read": "2026-12-06"
+    },
+    "ar_adh_form": {
+      "title": "Advance Care Plan Form (Arkansas Department of Health)",
+      "url": "https://healthy.arkansas.gov/images/uploads/pdf/AdvanceCarePlanForm.pdf",
+      "read": "2026-12-06",
+      "note": "Undated on its face; the Board of Health forms page says the forms were adopted October 24, 2013."
+    }
+  },
+  "verified": {
+    "date": "2026-12-06",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-06",
+      "result": "pass",
+      "notes": "Separate agent read the Arkansas State Medical Board's Medical Practices Act Statutes and Rules (revised 8/19/2025; Ark. Code 20-6-101 to 104 and 20-6-303, 304, 307), the ADH Healthcare Decision Forms page and the Advance Care Plan Form on official arkansas.gov hosts, quoting word by word. First pass: 13/16 PASS, 3 NEEDS REWORD (living will definition dropped 'to be provided or withheld if the principal subsequently lacks decision-making capacity'; not_required said any 'insurer' where the statute lists specific insurers and plans; POLST said 'whose physician' for 'a physician'), plus prose fixes (friend-as-witness line now excludes agent and will beneficiaries; POLST lead-in uses 'critical medical condition or a terminal illness'; 'can include' for the advance directive definition). Second pass: all revised facts PASS, no prose problems."
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Next states (follow config.json → queue; Tennessee's neighbors first)
 
-Mississippi, Arkansas, Alabama (moved to the bottom 2026-12-05: Code of Alabama § 22-8A-4 unreadable through WebFetch, ROBOTS_UNREACHABLE on alisondb; ADPH form PDFs are 404 pages; find a readable official page with the full witness rules first).
+Alabama (moved to the bottom 2026-12-05: Code of Alabama § 22-8A-4 unreadable through WebFetch, ROBOTS_UNREACHABLE on alisondb; ADPH form PDFs are 404 pages; find a readable official page with the full witness rules first), Mississippi (tried 2026-12-06: no official current code site; only 1998 HB 546 and 2005 SB 2420 session bills; look for an agency-published compilation, e.g. a Mississippi licensing board's statute book, or a current MSDH form).
 After the neighbors: Micaiah picks, or follow the states people choose most on the waitlist form.
 
 ## Leads to check (not sources)
@@ -22,3 +22,4 @@ After the neighbors: Micaiah picks, or follow the states people choose most on t
 - 2026-12-03: North Carolina. At its re-check: read 2025 H 1115 (surfaced 2026-12-04), check 2025 H 349's status on ncleg.gov (would change witness/notary rules), read G.S. 90-321.1, and retry the sosnc.gov form PDFs.
 - 2026-12-04: Virginia. At its re-check: confirm 2026 SB 71 / SB 359 status on lis.virginia.gov, read the Virginia POST form (ris.dls.virginia.gov PDF) and the VDH POLST links, and re-read who runs registry filing (VDH page lists a third-party contact).
 - 2026-12-05: Missouri. At its re-check: find and read DHSS's advance health care directive form and directions (RSMo 459.016), read 404.810 and 404.805 (link between 404.705 and health care POAs), 459.025 (when a declaration is operative), 190.600 (which department), and the OHDNR form rule 19 CSR 30-40.600.
+- 2026-12-06: Arkansas. At its re-check: read the Appointment of Health Care Agent Form (client_error tonight) and the Spanish forms, the ADH 'POLST – Advanced Directives' page's two-witness wording vs. 20-6-103(c), 2025 Act 202 on arkleg, and the Rights of the Terminally Ill Act (20-17-201+).
