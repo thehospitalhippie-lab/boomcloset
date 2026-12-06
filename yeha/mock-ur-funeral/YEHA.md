@@ -52,7 +52,6 @@ about the offer. Any outside fact needs a linked source. No medical, legal or gr
 
 ### Guide backlog (take the top one, then delete it from this list)
 
-- what-to-say-at-a-mock-funeral — What to say when it's your turn to toast or roast. Link to /find-your-words/.
 - mock-funeral-breakup-divorce — A mock funeral for a breakup or divorce: laying the old life to rest (blue ocean: no competitor covers it). Keep it light and respectful; no counseling advice.
 
 Every guide gets an `seo_title` (60 characters max, main search phrase first) and a description of 50–155 characters in front matter. See yeha/SITE-PLAN.md for the site map and competitor notes.
