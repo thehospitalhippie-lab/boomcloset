@@ -122,6 +122,13 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   statutory form) or the agency page you did read; cite only what you read, link the agency's forms page,
   and log the unread file in `not_stated` for the re-check.
 
+## When no official text can be read (added 2026-12-07)
+
+- If a state's current signing and witness rules aren't on a readable official page (code site blocked or
+  only reachable by an unanswered redirect, agency form files 404, compilations that skip the act), log each
+  host and error, leave the state unbuilt, and stop early. An empty night is the correct result; never fill
+  the gap from Justia, FindLaw, hospitals or old session bills (from the AL 2026-12-05/07 and MS 2026-12-06/07 lessons).
+
 ## Weekly report (Sundays)
 
 The Sunday Yeha report has a Say It Once section: guides shipped this week and states live; waitlist
