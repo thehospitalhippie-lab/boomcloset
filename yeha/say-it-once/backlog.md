@@ -1,11 +1,14 @@
 # Say It Once guides backlog
 
-## Next states (follow config.json → queue; Tennessee's neighbors first)
+## Next states (follow config.json → queue; goal is all fifty states, changed 2026-12-08)
+
+Queue after the live neighbors: California, Texas, Florida, New York, Pennsylvania, Illinois, Ohio, Michigan, New Jersey, Washington, Arizona, Massachusetts, Indiana, Maryland, Wisconsin, Colorado, Minnesota, South Carolina, Louisiana, Oregon, Oklahoma, Connecticut, Utah, Iowa, Nevada, Kansas, New Mexico, Nebraska, Idaho, West Virginia, Hawaii, New Hampshire, Maine, Montana, Rhode Island, Delaware, South Dakota, North Dakota, Alaska, Vermont, Wyoming (largest population first), then Alabama and Mississippi.
+Pace: at one state or one re-check a night, the 43 remaining states take about six weeks if every night ships. Once most states are live, the 90-day re-checks alone take about half the nights.
 
 Alabama (moved to the bottom 2026-12-05: Code of Alabama § 22-8A-4 unreadable through WebFetch, ROBOTS_UNREACHABLE on alisondb; ADPH form PDFs are 404 pages; find a readable official page with the full witness rules first), Mississippi (tried 2026-12-06: no official current code site; only 1998 HB 546 and 2005 SB 2420 session bills; look for an agency-published compilation, e.g. a Mississippi licensing board's statute book, or a current MSDH form).
 Both remaining neighbors failed again 2026-12-07 (AL: admincode.alaleg.gov PROVENANCE_REQUIRED, ADPH PDFs 404; MS: MSBML 2026 compilation omits 41-41-2xx). Until Micaiah approves a readable route for AL/MS (e.g. pasting the alaleg.gov § 22-8A-4 link in a message so it can be fetched) or picks new states, nights will be empty except re-checks and live-state changes.
 Tried again 2026-12-08: ADPH's advance-directives.html page has only surrogate and DNAR rules; no new official AL or MS route found by search. Two empty nights in a row (12-07, 12-08) for the same reason; a third triggers the stall alert.
-After the neighbors: Micaiah picks, or follow the states people choose most on the waitlist form.
+Micaiah can reorder the queue at any time (for example by the states people choose most on the waitlist form).
 
 ## Leads to check (not sources)
 

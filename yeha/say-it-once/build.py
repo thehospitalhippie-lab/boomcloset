@@ -172,7 +172,8 @@ def main():
         f'<div class="card"><h2><a href="/say-it-once/advance-directive/{g["slug"]}/">{html.escape(n)}</a></h2>'
         f'<p>{html.escape(g["description"])}</p></div>' for c, n, g in built)
     coming = [cfg["states"][c]["name"] for c in cfg["queue"] if c not in live and c in cfg["states"]]
-    coming_html = (f"<p>Coming next: {html.escape(', '.join(coming))}. We publish a state only after "
+    coming_txt = ", ".join(coming[:6]) + (f", and {len(coming) - 6} more states" if len(coming) > 6 else "")
+    coming_html = (f"<p>Coming next: {html.escape(coming_txt)}. We publish a state only after "
                    "checking its rules against that state's own official pages.</p>") if coming else ""
     hub_body = ('<p class="eyebrow">Say It Once · Golden Soul Circus</p>\n'
                 "<h1>How to make an advance directive, free, state by state</h1>\n"
