@@ -62,7 +62,9 @@ off-limits.
 
 ## What it costs
 
-$250 per session, with a sliding scale available. Every booking includes **Find Your Words**, a guided
+There are three options: The Wake-Up Call ($125, 30 minutes, the guest of honor plus up to 3 people), the
+Mock (ur) Funeral ($250, 60 minutes, up to 15 guests, framed photo) and The Full Send-Off ($500, 90 minutes,
+up to 30 guests, with a closing sound bath and a keepsake video). A sliding scale is available. Every booking includes **Find Your Words**, a guided
 prep page for you and every guest, so people arrive with something to say. Full-price sessions help fund
 free and reduced-price sessions for families who can't pay full rate.
 

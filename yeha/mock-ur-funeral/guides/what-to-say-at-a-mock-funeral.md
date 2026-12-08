@@ -94,6 +94,6 @@ for saying goodbye to an old self. They don't diagnose, counsel or treat.
 
 ## Planning one?
 
-Sessions are $250, with a sliding scale available, and they can happen in a home, at a facility or as a
+Sessions run from $125 to $500, with a sliding scale available, and they can happen in a home, at a facility or as a
 community workshop. [Book a Mock (ur) Funeral](/mock-ur-funeral/#book) and every guest gets their words
 ready before the big day.

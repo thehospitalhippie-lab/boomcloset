@@ -62,7 +62,7 @@ then head out to dinner afterward with plenty to talk about.
 
 ## What it costs and what's included
 
-$250 per session, with a sliding scale available. Every booking includes **Find Your Words**, a guided
+Sessions run from $125 to $500, with a sliding scale available. Every booking includes **Find Your Words**, a guided
 prep page you can share with every guest, so nobody shows up to the Toast with nothing but "she's the best."
 Full-price sessions help fund free and reduced-price sessions for families who can't pay full rate, so your
 party helps someone else say goodbye too.

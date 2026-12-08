@@ -60,7 +60,9 @@ schedule.
 
 ## What it costs and what's included
 
-$250 per session, with a sliding scale available. Every booking includes **Find Your Words**, a guided prep
+Teams and workplaces start with The Full Send-Off: $500 for 90 minutes and up to 30 guests, with all three
+acts, a closing sound bath and a keepsake video. Groups over 30 get a custom quote, and a sliding scale is
+available. Every booking includes **Find Your Words**, a guided prep
 page you can share with every guest, so your team shows up with real toasts instead of "great
 collaborator." Full-price sessions help fund free and reduced-price sessions for families who can't pay
 full rate, so your offsite does a little good outside the office too.

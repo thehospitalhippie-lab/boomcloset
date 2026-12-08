@@ -80,7 +80,7 @@ Mock (ur) Funeral sessions are ceremony and education, not medical care or thera
 
 
 # Every Book link goes straight to the live Tally booking form (owner's choice, 2026-11-29).
-BOOK = "https://tally.so/r/peOv9y?source=guides"
+BOOK = "https://tally.so/r/peOv9y?source=guides&amp;program=Mock%20UR%20Funeral"
 
 
 def book_links(page):
@@ -142,9 +142,12 @@ Every guest chooses how far in they go, from <b>All in</b> to <b>witness only</b
 {art.occasion_cards()}
 
 <h2>What it costs</h2>
-<p>$250 per session, with a sliding scale available. Every booking includes <a href="/find-your-words/">Find Your Words</a>,
-a guided prep page for the host and every guest. Full-price sessions help fund free and reduced-price sessions for
-families who can't pay full rate, so every event you host helps someone else say goodbye too.</p>
+<p>Teams, member events and groups start with <b>The Full Send-Off</b>: $500 for 90 minutes and up to 30 guests, with all
+three acts, a closing sound bath and a keepsake video. Groups over 30 get a custom quote. Smaller bookings can choose the
+Mock (ur) Funeral ($250, up to 15 guests) or The Wake-Up Call ($125, up to 4 people). A sliding scale is available, and
+every booking includes <a href="/find-your-words/">Find Your Words</a>, a guided prep page for the host and every guest.
+Full-price sessions help fund free and reduced-price sessions for families who can't pay full rate, so every event you
+host helps someone else say goodbye too.</p>
 
 <h2>One honest note</h2>
 <p>This is ceremony, not therapy. Brad and Cass are your hosts for the hour, not anyone's nurses. They hold space for
@@ -170,7 +173,7 @@ def main():
             f'<p class="eyebrow"><a href="/mock-ur-funeral/guides/">Mock (ur) Funeral guides</a></p>\n'
             f"<h1>{html.escape(g['title'])}</h1>\n"
             + markdown.markdown(g["body"])
-            + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>'
+            + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · from $125</a></p>'
             + '\n<h2>More ways to say goodbye</h2>\n' + art.occasion_cards(skip=g["slug"])
             + '\n<p><a href="/mock-ur-funeral/guides/">See all ideas &amp; guides →</a></p>\n' + art.partner_strip()
         )
@@ -190,7 +193,7 @@ def main():
                 'Hosted by hospice nurses Brad and Cass Burns, in Nashville.</p>\n'
                 + art.GAP + '\n<h2>Pick your occasion</h2>\n' + art.occasion_cards()
                 + (('\n<h2>More guides</h2>\n' + more) if more else '')
-                + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · $250</a></p>\n'
+                + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · from $125</a></p>\n'
                 + art.partner_strip())
     (OUT / "index.html").write_text(book_links(PAGE.format(
         title="Mock (ur) Funeral ideas &amp; guides", seo_title="Living Funeral Party Ideas | Golden Soul Circus",

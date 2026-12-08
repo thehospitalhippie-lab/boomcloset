@@ -1265,7 +1265,7 @@
           <div class="accordion-panel" id="funeralMore" aria-hidden="true">
             <p>A facilitated, three-act experience — Toast, Roast, and Prost — sixty minutes to say what you've been waiting to say, and hear what you've needed to hear. Every booking includes <b>Find Your Words</b>, a guided prep page that helps each guest write their Toast, Roast and Prost before the day. We send it as soon as you book.</p>
             <p>Bring just your household or the whole crew. It works at a bedside, a living room, a staff retreat, a church hall or a classroom, and no one has to be sick to take part. Everybody dies, so everybody's invited.</p>
-            <ul class="ticket-facts"><li>60 minutes</li><li>Solo, family or group</li><li>$250</li><li>Framed photo included</li></ul>
+            <ul class="ticket-facts"><li>30, 60 or 90 minutes</li><li>Solo, family or group</li><li>$125 · $250 · $500</li><li>Framed photo from $250</li></ul>
             <p><a href="mock-ur-funeral/" target="_top">See the full Mock UR Funeral page →</a></p>
           <div class="panel-funnel"><p class="panel-funnel__lead">Sixty minutes. Three acts. Led by hospice nurses.</p><div class="panel-funnel__actions"><button type="button" class="btn btn--primary js-book" data-program="Mock UR Funeral">Book a Mock UR Funeral</button><a class="btn btn--outline" href="mock-ur-funeral/" >See the full show</a></div><button type="button" class="panel-close js-close-panel" aria-label="Close this section">Close <span aria-hidden="true">&times;</span></button></div></div>
         </div>
@@ -2108,7 +2108,7 @@
   };
   function tallyFor(program, note){
     const q = new URLSearchParams({source: 'website'});
-    if(program && TALLY_BOOK[program]) return TALLY_BOOK[program] + '?' + q.toString();
+    if(program && TALLY_BOOK[program]){ if(program === 'Mock UR Funeral') q.set('program', program); return TALLY_BOOK[program] + '?' + q.toString(); }
     if(program && !/^Not sure yet/.test(program)) q.set('program', program);
     if(note) q.set('note', note);
     return 'https://tally.so/r/peOv9y?' + q.toString();

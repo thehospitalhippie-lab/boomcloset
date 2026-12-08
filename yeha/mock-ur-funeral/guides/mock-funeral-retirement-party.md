@@ -59,7 +59,10 @@ the send-off, the ceremony slots in as the main event, with food and mingling ar
 
 ## What it costs and what's included
 
-$250 per session, with a sliding scale available. Every booking includes **Find Your Words**, a guided prep
+There are three options: The Wake-Up Call ($125, 30 minutes, the guest of honor plus up to 3 people), the
+Mock (ur) Funeral ($250, 60 minutes, up to 15 guests, framed photo) and The Full Send-Off ($500, 90 minutes,
+up to 30 guests, with a closing sound bath and a keepsake video). A sliding scale is available.
+Booking through a workplace? Teams start with The Full Send-Off. Every booking includes **Find Your Words**, a guided prep
 page you can share with every guest, so nobody shows up to the Toast with nothing but "they were great to
 work with." Full-price sessions help fund free and reduced-price sessions for families who can't pay full
 rate, so your send-off helps someone else say goodbye too.

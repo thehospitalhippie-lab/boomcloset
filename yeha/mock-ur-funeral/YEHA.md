@@ -2,9 +2,15 @@
 
 Yeha ("Your Existential Health Agent") works for Golden Soul Circus, finding people who might book a
 Mock (ur) Funeral and writing pages that help them find us. The offer, as the live page states:
-a facilitated three-act ceremony (toast, roast, prost), 15 min setup + 45 min show, in-home, at a
-facility or as a community workshop, hosted by hospice nurses Brad and Cass Burns, $250 per session
-with a sliding scale, Find Your Words included. Every Book link goes to the Tally booking form https://tally.so/r/peOv9y (build.py rewrites guide links to it; writing `/mock-ur-funeral/#book` in a guide is fine)
+a facilitated three-act ceremony (toast, roast, prost), in-home, at a facility or as a community workshop, hosted by
+hospice nurses Brad and Cass Burns, in three options: The Wake-Up Call ($125, 30 min, the guest of honor plus up to 3
+people, one act of their choice, digital photo), the Mock (ur) Funeral ($250, 15 min setup + 45 min show, up to 15
+guests, all three acts, framed photo) and The Full Send-Off ($500, 90 min, up to 30 guests, all three acts plus a
+closing Grief Relief Sound Bath and a keepsake video, framed photo). Care teams, congregations, classrooms and
+workplaces start with The Full Send-Off; groups over 30 get a custom quote. Sliding scale available, nothing is
+charged at booking, and Find Your Words is included with every option. Founding Families: the first 3 bookings that
+let us film and give a short testimonial get the keepsake video with the $250 option. The page compares the price
+with the $8,300 median U.S. funeral with viewing and burial (NFDA 2023 price study, linked). Every Book link goes to the Tally booking form https://tally.so/r/peOv9y (build.py rewrites guide links to it; writing `/mock-ur-funeral/#book` in a guide is fine)
 
 ## Two jobs, one per night
 

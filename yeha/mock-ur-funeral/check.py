@@ -11,7 +11,7 @@ Checks each guide source against the Page rules in YEHA.md:
 - body is 400-800 words
 - says "ceremony, not therapy"
 - links to booking (the Tally form, BOOK below) in the built page, and no leftover on-site #book links
-- states no price other than $250 (the live offer)
+- states no price other than the live offer ($125, $250 or $500) or the $8,300 NFDA funeral median
 - no unfinished placeholders ([Insert ...], TODO, TK, lorem) and no medical/legal advice phrasing
 - every outside link is https
 - the built page exists, is in sitemap.xml and is linked from the guides index
@@ -26,7 +26,7 @@ SRC = ROOT / "yeha" / "mock-ur-funeral" / "guides"
 OUT = ROOT / "mock-ur-funeral" / "guides"
 SITE = "https://" + (ROOT / "CNAME").read_text().strip()
 
-BOOK = "https://tally.so/r/peOv9y?source=guides"
+BOOK = "https://tally.so/r/peOv9y?source=guides&amp;program=Mock%20UR%20Funeral"
 PLACEHOLDER = re.compile(r"\[(insert|add|todo|tbd|placeholder)[^\]]*\]|\bTODO\b|\bTBD\b|\bTK\b|lorem ipsum", re.I)
 ADVICE = re.compile(r"\b(you should (see|stop|start) (a|your) (doctor|therapist)|this is legal advice)\b", re.I)
 
@@ -69,8 +69,8 @@ def main():
         if not re.search(r"ceremony,? not therapy", body, re.I):
             problems.append(f'{name}: missing "ceremony, not therapy"')
         for price in set(re.findall(r"\$\s?(\d[\d,]*)", body)):
-            if price.replace(",", "") != "250":
-                problems.append(f"{name}: states ${price}; the live offer is $250")
+            if price.replace(",", "") not in {"125", "250", "500", "8300"}:
+                problems.append(f"{name}: states ${price}; the live offer is $125, $250 or $500")
         if PLACEHOLDER.search(body):
             problems.append(f"{name}: unfinished placeholder: {PLACEHOLDER.search(body).group(0)}")
         if ADVICE.search(body):
