@@ -132,7 +132,8 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
 
 - If a state's current signing and witness rules aren't on a readable official page (code site blocked or
   only reachable by an unanswered redirect, agency form files 404, compilations that skip the act), log each
-  host and error, leave the state unbuilt, and stop early. An empty night is the correct result; never fill
+  host and error, leave the state unbuilt, and move on to the next state in the queue (since 2026-12-08;
+  an empty night is still correct if no state can be verified). Never fill
   the gap from Justia, FindLaw, hospitals or old session bills (from the AL 2026-12-05/07 and MS 2026-12-06/07 lessons).
 
 ## Weekly report (Sundays)
