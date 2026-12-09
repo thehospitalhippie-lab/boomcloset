@@ -1,0 +1,158 @@
+{
+  "code": "TX",
+  "status": "verified",
+  "form": {
+    "title": "Advance Directives forms page, Texas Health and Human Services (Directive to Physicians and Family or Surrogates - Living Will; Medical Power of Attorney Designation of Health Care Agent)",
+    "url": "https://fhb.hhs.texas.gov/forms/advance-directives",
+    "source": "tx_hhs_forms_page"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's forms",
+      "text": "Texas Health and Human Services lists its advance directive forms on one page, including the Directive to Physicians and Family or Surrogates (Living Will) and the Medical Power of Attorney Designation of Health Care Agent (MPOA). You can download them from Texas Health and Human Services' website.",
+      "source": "tx_hhs_forms_page"
+    },
+    {
+      "id": "form_dates",
+      "label": "Form dates",
+      "text": "Texas Health and Human Services shows an effective date of 5/2024 for both the Directive to Physicians and Family or Surrogates (Living Will) and the Medical Power of Attorney Designation of Health Care Agent.",
+      "source": "tx_hhs_form_pages"
+    },
+    {
+      "id": "law",
+      "label": "The law behind it",
+      "text": "These rules come from Chapter 166 of the Texas Health and Safety Code. The law says a written directive may be in the form set out in section 166.033, and a medical power of attorney must be in substantially the form set out in section 166.164.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "A competent adult may at any time sign a written directive (a living will). Under the medical power of attorney law, the principal (the person naming an agent) is an adult who has signed a medical power of attorney.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "For a written directive or a medical power of attorney, you sign in the presence of two witnesses who qualify under the witness rules, and the witnesses sign it too. Instead of signing in front of witnesses, you may sign it and have your signature acknowledged before a notary public.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "signing_help",
+      "label": "If you can't sign a medical power of attorney yourself",
+      "text": "If you are physically unable to sign a medical power of attorney, another person may sign it with your name, in your presence and at your express direction.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "Each witness must be a competent adult. At least one of the two witnesses must not be any of these: a person you designated to make a health care or treatment decision for you; a person related to you by blood or marriage; a person entitled to any part of your estate after your death under a will or codicil you signed or by operation of law; your attending physician; an employee of your attending physician; an employee of a health care facility where you are a patient, if the employee provides direct patient care to you or is an officer, director, partner or business office employee of the facility or its parent organization; or a person who, when you sign, has a claim against any part of your estate after your death.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "agent_limits",
+      "label": "Who can't act as your agent",
+      "text": "A person may not act as your agent while serving as your health care provider or your residential care provider. An employee of your health care provider or of your residential care provider may not act as your agent either, unless that person is your relative.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can act",
+      "text": "Your agent may act only if your attending physician certifies in writing, and files the certification in your medical record, that based on the physician's reasonable medical judgment you are incompetent.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "agent_duty",
+      "label": "How your agent decides",
+      "text": "After consulting your attending physician and other health care providers, your agent makes a health care decision according to the agent's knowledge of your wishes, including your religious and moral beliefs. If the agent does not know your wishes, the agent decides according to the agent's assessment of your best interests.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "objection",
+      "label": "Your objection still counts",
+      "text": "Treatment may not be given to you or withheld from you if you object, whether or not a medical power of attorney is in effect and whether or not you are competent at the time.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "tell_doctor",
+      "label": "Tell your doctor",
+      "text": "If you sign a written directive, you must tell your attending physician it exists. If you are incompetent or otherwise mentally or physically unable to communicate, another person may tell the physician. The attending physician must make the directive part of your medical record.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "not_required",
+      "label": "No one can make you sign one",
+      "text": "A physician, health facility, health care provider, insurer or health care service plan may not require you to sign an advance directive as a condition for getting insurance for health care services or receiving health care services.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Directives from other states",
+      "text": "An advance directive validly signed in another state gets the same effect in Texas as one validly signed under Texas law. This does not allow health care that Texas law otherwise prohibits.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind: living will",
+      "text": "You may revoke a written directive at any time, whatever your mental state or competency. You can do it by canceling, defacing or otherwise destroying it (or having someone in your presence do that at your direction), by signing and dating a written revocation, or by saying out loud that you intend to revoke it. A written or spoken revocation takes effect only when you, or someone acting for you, tells your attending physician. A written one also takes effect if it is mailed to the physician.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "change_mpoa",
+      "label": "Changing your mind: medical power of attorney",
+      "text": "A medical power of attorney is revoked if you tell your agent or a licensed or certified health or residential care provider, out loud or in writing, or do any other act showing a specific intent to revoke it, whatever your competency or mental state. Signing a newer medical power of attorney also revokes it.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "divorce",
+      "label": "If your agent is your spouse",
+      "text": "If your marriage to your agent is dissolved, annulled or declared void, your agent's authority is revoked. This doesn't apply if your medical power of attorney says otherwise.",
+      "source": "tx_hs166"
+    },
+    {
+      "id": "ooh_dnr",
+      "label": "Other forms on the same page",
+      "text": "The same Texas Health and Human Services page also lists a Declaration for Mental Health Treatment, an Out-of-Hospital Do-Not-Resuscitate (OOH-DNR) Order and a Statutory Durable Power of Attorney.",
+      "source": "tx_hhs_forms_page"
+    }
+  ],
+  "not_stated": [
+    "The form PDFs themselves (directive-to-physicians-and-family-or-surrogates-living-will-english.pdf and medical-power-of-attorney-designation-of-health-care-agent-mpoa-english.pdf on fhb.hhs.texas.gov) did not come back in any search on 2026-12-09, so they were not fetched or read; the page links the HHS forms page. Read them at the TX re-check.",
+    "The Directive form page also shows 'Updated: 12/2015' under Instructions, next to the 5/2024 effective date; what each date covers isn't explained.",
+    "Section 166.163 did not appear in the text read; 2027 HB 1163 (90R, filed) would add a new 166.163 and change 166.164 for medical powers of attorney signed on or after Sept. 1, 2027. Not law tonight; watch it.",
+    "The Out-of-Hospital DNR order, the Declaration for Mental Health Treatment and the Statutory Durable Power of Attorney rules were not read; the page only names them.",
+    "Directives for people younger than 18 (section 166.035) were not read in full; the page claims nothing about minors.",
+    "Whether the HHS forms must be used for a directive: section 166.033 says 'may be in the following form'; the page says no more than that.",
+    "Copies: no section read says a copy has the same effect as the original; the page claims nothing about copies.",
+    "Any Texas advance directive registry; notary fees: not stated, no price goes on the page.",
+    "California was tried first tonight and left unbuilt: leginfo.legislature.ca.gov (Probate Code 4673, 4674, 4701; AB 1029 and AB 2352 bill pages) failed WebFetch with client_error, and the Attorney General's form on oag.ca.gov carries the 2018 version of section 4701 (Stats. 2018, ch. 287), which predates the 2023 amendment (Stats. 2023, ch. 171, AB 1029, seen only on legiscan), so current California law couldn't be confirmed on an official page."
+  ],
+  "sources": {
+    "tx_hs166": {
+      "title": "Texas Health and Safety Code, Chapter 166 (Advance Directives): §§ 166.003, 166.005, 166.007, 166.032, 166.033, 166.042, 166.151, 166.152, 166.153, 166.154, 166.155, 166.164 (Texas Legislature, Texas Constitution and Statutes)",
+      "url": "https://tcss.legis.texas.gov/Docs/HS/htm/HS.166.htm",
+      "read": "2026-12-09",
+      "note": "Read in consecutive verbatim quotes (offsets 0 and 100000). Latest history notes seen: 166.003 and 166.032 amended 2015 (H.B. 3074); 166.154 amended 2009 (H.B. 2585); 166.164 amended 2017 (H.B. 995); no 2023 or 2025 notes in Subchapter D. WebFetch served a stored copy retrieved 2026-12-07."
+    },
+    "tx_hhs_forms_page": {
+      "title": "Advance Directives forms, Texas Health and Human Services",
+      "url": "https://fhb.hhs.texas.gov/forms/advance-directives",
+      "read": "2026-12-09"
+    },
+    "tx_hhs_form_pages": {
+      "title": "Directive to Physicians and Family or Surrogates - Living Will and Medical Power of Attorney Designation of Health Care Agent (MPOA) form pages, Texas Health and Human Services",
+      "url": "https://fhb.hhs.texas.gov/forms/advance-directives/directive-physicians-family-or-surrogates-living-will",
+      "read": "2026-12-09",
+      "note": "MPOA page read at https://fhb.hhs.texas.gov/node/66956 (canonical /forms/advance-directives/medical-power-attorney-designation-health-care-agent-mpoa); both show Effective Date 5/2024."
+    }
+  },
+  "verified": {
+    "date": "2026-12-09",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-09",
+      "result": "pass",
+      "notes": "Separate agent read Texas Health and Safety Code chapter 166 on tcss.legis.texas.gov (both halves, word by word) and the Texas HHS advance directive forms page and both form pages on fhb.hhs.texas.gov. First pass: 15/17 PASS, 2 NEEDS REWORD (tell_doctor dropped the 'incompetent' case of 166.032(d); change dropped 166.042(b)-(c): a written or oral revocation takes effect only when the attending physician is notified, or a written one is mailed), plus prose fixes (agent limits apply 'while' serving as provider; alternate agents not in any fact, removed; 'reasonable medical judgment' restored). Second pass: both facts PASS; one prose reword (revocation line must say you or someone acting for you tells the physician), applied as worded."
+    }
+  }
+}
