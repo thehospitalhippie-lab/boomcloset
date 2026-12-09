@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -58,6 +58,25 @@
    "source_title": "First Presbyterian Church Nashville: Advent",
    "checked": "2026-11-29",
    "confidence": "official"
+  },
+  {
+   "id": "brentwood-umc-longest-night-2026",
+   "title": "The Longest Night Service",
+   "host": "Brentwood United Methodist Church",
+   "type": "remembrance",
+   "start": "2026-12-20T16:00",
+   "end": "",
+   "venue": "Chapel, Brentwood United Methodist Church",
+   "address": "309 Franklin Road, Brentwood, TN 37027",
+   "format": "In person and online",
+   "cost": "Not stated",
+   "summary": "A service of healing and hope near the winter solstice for anyone facing loss, life changes or illness that make the holidays hard, with optional Communion and candle lighting.",
+   "how_to_show_up": "Come as you are, in the chapel or on the church's Online Worship stream. Pastors and Stephen Ministers are on hand, per the church's page.",
+   "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
+   "source_url": "https://bumc.net/advent",
+   "source_title": "Brentwood UMC: Advent 2026",
+   "checked": "2026-12-09",
+   "confidence": "official"
   }
  ],
  "series": [
@@ -103,11 +122,11 @@
    "host": "Nashville Mortal Matters (Meetup)",
    "type": "death-cafe",
    "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
-   "next": "No upcoming date was posted as of Dec 5; the Meetup page returned \"Group not found\" when checked Dec 5.",
+   "next": "No upcoming date was posted as of Dec 9; the newest Dying to Discuss listing found on Ticket Tailor was a dinner edition on Feb. 9, 2026, and the Meetup page returned \"Group not found\" when checked Dec 5.",
    "contact": "Meetup: Nashville Mortal Matters",
    "source_url": "https://www.meetup.com/nashville-mortal-matters",
    "source_title": "Nashville Mortal Matters on Meetup",
-   "checked": "2026-12-05"
+   "checked": "2026-12-09"
   },
   {
    "id": "griefshare-nashville",
@@ -141,11 +160,11 @@
    "host": "Open Table Nashville",
    "type": "vigil",
    "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-   "status": "The 2026 date wasn't posted as of Dec 8.",
+   "status": "The 2026 date wasn't posted as of Dec 9.",
    "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
    "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
    "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   {
    "id": "alive-holiday-grief",
@@ -177,10 +196,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "The 2026 session wasn't posted as of Dec 6 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
+   "status": "The 2026 session wasn't posted as of Dec 9 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-12-06"
+   "checked": "2026-12-09"
   }
  ],
  "faq": [
