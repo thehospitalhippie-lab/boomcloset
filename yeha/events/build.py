@@ -343,6 +343,9 @@ def main():
     page = _muf.PAGE.format(title=esc("Nashville death-positive & grief events"), seo_title=esc(SEO_TITLE),
                             desc=esc(SEO_DESC), url=f"{SITE}/events/", css=BASE_CSS + EXTRA_CSS, body=body)
     page = page.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
+    page = page.replace("/assets/og/mock-ur-funeral.png", "/assets/og/events.png").replace(
+        "Mock (ur) Funeral: toast, roast, prost. A living funeral from Nashville hospice nurses.",
+        "Death Cafes, grief groups and memorials in Nashville, checked and dated.")
     page = page.replace("</head>", jsonld(upcoming) + faq_jsonld(data) + "\n</head>", 1).replace("</body>", FILTER_JS + "</body>", 1)
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(page)
