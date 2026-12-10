@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
+  {
+   "id": "christpres-blue-christmas-2026",
+   "title": "Blue Christmas Service",
+   "host": "Christ Presbyterian Church (Cool Springs campus)",
+   "type": "remembrance",
+   "start": "2026-12-16T18:30",
+   "end": "",
+   "venue": "Christ Presbyterian Church, Cool Springs campus",
+   "address": "",
+   "format": "In person",
+   "cost": "Not stated",
+   "summary": "A Blue Christmas service at the church's Cool Springs campus, a quieter service for people finding the holidays hard.",
+   "how_to_show_up": "Check the church's locations page for the Cool Springs address before you go.",
+   "caveat": "The church's page lists \"Wednesday, Dec. 16\" without a description; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
+   "source_url": "https://christpres.org/christmas/",
+   "source_title": "Christ Presbyterian Church: Christmas services",
+   "checked": "2026-12-10",
+   "confidence": "official"
+  },
   {
    "id": "west-end-umc-longest-night-2026",
    "title": "Service of the Longest Night",
@@ -22,22 +41,22 @@
    "confidence": "official"
   },
   {
-   "id": "christpres-blue-christmas-2026",
-   "title": "Blue Christmas Service",
-   "host": "Christ Presbyterian Church (Cool Springs campus)",
+   "id": "brentwood-umc-longest-night-2026",
+   "title": "The Longest Night Service",
+   "host": "Brentwood United Methodist Church",
    "type": "remembrance",
-   "start": "2026-12-16T18:30",
+   "start": "2026-12-20T16:00",
    "end": "",
-   "venue": "Christ Presbyterian Church, Cool Springs campus",
-   "address": "",
-   "format": "In person",
+   "venue": "Chapel, Brentwood United Methodist Church",
+   "address": "309 Franklin Road, Brentwood, TN 37027",
+   "format": "In person and online",
    "cost": "Not stated",
-   "summary": "A Blue Christmas service at the church's Cool Springs campus, a quieter service for people finding the holidays hard.",
-   "how_to_show_up": "Check the church's locations page for the Cool Springs address before you go.",
-   "caveat": "The church's page lists \"Wednesday, Dec. 16\" without a description; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
-   "source_url": "https://christpres.org/christmas/",
-   "source_title": "Christ Presbyterian Church: Christmas services",
-   "checked": "2026-11-29",
+   "summary": "A service of healing and hope near the winter solstice for anyone facing loss, life changes or illness that make the holidays hard, with optional Communion and candle lighting.",
+   "how_to_show_up": "Come as you are, in the chapel or on the church's Online Worship stream. Pastors and Stephen Ministers are on hand, per the church's page.",
+   "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
+   "source_url": "https://bumc.net/advent",
+   "source_title": "Brentwood UMC: Advent 2026",
+   "checked": "2026-12-09",
    "confidence": "official"
   },
   {
@@ -60,23 +79,23 @@
    "confidence": "official"
   },
   {
-   "id": "brentwood-umc-longest-night-2026",
-   "title": "The Longest Night Service",
-   "host": "Brentwood United Methodist Church",
-   "type": "remembrance",
-   "start": "2026-12-20T16:00",
+   "id": "larkspur-death-over-donuts-wintering-2027",
+   "title": "Death Over Donuts: Wintering",
+   "host": "Larkspur Conservation",
+   "type": "death-cafe",
+   "start": "2027-01-21T11:00",
    "end": "",
-   "venue": "Chapel, Brentwood United Methodist Church",
-   "address": "309 Franklin Road, Brentwood, TN 37027",
-   "format": "In person and online",
-   "cost": "Not stated",
-   "summary": "A service of healing and hope near the winter solstice for anyone facing loss, life changes or illness that make the holidays hard, with optional Communion and candle lighting.",
-   "how_to_show_up": "Come as you are, in the chapel or on the church's Online Worship stream. Pastors and Stephen Ministers are on hand, per the church's page.",
-   "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
-   "source_url": "https://bumc.net/advent",
-   "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-09",
-   "confidence": "official"
+   "venue": "Larkspur Library and Learning Center",
+   "address": "",
+   "format": "In person",
+   "cost": "Free",
+   "summary": "Larkspur's monthly Death Cafe-style conversation about death, loss and grief, this month on the theme of wintering.",
+   "how_to_show_up": "Register free on Larkspur's Eventbrite page before you go.",
+   "caveat": "Larkspur's Eventbrite listing shows \"Thu, Jan 21 • 11:00 AM\" with no year; Jan. 21 falls on a Thursday in 2027. Confirm on the listing before you go.",
+   "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
+   "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
+   "checked": "2026-12-10",
+   "confidence": "listing"
   }
  ],
  "series": [
@@ -98,11 +117,11 @@
    "host": "Larkspur Conservation",
    "type": "death-cafe",
    "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-   "next": "Larkspur's Eventbrite page lists Death Over Donuts: Wintering on Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the listing shows no year). Nothing posted for December as of Dec 8.",
+   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the Eventbrite listing shows no year; Jan. 21 is a Thursday in 2027). Nothing posted for December as of Dec 10.",
    "contact": "Eventbrite: Larkspur Conservation",
    "source_url": "https://www.eventbrite.co.uk/o/larkspur-conservation-58158156153",
    "source_title": "Larkspur Conservation (Eventbrite organizer page)",
-   "checked": "2026-12-08"
+   "checked": "2026-12-10"
   },
   {
    "id": "until-death-last-chapter",
@@ -134,11 +153,11 @@
    "host": "Nashville-area churches, through GriefShare",
    "type": "grief-support",
    "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
-   "next": "Start dates vary by church; GriefShare's Nashville page lists current and upcoming groups.",
+   "next": "New groups listed on GriefShare's Nashville page as of Dec 10: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3. Check each church's listing to register.",
    "contact": "find.griefshare.org → Nashville, TN",
    "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
    "source_title": "GriefShare: groups in Nashville, Tennessee",
-   "checked": "2026-12-04"
+   "checked": "2026-12-10"
   }
  ],
  "annual": [
@@ -184,7 +203,7 @@
    "host": "Nashville-area churches, through GriefShare",
    "type": "grief-support",
    "when": "Each November–December, several Nashville churches host a one-time Surviving the Holidays seminar for people grieving a loved one, in person or online. Faith-based.",
-   "status": "The 2026 Nashville-area sessions found on GriefShare (Brentwood Baptist and Otter Creek Church of Christ, both in Brentwood) were held Nov. 17. No December 2026 session was posted as of Dec 7.",
+   "status": "The 2026 Nashville-area sessions found on GriefShare (Brentwood Baptist and Otter Creek Church of Christ, both in Brentwood) were held Nov. 17. No December 2026 session was listed on GriefShare's Nashville page as of Dec 10.",
    "how_to_show_up": "Register through the church's GriefShare listing.",
    "source_url": "https://griefshare.org/groups/247360",
    "source_title": "GriefShare: Grace Church of the Nazarene, Surviving the Holidays (past example)",
