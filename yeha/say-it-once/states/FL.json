@@ -1,0 +1,169 @@
+{
+  "code": "FL",
+  "status": "verified",
+  "form": {
+    "title": "Advance Directives consumer guide, Florida Agency for Health Care Administration (FloridaHealthFinder), with links to sample Living Will and Designation of Health Care Surrogate forms",
+    "url": "https://quality.healthfinder.fl.gov/report-guides/advance-directives",
+    "source": "fl_ahca_guide"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's forms",
+      "text": "The Florida Agency for Health Care Administration's advance directives guide links to sample forms, including a Living Will and a Designation of Health Care Surrogate. You can download them from the agency's FloridaHealthFinder website.",
+      "source": "fl_ahca_guide"
+    },
+    {
+      "id": "law",
+      "label": "The law behind it",
+      "text": "These rules come from Chapter 765 of the Florida Statutes. The law says a living will may, but need not, be in the form set out in section 765.303, and a designation of a health care surrogate may, but need not, be in the form set out in section 765.203.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Any competent adult may, at any time, make a living will directing the providing, withholding or withdrawal of life-prolonging procedures in the event that the person has a terminal condition, has an end-stage condition or is in a persistent vegetative state. The law defines the principal (the person making an advance directive) as a competent adult, and a surrogate as any competent adult the principal expressly designates.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal: health care surrogate",
+      "text": "A written designation of a health care surrogate must be signed by you in the presence of two subscribing adult witnesses. If you are unable to sign, you may, in the presence of witnesses, direct another person to sign your name. An exact copy must be given to your surrogate.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to make it legal: living will",
+      "text": "A living will must be signed by you in the presence of two subscribing witnesses. If you are physically unable to sign, one of the witnesses must sign your name for you, in your presence and at your direction.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "For a health care surrogate designation, the person you name as surrogate may not act as a witness, and at least one witness must be neither your spouse nor a blood relative. For a living will, one of the two witnesses must be neither your spouse nor a blood relative.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "lawyer",
+      "label": "Do you need a lawyer?",
+      "text": "The Agency for Health Care Administration's guide says the steps are simple and you don't need an attorney, though you can talk to one if you want.",
+      "source": "fl_ahca_guide"
+    },
+    {
+      "id": "alternate",
+      "label": "A backup surrogate",
+      "text": "Your designation may also name an alternate surrogate, if the designation is explicit. The alternate may take on the duties if your surrogate is not willing, able or reasonably available. Not naming an alternate does not make the designation invalid.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "when",
+      "label": "When your surrogate can act",
+      "text": "Your surrogate's authority begins when your primary or attending physician evaluates you and concludes you lack capacity, or right away if your document says the authority can be used immediately without a finding of incapacity. If the evaluating physician has a question about whether you lack capacity, a second physician must also evaluate your capacity. If that physician agrees you lack capacity, both evaluations go in your medical record.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "your_say",
+      "label": "Your own decisions come first",
+      "text": "While you have capacity, your own health care decisions take precedence over your surrogate's decisions if the two materially conflict.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "agent_duty",
+      "label": "How your surrogate decides",
+      "text": "Your surrogate must consult promptly with your health care providers to provide informed consent, and make only the health care decisions your surrogate believes you would have made under the circumstances if you were able. If there is no indication of what you would have chosen, the surrogate may consider your best interest in deciding to withhold or withdraw treatment.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "tell_doctor",
+      "label": "Tell your doctor",
+      "text": "It is your responsibility to arrange for your primary physician to be told that you made a living will. If you are physically or mentally incapacitated when admitted to a health care facility, any other person may tell the physician or facility. Your primary physician or a health care facility that is told must promptly make the living will, or a copy, part of your medical records.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "duration",
+      "label": "How long a surrogate designation lasts",
+      "text": "Unless the document states a time it ends, a surrogate designation stays in effect until you revoke it.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "not_required",
+      "label": "No one can make you sign one",
+      "text": "A health care provider or health care facility may not require you to make an advance directive, or to make a new one using the facility's or provider's forms.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Directives from other states",
+      "text": "An advance directive signed in another state in compliance with the law of that state or of Florida is validly executed for the purposes of Florida's advance directive law.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "While competent, you may change or revoke an advance directive at any time: by a signed, dated writing; by physically canceling or destroying it, yourself or by someone else in your presence and at your direction; by saying out loud that you intend to change or revoke it; or by signing a later advance directive that is materially different. A change or revocation takes effect when it is communicated to your surrogate, health care provider or health care facility.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "divorce",
+      "label": "If your surrogate is your spouse",
+      "text": "If your marriage is dissolved or annulled, your former spouse's designation as your surrogate is revoked. This doesn't apply if your advance directive or the order of dissolution or annulment says otherwise.",
+      "source": "fl_ch765"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "The Agency for Health Care Administration's guide suggests setting up a file to keep a copy of your advance directive and giving copies to people such as your surrogate and your health care providers.",
+      "source": "fl_ahca_guide"
+    }
+  ],
+  "not_stated": [
+    "Notary: none of the chapter 765 sections read mention a notary for a living will or surrogate designation; the page claims nothing either way.",
+    "The sample form PDFs the AHCA guide links to are hosted on fhfstore.blob.core.windows.net, not a Florida government domain; they were not fetched or cited. The page links the AHCA guide instead.",
+    "The AHCA guide says changes 'should be written, signed and dated', while section 765.104 also allows an oral expression of intent; the page states only the statute's list.",
+    "The Department of Health's copy of the AHCA brochure (palmbeach.floridahealth.gov health-care-advance-directives-english.pdf) failed WebFetch with client_error; not read.",
+    "The 2026 Florida Statutes chapter 765 page on flsenate.gov came back as an index only; section text was read from the 2025 Florida Statutes. The 2026 session citator (leg.state.fl.us, dated 09/17/2026) lists chapter 765 sections only against 2026 bills with no chapter law (SB 312 / HB 369 died 3/13/2026; SB 1156, HB 1207, SB 1308, HB 1151 not read), and the 2026 text of 765.101 shows no 2026 change.",
+    "Who may be a surrogate beyond 'competent adult'; the minor-surrogate form; the mental health surrogate rule in 765.202(5); anatomical gifts; DNRO or other medical orders; any Florida registry: not covered on the page.",
+    "The 765.204(3) duty of a non-spouse surrogate to notify the spouse or adult children was read but left off the page for length.",
+    "California was tried first tonight and left unbuilt for the second time (moved to the end of the queue): no ca.gov copy of current Probate Code 4673-4675 or 4701 came back in search; the CDPH nursing-home residents' rights page has only a partial, garbled witness rule and no date."
+  ],
+  "sources": {
+    "fl_ch765": {
+      "title": "Florida Statutes, Chapter 765 (Health Care Advance Directives), 2025 edition: ss. 765.101, 765.104, 765.110, 765.112, 765.202, 765.203, 765.204, 765.205, 765.302, 765.303 (The Florida Senate)",
+      "url": "https://flsenate.gov/Laws/Statutes/2025/Chapter765/All",
+      "read": "2026-12-10",
+      "note": "Read in consecutive verbatim quotes. History notes: 765.202 last amended ch. 2015-153; 765.302 ch. 2015-153; 765.104 ch. 2015-153; 765.112 ch. 92-199."
+    },
+    "fl_765_101_2026": {
+      "title": "2026 Florida Statutes, s. 765.101 Definitions (The Florida Senate)",
+      "url": "https://m.flsenate.gov/statutes/765.101",
+      "read": "2026-12-10",
+      "note": "History note ends s. 60, ch. 2022-4; no 2026 chapter law."
+    },
+    "fl_citator_2026": {
+      "title": "2026 Session Citator, Florida Legislature (Online Sunshine)",
+      "url": "https://www.leg.state.fl.us/data/session/2026/citator/Daily/citator.pdf",
+      "read": "2026-12-10",
+      "note": "Dated 09/17/2026. Chapter 765 entries list bills only, no chapter law numbers."
+    },
+    "fl_bill_2026_312": {
+      "title": "CS/SB 312 (2026), Patient-directed Medical Orders, and HB 369 (2026) bill pages (The Florida Senate)",
+      "url": "https://flsenate.gov/Session/Bill/2026/312",
+      "read": "2026-12-10",
+      "note": "Died 3/13/2026 in Senate Appropriations Committee on Health and Human Services; HB 369 died in House Health Professions & Programs Subcommittee."
+    },
+    "fl_ahca_guide": {
+      "title": "Advance Directives consumer guide, Florida Agency for Health Care Administration (FloridaHealthFinder), last updated 2025",
+      "url": "https://quality.healthfinder.fl.gov/report-guides/advance-directives",
+      "read": "2026-12-10"
+    }
+  },
+  "verified": {
+    "date": "2026-12-10",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-10",
+      "result": "pass",
+      "notes": "Separate agent read Florida Statutes chapter 765 (2025 edition, Chapter765/All on flsenate.gov) and the AHCA FloridaHealthFinder advance directives guide. First pass: 15/18 PASS, 3 NEEDS REWORD (who: 'if that person has a terminal condition' read as limiting who may sign, now 'in the event that'; when: dropped 765.204(2)'s second-physician evaluation; tell_doctor: 'a physician' broadened 'primary physician'), plus prose fixes ('whole thing' to 'main rules', 'anyone' to 'any competent adult', adult witnesses for the surrogate designation, lawyer line paraphrased further, agent_duty gained 'to provide informed consent' and 'under the circumstances'). Second pass: all PASS except the second-physician sentence (read as if the second physician must agree); reworded to the statute's 'if that physician agrees ... both evaluations go in your medical record' as the checker suggested."
+    }
+  }
+}

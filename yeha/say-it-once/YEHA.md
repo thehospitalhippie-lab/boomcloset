@@ -127,6 +127,9 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
 - If the official form file won't load, use the statute on the legislature's site (it usually contains the
   statutory form) or the agency page you did read; cite only what you read, link the agency's forms page,
   and log the unread file in `not_stated` for the re-check.
+- Read the whole section a fact draws from, including later subsections and any subsection a cross-reference
+  points to ("a determination under subsection (2)"), and carry their conditions into the fact (added 2026-12-10,
+  from the TX 2026-12-09 and FL 2026-12-10 lessons).
 
 ## When no official text can be read (added 2026-12-07)
 

@@ -5,7 +5,7 @@
   "waitlist_form_id": "OQGBJA",
   "recheck_due_days": 90,
   "recheck_hard_limit_days": 180,
-  "queue": ["TN", "KY", "GA", "NC", "VA", "MO", "AR", "CA", "TX", "FL", "NY", "PA", "IL", "OH", "MI", "NJ", "WA", "AZ", "MA", "IN", "MD", "WI", "CO", "MN", "SC", "LA", "OR", "OK", "CT", "UT", "IA", "NV", "KS", "NM", "NE", "ID", "WV", "HI", "NH", "ME", "MT", "RI", "DE", "SD", "ND", "AK", "VT", "WY", "AL", "MS"],
+  "queue": ["TN", "KY", "GA", "NC", "VA", "MO", "AR", "TX", "FL", "NY", "PA", "IL", "OH", "MI", "NJ", "WA", "AZ", "MA", "IN", "MD", "WI", "CO", "MN", "SC", "LA", "OR", "OK", "CT", "UT", "IA", "NV", "KS", "NM", "NE", "ID", "WV", "HI", "NH", "ME", "MT", "RI", "DE", "SD", "ND", "AK", "VT", "WY", "CA", "AL", "MS"],
   "states": {
     "TN": {"name": "Tennessee", "slug": "tennessee", "official_domains": ["tn.gov", "tennessee.gov"]},
     "KY": {"name": "Kentucky", "slug": "kentucky", "official_domains": ["ky.gov"]},
@@ -18,7 +18,7 @@
     "AR": {"name": "Arkansas", "slug": "arkansas", "official_domains": ["arkansas.gov", "state.ar.us"]},
     "CA": {"name": "California", "slug": "california", "official_domains": ["ca.gov"]},
     "TX": {"name": "Texas", "slug": "texas", "official_domains": ["texas.gov", "state.tx.us"]},
-    "FL": {"name": "Florida", "slug": "florida", "official_domains": ["flsenate.gov", "floridahealth.gov", "state.fl.us"]},
+    "FL": {"name": "Florida", "slug": "florida", "official_domains": ["flsenate.gov", "floridahealth.gov", "state.fl.us", "healthfinder.fl.gov"]},
     "NY": {"name": "New York", "slug": "new-york", "official_domains": ["ny.gov", "nysenate.gov"]},
     "PA": {"name": "Pennsylvania", "slug": "pennsylvania", "official_domains": ["pa.gov", "state.pa.us"]},
     "IL": {"name": "Illinois", "slug": "illinois", "official_domains": ["illinois.gov", "ilga.gov", "state.il.us"]},
