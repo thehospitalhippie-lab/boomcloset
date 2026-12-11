@@ -1,0 +1,195 @@
+{
+  "code": "NY",
+  "status": "verified",
+  "form": {
+    "title": "Health Care Proxy fillable form with instructions, New York State Department of Health, in English and 13 other languages",
+    "url": "https://healthweb-back.health.ny.gov/professionals/patients/health_care_proxy/index.htm",
+    "source": "ny_doh_proxy"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "The New York State Department of Health's health care proxy page offers a fillable Health Care Proxy form with instructions, in English and 13 other languages. You can download it from the Department's website.",
+      "source": "ny_doh_proxy"
+    },
+    {
+      "id": "law",
+      "label": "The law behind it",
+      "text": "These rules come from Article 29-C of the New York Public Health Law. The law says a health care proxy may, but need not, be in the form set out in section 2981.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "A competent adult may appoint a health care agent. The law presumes every adult is competent unless a court has found the person incompetent or a guardian of the person has been appointed for them.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "The health care proxy must be signed and dated by you in the presence of two adult witnesses, who must also sign it. If you are unable to sign, another person may sign and date it for you, at your direction and in your presence. The witnesses must state that you appeared to sign willingly and free from duress.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "Your witnesses must be adults. The person you appoint as your agent may not act as a witness. The law adds extra witness requirements for people in certain mental hygiene facilities.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "remote",
+      "label": "Witnessing by video",
+      "text": "Either or both witnesses may witness by audio-video technology, under conditions the law lists: you show valid photo identification if a remote witness doesn't know you personally, the video allows direct interaction between you and the witness, the remote witness gets a legible copy by fax or electronic means within 24 hours of your signing, and the remote witness signs that copy and sends it back to you.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "notary",
+      "label": "Lawyer or notary",
+      "text": "The Attorney General's health care proxy page says you don't need a lawyer or a notary, just two adult witnesses.",
+      "source": "ny_ag_proxy"
+    },
+    {
+      "id": "witness_ag",
+      "label": "Your backup as a witness",
+      "text": "The Attorney General's page adds that the person you appoint as your agent or your alternate agent cannot sign as a witness.",
+      "source": "ny_ag_proxy"
+    },
+    {
+      "id": "agent",
+      "label": "Who can be your agent",
+      "text": "An operator, administrator or employee of a hospital may not be appointed as your agent if, at the time of the appointment, you are a patient or resident of, or have applied for admission to, that hospital. This doesn't apply to an operator, administrator or employee who is related to you by blood, marriage or adoption. A physician, physician assistant or nurse practitioner may also be appointed, but if one is, that person may not act as your attending practitioner once the proxy's authority begins, unless they decline the appointment as agent at or before that time.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "agent_age",
+      "label": "Your agent's age",
+      "text": "The Attorney General's page says anyone 18 years of age or older can be a health care agent.",
+      "source": "ny_ag_proxy"
+    },
+    {
+      "id": "alternate",
+      "label": "A backup agent",
+      "text": "You may name an alternate agent in your health care proxy. The alternate serves in place of your agent when your attending practitioner determines in a signed writing that your agent is not reasonably available, willing and competent to serve, and isn't expected to become so in time to make a timely decision; when your agent is disqualified under the law; or under conditions you set out in the proxy. If your agent later becomes available, willing and competent, the alternate's authority ends and your agent's begins, and your attending practitioner must record the change and the reasons in your medical record.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "no_poa",
+      "label": "Keep it separate",
+      "text": "A health care proxy may not be signed on a form or other writing that also includes the signing of a power of attorney.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can act",
+      "text": "Your agent's authority begins upon a determination, made under the law, that you lack capacity to make health care decisions.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "agent_duty",
+      "label": "How your agent decides",
+      "text": "Subject to any limits you write in the proxy, your agent may make any and all health care decisions for you. After consulting a licensed physician, registered nurse, physician assistant, nurse practitioner, licensed psychologist, licensed master social worker or licensed clinical social worker, your agent must decide according to your wishes, including your religious and moral beliefs. If your wishes are not reasonably known and cannot with reasonable diligence be found out, your agent decides according to your best interests.",
+      "source": "ny_pbh_2982"
+    },
+    {
+      "id": "nutrition",
+      "label": "Feeding tubes and IV fluids",
+      "text": "If your wishes about artificial nutrition and hydration are not reasonably known and cannot with reasonable diligence be found out, your agent does not have the authority to make decisions about those measures.",
+      "source": "ny_pbh_2982"
+    },
+    {
+      "id": "duration",
+      "label": "How long it lasts",
+      "text": "If your proxy doesn't set a date or condition for it to end, it stays in effect until you revoke it.",
+      "source": "ny_pbh_2981"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "A competent adult may revoke a health care proxy by telling the agent or a health care provider, out loud or in writing, or by any other act that shows a specific intent to revoke it. Signing a new health care proxy also revokes the earlier one.",
+      "source": "ny_pbh_2985"
+    },
+    {
+      "id": "divorce",
+      "label": "If your agent is your spouse",
+      "text": "If you and your spouse divorce or legally separate, your spouse's appointment as your agent is revoked. This doesn't apply if you specify otherwise.",
+      "source": "ny_pbh_2985"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "The Department of Health suggests giving copies to your agent, your primary care provider and other family members, and carrying one in your wallet or purse for emergencies.",
+      "source": "ny_doh_proxy"
+    },
+    {
+      "id": "living_will",
+      "label": "Living wills",
+      "text": "The Department of Health's advance care planning FAQ says New York recognizes living wills as valid if they give clear and convincing evidence of your wishes.",
+      "source": "ny_doh_faq"
+    },
+    {
+      "id": "molst",
+      "label": "Medical orders (MOLST)",
+      "text": "The Department of Health's FAQ describes MOLST as a medical order filled out by you and your health care provider, and says it is not for everyone.",
+      "source": "ny_doh_faq"
+    }
+  ],
+  "not_stated": [
+    "The Department of Health's form PDF (health.ny.gov/publications/1430.pdf) failed WebFetch with client_error twice tonight; the form's own instructions were not read. The page links the Department's health care proxy page instead. Retry at the re-check.",
+    "Witness bans beyond the agent (relatives, heirs, providers): section 2981 bars only the agent; the extra rules for mental hygiene facilities (2981(2)(b)-(c)) were not read in full and are not described.",
+    "Section 2983 (how the capacity determination is made and who makes it) was not read; the page states only 2981(4)'s wording.",
+    "The ten-principals limit in 2981(3)(d) and the definition of 'hospital' (Mental Hygiene Law 1.03 / section 2980) were not read in full; not on the page.",
+    "Whether a provider must put the proxy in the medical record, and the full witness statement in the statutory form: not claimed.",
+    "No New York statute for a living will form was read; the page states only the DOH FAQ's sentence. Living will witnesses: not stated by the sources.",
+    "Who must sign a MOLST, nonhospital DNR rules and any New York registry: not covered on the page.",
+    "Section 2981 shows a revision dated 2025-03-28 with no chapter law note on the page; 2025 S5893 (would require a notary instead of two witnesses and add a two-physician rule to 2982) is in the Senate Health Committee, not law (nysenate.gov, read 2026-12-11). Watch it at the re-check. The 2025 Medical Aid in Dying Act (A916) surfaced in search; not read, it does not appear in the sections cited."
+  ],
+  "sources": {
+    "ny_pbh_2981": {
+      "title": "New York Public Health Law § 2981, Appointment of health care agent; health care proxy (Article 29-C), New York State Senate, revision from 2025-03-28",
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/2981",
+      "read": "2026-12-11",
+      "note": "Read in consecutive short verbatim quotes: subdivisions 1, 2(a), 2-a, 3(a)-(c), 4, 5 (form lines), 6."
+    },
+    "ny_pbh_2982": {
+      "title": "New York Public Health Law § 2982, Rights and duties of agent, New York State Senate, revision from 2025-03-28",
+      "url": "https://nysenate.gov/legislation/laws/PBH/2982",
+      "read": "2026-12-11"
+    },
+    "ny_pbh_2985": {
+      "title": "New York Public Health Law § 2985, Revocation, New York State Senate, revision from 2020-06-19",
+      "url": "https://nysenate.gov/legislation/laws/PBH/2985",
+      "read": "2026-12-11"
+    },
+    "ny_doh_proxy": {
+      "title": "Health Care Proxy (Choosing Your Health Care Agent), New York State Department of Health, revised November 2026",
+      "url": "https://healthweb-back.health.ny.gov/professionals/patients/health_care_proxy/index.htm",
+      "read": "2026-12-11"
+    },
+    "ny_doh_faq": {
+      "title": "Advance Care Planning and Advance Directives FAQ, New York State Department of Health, revised January 2020",
+      "url": "https://healthweb-back.health.ny.gov/community/advance_care_planning/faq.htm",
+      "read": "2026-12-11"
+    },
+    "ny_ag_proxy": {
+      "title": "Health Care Proxy, New York State Office of the Attorney General",
+      "url": "https://ag.ny.gov/health-care-proxy",
+      "read": "2026-12-11"
+    },
+    "ny_bill_2025_s5893": {
+      "title": "Senate Bill S5893 (2025-2026), New York State Senate",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5893",
+      "read": "2026-12-11",
+      "note": "In Senate Health Committee; not law."
+    }
+  },
+  "verified": {
+    "date": "2026-12-11",
+    "by": "Yeha, nightly run",
+    "independent_check": {
+      "date": "2026-12-11",
+      "result": "pass",
+      "notes": "Separate agent read Public Health Law §§ 2981, 2982, 2985 and bill S5893 on nysenate.gov, the DOH health care proxy page and advance care planning FAQ (healthweb-back.health.ny.gov) and the AG health care proxy page (ag.ny.gov). First pass: 15/20 PASS, 5 NEEDS REWORD (law: AG sentence cited to the statute, cut; alternate: dropped 2981(6) conditions; no_poa: garbled wording; agent_duty: dropped 2982(2) consultation and 'cannot with reasonable diligence'; form.title used the unread PDF's subtitle), plus prose fixes (witness section implied the agent was the only limit; added the AG alternate-agent caution as witness_ag, mental hygiene facility rules, 'one or both witnesses' by video; lawyer/notary line; living will definition attributed to DOH; 'many people' claim cut; MOLST line softened; divorce line). Second pass: 20/21 PASS, 1 NEEDS REWORD (alternate: 6(b)(ii) duty to record the change in the medical record), fixed with the checker's wording after re-reading 6(b) on nysenate.gov."
+    }
+  }
+}
