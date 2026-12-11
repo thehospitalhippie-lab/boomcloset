@@ -1,0 +1,206 @@
+{
+  "code": "IL",
+  "status": "verified",
+  "form": {
+    "title": "Illinois Power of Attorney for Health Care and Living Will Declaration forms, Illinois Department of Public Health (English and Spanish)",
+    "url": "https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html",
+    "source": "il_idph_ad"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "The Illinois Department of Public Health's advance directives page links Illinois forms for a Power of Attorney for Health Care and a Living Will Declaration (each in English and Spanish), a Declaration for Mental Health Treatment and the POLST form. You can download them from the Department's website.",
+      "source": "il_idph_ad"
+    },
+    {
+      "id": "law",
+      "label": "The law behind it",
+      "text": "The statutory short form power of attorney for health care is set out in Section 4-10 of the Illinois Power of Attorney Act (755 ILCS 45/4-10). Section 4-10 says this form is not the only form you may use.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "The Illinois Department on Aging's advance directives page says each individual has the right to appoint an agent to make personal and health care decisions.",
+      "source": "il_ida_ad"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "You must sign the statutory short form, and a witness must also sign it before it is valid. The form's instructions say to sign it in front of a witness. Signatures may be written signatures or initials, or electronic signatures or computer-generated signature codes.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "Your witness must be at least 18 years old. The witness may not be your agent or a successor agent you name. The witness may not be related to you, your agent or a successor agent by blood, marriage or adoption. The witness may not be your physician, advanced practice registered nurse, dentist, podiatric physician, optometrist or psychologist, or a relative of one of them. The witness may not be an owner or operator of the health care facility where you are a patient or resident, or the relative of an owner or operator.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "The form's notice says there is no need to have the form notarized.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "agent",
+      "label": "Who can be your agent",
+      "text": "The form's notice says to choose an agent who is at least 18 years old and knows you well.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "agent_law",
+      "label": "Health care workers as agents",
+      "text": "Section 4-5 says neither the attending physician nor any other health care provider or health care professional may act as agent under a health care agency. It adds that a person who is not administering health care to the patient may act as agent, even if that person is a physician or otherwise licensed, certified, authorized or permitted by law to administer health care.",
+      "source": "il_poa_4_5"
+    },
+    {
+      "id": "successor",
+      "label": "Backup agents",
+      "text": "The form lets you name successor agents. They act only one at a time, in the order you list them.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "when",
+      "label": "When it starts",
+      "text": "On the form you choose when your agent's power starts. One choice is that your agent makes decisions only when you cannot make them yourself, and the physicians taking care of you determine when you lack that ability. Another choice is that your agent makes decisions starting now and continuing after you are no longer able to make them yourself.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "You may revoke a health care power of attorney at any time, whatever your mental or physical condition. You can do it by destroying or defacing it in a way that shows you mean to revoke it. You can do it by a written revocation signed and dated by you or by a person acting at your direction, on paper or electronically. You can do it by saying or otherwise showing you intend to revoke it in front of a witness 18 or older who signs and dates a writing confirming you did. An electronic one can be revoked by deleting it in a way that shows you mean to revoke it. You may also choose a 30-day delay: if you do, your revocation takes effect 30 days after you communicate that you intend to revoke.",
+      "source": "il_poa_4_6"
+    },
+    {
+      "id": "amend",
+      "label": "Making changes",
+      "text": "You may amend a health care power of attorney at any time by a written amendment signed and dated by you or by a person acting at your direction.",
+      "source": "il_poa_4_6"
+    },
+    {
+      "id": "lw_who",
+      "label": "Living will: who can make one",
+      "text": "Under the Illinois Living Will Act, a person of sound mind who has reached the age of majority, or who is emancipated under the Emancipation of Minors Act, may make a declaration directing that if they have a terminal condition, death delaying procedures not be used to prolong their life.",
+      "source": "il_lwa_3"
+    },
+    {
+      "id": "lw_signing",
+      "label": "Living will: signing and witnesses",
+      "text": "A living will declaration must be signed by you, or by another person at your direction, and witnessed by two people 18 or older. In the law's sample form, each witness states that you are personally known to them and that they believe you are of sound mind. They state that they did not sign your signature for you or at your direction. They also state that they are not entitled to any part of your estate under the laws of intestate succession or, to the best of their knowledge, under your will or another instrument taking effect at your death, and that they are not directly financially responsible for your medical care. The declaration may, but need not, be in the law's form.",
+      "source": "il_lwa_3"
+    },
+    {
+      "id": "lw_agent",
+      "label": "Living will and your agent",
+      "text": "Since January 1, 2026, the Living Will Act says a living will declaration is not operative as long as an agent is available who is authorized by a health care power of attorney to make decisions about life-sustaining or death delaying procedures for you.",
+      "source": "il_pa_104_0378"
+    },
+    {
+      "id": "lw_cancel",
+      "label": "Cancelling a living will",
+      "text": "The Department of Public Health's page says you can cancel your living will at any time, either by telling someone or by cancelling it in writing.",
+      "source": "il_idph_ad"
+    },
+    {
+      "id": "copies_form",
+      "label": "Copies (form)",
+      "text": "The form's notice says to give a copy to your agent and to each of your successor agents, and another copy to your physician.",
+      "source": "il_poa_4_10"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "The Department of Public Health's page says to provide your health care professionals with copies of any advance directives you have.",
+      "source": "il_idph_ad"
+    },
+    {
+      "id": "polst",
+      "label": "Seriously ill? POLST",
+      "text": "The Department of Public Health's page says a POLST form requires your signature or that of your authorized legal representative, as well as the signature of your attending practitioner.",
+      "source": "il_idph_ad"
+    }
+  ],
+  "not_stated": [
+    "The form PDFs themselves (IDPH powerofattorneyhealthcareform.pdf; the Department on Aging copy needed an unanswered permission prompt, PROVENANCE_REQUIRED) were not read; the rules come from 755 ILCS 45/4-10, which contains the statutory form. The page links IDPH's advance directives page. The Guardianship and Advocacy Commission's copy (illinois.gov, marked effective July 30, 2021) was read but predates P.A. 102-794 (eff. 1-1-23), so it isn't cited.",
+    "Currency: WebFetch served the ILCS section pages as stored copies with no retrieval date. Their source notes end at P.A. 102-794/102-813 (4-10), 102-813 (4-6), 98-1113 (4-5), 95-331 (35/3). Public Acts 104-0378 and 104-0820 were read and do not amend those sections; the full-text Act page (ActID=2113) failed WebFetch with ROBOTS_UNREACHABLE. Re-check the source notes at the re-check.",
+    "Section 4-10(a) also lets a person use a different health care power of attorney that need not be witnessed if it meets other conditions; not described on the page.",
+    "Minimum age or capacity of the person signing a health care power of attorney: not stated in the sections read.",
+    "Living Will Act Section 3(c) (pregnancy) and 3(d) (telling the attending physician) were read only as summaries; not on the page. Living Will Act Section 5 (revocation) was not read; the page uses the IDPH page's sentence.",
+    "Declaration for Mental Health Treatment rules, Health Care Surrogate Act, Secretary of State registry mentioned on the GAC form, and remote witnessing: not covered.",
+    "Pending or recent bills: HB4845, HB5026, HB5278 (104th GA) are not law per ilga.gov bill status pages. Public Act 104-0609 (eff. 1/1/2027) amends only Power of Attorney Act Section 2-8 (relying on a document that claims to create an agency): read by the independent checker on its second pass; Yeha's own fetches failed (ROBOTS_UNREACHABLE). The ilga.gov compiled section pages lag new acts (Living Will Act page doesn't yet show Sec. 3.5), so currency rests on the Public Act texts; re-check at the 90-day re-check."
+  ],
+  "sources": {
+    "il_poa_4_10": {
+      "title": "Illinois Power of Attorney Act, 755 ILCS 45/4-10, Statutory short form power of attorney for health care, Illinois General Assembly (source note through P.A. 102-794, eff. 1-1-23, and 102-813, eff. 5-13-22)",
+      "url": "https://ilga.gov/legislation/ilcs/documents/075500450K4-10.htm",
+      "read": "2026-12-11",
+      "note": "Read in consecutive short verbatim quotes: subsection (a) on other forms and signatures, the notice (agent choice, notarization, copies), the start-of-authority options, the signing line and the witness statement. Also read the www.ilga.gov/Documents copy (same source note)."
+    },
+    "il_poa_4_5": {
+      "title": "Illinois Power of Attorney Act, 755 ILCS 45/4-5, Limitations on health care agencies, Illinois General Assembly (source P.A. 98-1113, eff. 1-1-15)",
+      "url": "https://www.ilga.gov/legislation/ilcs/documents/075500450K4-5.htm",
+      "read": "2026-12-11"
+    },
+    "il_poa_4_6": {
+      "title": "Illinois Power of Attorney Act, 755 ILCS 45/4-6, Revocation and amendment of health care agencies, Illinois General Assembly (source note through P.A. 102-813, eff. 5-13-22)",
+      "url": "https://ilga.gov/legislation/ilcs/documents/075500450k4-6.htm",
+      "read": "2026-12-11"
+    },
+    "il_lwa_3": {
+      "title": "Illinois Living Will Act, 755 ILCS 35/3, Execution of document; form, Illinois General Assembly (source P.A. 95-331, eff. 8-21-07)",
+      "url": "https://ilga.gov/legislation/ilcs/documents/075500350K3.htm",
+      "read": "2026-12-11",
+      "note": "Read (a), (b) and the statutory form's witness statement in (e) verbatim."
+    },
+    "il_pa_104_0378": {
+      "title": "Public Act 104-0378, AN ACT concerning civil law (Living Will Act Sections 3.5, 9 and 9.5), Illinois General Assembly, effective 1/1/2026",
+      "url": "https://ilga.gov/Legislation/PublicActs/View/104-0378",
+      "read": "2026-12-11"
+    },
+    "il_idph_ad": {
+      "title": "Advance Directives, Illinois Department of Public Health",
+      "url": "https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html",
+      "read": "2026-12-11"
+    },
+    "il_ida_ad": {
+      "title": "Advance Directives, Illinois Department on Aging",
+      "url": "https://ilaging.illinois.gov/aboutus/legal-adv-directives.html",
+      "read": "2026-12-11"
+    },
+    "il_pa_104_0820": {
+      "title": "Public Act 104-0820, AN ACT concerning civil law (Health Care Surrogate Act Sections 25 and 30), Illinois General Assembly, effective 8/7/2026",
+      "url": "https://ilga.gov/Legislation/PublicActs/View/104-0820",
+      "read": "2026-12-11",
+      "note": "Checked for changes to the Power of Attorney Act or Living Will Act: none."
+    },
+    "il_bill_hb5026": {
+      "title": "HB5026 bill status, 104th General Assembly, Illinois General Assembly",
+      "url": "https://ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB5026.html",
+      "read": "2026-12-11",
+      "note": "Re-referred to Rules 3/27/2026; not law."
+    },
+    "il_bill_hb5278": {
+      "title": "HB5278 bill status, 104th General Assembly, Illinois General Assembly",
+      "url": "https://ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB5278.html",
+      "read": "2026-12-11",
+      "note": "Re-referred to Rules 3/27/2026; not law."
+    },
+    "il_bill_hb4462": {
+      "title": "HB4462 Enrolled (104th General Assembly), amending Illinois Power of Attorney Act Section 2-8 only, Illinois General Assembly",
+      "url": "https://www.ilga.gov/documents/legislation/104/HB/PDF/10400HB4462lv.pdf",
+      "read": "2026-12-11",
+      "note": "Enrolled text amends only Section 2-8 (property powers). A search for Public Act 104-0609 with 'power of attorney' returned only HB4462 material; the PA 104-0609 page itself failed WebFetch (ROBOTS_UNREACHABLE)."
+    }
+  },
+  "verified": {
+    "date": "2026-12-11",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-11",
+      "result": "pass",
+      "notes": "Separate agent read 755 ILCS 45/4-5, 4-6, 4-10 and 35/3 on ilga.gov, Public Acts 104-0378 and 104-0609, the IDPH and Department on Aging advance directives pages. First pass 18/19 PASS, 1 NEEDS REWORD (copies_form dropped successor agents), plus prose fixes (living will Sec. 3.5 'authorized' condition, 30-day delay wording, copies line); flagged unread PA 104-0609. Second pass: all PASS; PA 104-0609 amends only Section 2-8."
+    }
+  }
+}
