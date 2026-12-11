@@ -10,15 +10,15 @@
    "start": "2026-12-16T18:30",
    "end": "",
    "venue": "Christ Presbyterian Church, Cool Springs campus",
-   "address": "",
+   "address": "325 Seaboard Ln., Suite 100, Franklin, TN 37067",
    "format": "In person",
    "cost": "Not stated",
    "summary": "A Blue Christmas service at the church's Cool Springs campus, a quieter service for people finding the holidays hard.",
-   "how_to_show_up": "Check the church's locations page for the Cool Springs address before you go.",
+   "how_to_show_up": "Come as you are; it's at the church's Cool Springs campus.",
    "caveat": "The church's page lists \"Wednesday, Dec. 16\" without a description; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
    "source_url": "https://christpres.org/christmas/",
    "source_title": "Christ Presbyterian Church: Christmas services",
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "confidence": "official"
   },
   {
@@ -56,8 +56,9 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-09",
-   "confidence": "official"
+   "checked": "2026-12-11",
+   "confidence": "official",
+   "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
   {
    "id": "fpc-nashville-longest-night-2026",
@@ -75,7 +76,7 @@
    "caveat": "The church's Advent page lists \"Sunday, Dec. 20\"; Dec. 20 falls on a Sunday in 2026. Confirm with the church before you go.",
    "source_url": "https://fpcnashville.org/ministry/advent",
    "source_title": "First Presbyterian Church Nashville: Advent",
-   "checked": "2026-11-29",
+   "checked": "2026-12-11",
    "confidence": "official"
   },
   {
@@ -94,8 +95,9 @@
    "caveat": "Larkspur's Eventbrite listing shows \"Thu, Jan 21 • 11:00 AM\" with no year; Jan. 21 falls on a Thursday in 2027. Confirm on the listing before you go.",
    "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
    "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
-   "checked": "2026-12-10",
-   "confidence": "listing"
+   "checked": "2026-12-11",
+   "confidence": "listing",
+   "host_url": "https://www.eventbrite.com/o/larkspur-conservation-58158156153"
   }
  ],
  "series": [

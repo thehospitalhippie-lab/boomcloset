@@ -9,6 +9,8 @@ import html
 import importlib.util
 import json
 import pathlib
+import re
+import urllib.parse
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -250,18 +252,60 @@ def faq_jsonld(data):
     return f'<script type="application/ld+json">{json.dumps(d)}</script>'
 
 
+DEFAULT_EVENT_IMAGE = "/assets/og/events.png"
+
+
+def organizer_url(e):
+    """The organizer's own site: host_url if set, else the home page of an official source."""
+    if e.get("host_url"):
+        return e["host_url"]
+    if e.get("confidence") == "official":
+        return urllib.parse.urlsplit(e["source_url"])._replace(path="/", query="", fragment="").geturl()
+    return ""
+
+
+def offers(e):
+    """An Offer only when the source states a price: "Free" -> 0, "$15" -> 15. "Not stated" -> none."""
+    cost = (e.get("cost") or "").strip().lower().rstrip(".")
+    if cost == "free":
+        price = "0"
+    else:
+        m = re.fullmatch(r"\$(\d+(?:\.\d{2})?)", cost)
+        if not m:
+            return None
+        price = m.group(1)
+    return {"@type": "Offer", "price": price, "priceCurrency": "USD", "url": e["source_url"]}
+
+
+def attendance_mode(fmt):
+    f = (fmt or "").lower()
+    if "online" in f and "in person" in f:
+        return "https://schema.org/MixedEventAttendanceMode"
+    if f.startswith("online"):
+        return "https://schema.org/OnlineEventAttendanceMode"
+    return "https://schema.org/OfflineEventAttendanceMode"
+
+
 def jsonld(events):
     items = []
     for e in events:
+        img = e.get("image") or DEFAULT_EVENT_IMAGE
         d = {"@context": "https://schema.org", "@type": "Event", "name": e["title"],
              "startDate": parse_start(e["start"]).isoformat(),
-             "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode" if e["format"].lower().startswith("online")
-             else "https://schema.org/OfflineEventAttendanceMode",
+             "eventAttendanceMode": attendance_mode(e["format"]),
              "eventStatus": "https://schema.org/EventScheduled",
              "organizer": {"@type": "Organization", "name": e["host"]},
-             "description": e["summary"], "url": e["source_url"]}
+             "description": e["summary"], "url": e["source_url"],
+             "image": [img if img.startswith("https://") else SITE + img]}
+        if organizer_url(e):
+            d["organizer"]["url"] = organizer_url(e)
         if e.get("end"):
             d["endDate"] = parse_start(e["end"]).isoformat()
+        o = offers(e)
+        if o:
+            d["offers"] = o
+        if e.get("performer"):
+            d["performer"] = {"@type": "PerformingGroup" if e.get("performer_is_group") else "Person", "name": e["performer"]}
         if e.get("address"):
             d["location"] = {"@type": "Place", "name": e["venue"], "address": e["address"]}
         items.append(d)
