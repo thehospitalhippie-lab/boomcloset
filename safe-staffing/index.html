@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gradually, Then Suddenly: A Speculative Safe Staffing Roadmap | Golden Soul Circus</title>
+<meta name="description" content="A speculative, nurse-led safe staffing roadmap any state could borrow or argue with: public staffing data, a nurse pipeline, nurse-written unit plans and narrow critical-care floors.">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Work+Sans:wght@400;500;600&family=Caveat:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Golden Soul Circus palette v2 ("stacking cups"). Layout: one 780px left-aligned column; bright scalloped bands alternate with mint breathing room. */
+:root{
+  --blue:#4392F1; --amber:#F5B700; --brick:#D00000; --mint:#D5F9DE; --rouge:#E87EA1; --rouge-deep:#B02E5E; --aqua:#5BC5CB; --ink:#14213D; --white:#FFFFFF;
+  --ink-18:rgba(20,33,61,.18); --ink-70:rgba(20,33,61,.70); --ink-75:rgba(20,33,61,.75);
+  --white-28:rgba(255,255,255,.28); --white-50:rgba(255,255,255,.50); --white-55:rgba(255,255,255,.55);
+  --page:var(--mint); --surface:var(--white); --text:var(--ink); --text-soft:rgba(20,33,61,.74); --line:var(--ink-18);
+  --accent-text:var(--rouge-deep); --focus:var(--ink); --btn-bg:var(--ink); --btn-fg:var(--amber);
+  --field-bg:var(--surface); --field-fg:var(--text); --field-line:rgba(20,33,61,.55); --field-placeholder:var(--ink-75);
+  --shadow-card:0 1px 0 rgba(20,33,61,.18), 0 10px 26px -18px rgba(20,33,61,.5);
+  --font-display:Fraunces, Georgia, "Times New Roman", serif;
+  --font-body:"Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script:Caveat, "Comic Sans MS", cursive;
+  --font-mono:"IBM Plex Mono", ui-monospace, monospace;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px;
+  --section-y:80px; --section-y-tight:56px; --content-max:780px; --gutter:24px;
+  --r-xs:2px; --r-sm:10px; --r-md:14px; --r-pill:999px; --r-round:50%;
+  --bw-hair:1px; --bw:1.5px; --bw-strong:2px;
+  --fs-xs:.8rem; --fs-sm:.92rem; --fs-base:1.06rem; --fs-md:1.25rem;
+  --fs-lg:clamp(1.3rem, 3.5vw, 1.65rem); --fs-xl:clamp(1.8rem, 4.4vw, 2.4rem); --fs-2xl:clamp(2rem, 5.5vw, 3.1rem);
+  --fs-script:1.55rem; --fs-script-sm:1.35rem;
+  --dur-fast:160ms; --dur-med:320ms;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --page:#101B2E; --surface:#1A2842; --text:#E4F8E9; --text-soft:rgba(228,248,233,.78); --line:rgba(228,248,233,.2);
+    --accent-text:#F4A3BE; --focus:var(--amber); --btn-bg:#E4F8E9; --btn-fg:#101B2E;
+    --field-line:rgba(228,248,233,.45); --field-placeholder:rgba(228,248,233,.7);
+    --shadow-card:0 1px 0 rgba(228,248,233,.2), 0 10px 26px -18px rgba(0,0,0,.6);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --page:#101B2E; --surface:#1A2842; --text:#E4F8E9; --text-soft:rgba(228,248,233,.78); --line:rgba(228,248,233,.2);
+  --accent-text:#F4A3BE; --focus:var(--amber); --btn-bg:#E4F8E9; --btn-fg:#101B2E;
+  --field-line:rgba(228,248,233,.45); --field-placeholder:rgba(228,248,233,.7);
+  --shadow-card:0 1px 0 rgba(228,248,233,.2), 0 10px 26px -18px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box;}
+html,body{margin:0;}
+body{background:var(--page); color:var(--text); font-family:var(--font-body); font-size:17px; line-height:1.55;}
+:focus-visible{outline:3px solid var(--focus); outline-offset:3px;}
+@media (prefers-reduced-motion: reduce){ *,*::before,*::after{animation:none !important; transition:none !important;} }
+a{color:inherit;}
+.wrap{max-width:var(--content-max); margin:0 auto; padding:0 var(--gutter);}
+section{padding:var(--section-y-tight) 0;}
+
+/* Type */
+h1,h2,h3{font-family:var(--font-display); font-weight:500; line-height:1.15; letter-spacing:-.01em; text-wrap:balance; margin:0 0 .5em;}
+h1{font-size:var(--fs-2xl); font-style:italic; max-width:15ch;}
+h2{font-size:var(--fs-xl);}
+h3{font-size:var(--fs-md);}
+p{margin:0 0 1em; max-width:62ch;}
+.lede{font-size:var(--fs-base); font-weight:500;}
+.soft{color:var(--text-soft);}
+.script{font-family:var(--font-script); font-size:var(--fs-script); line-height:1.25; color:var(--accent-text); margin:0 0 1em;}
+.script--sm{font-size:var(--fs-script-sm);}
+.eyebrow{font-family:var(--font-mono); font-size:var(--fs-xs); letter-spacing:.04em; text-transform:uppercase; margin:0 0 var(--space-3);}
+.small{font-size:var(--fs-sm);}
+
+/* Bands with the valance (tent hem) */
+.on-bright{color:var(--ink); --focus:var(--ink); --btn-bg:var(--ink); --btn-fg:var(--amber); --accent-text:var(--rouge-deep);
+  --field-bg:var(--white-55); --field-fg:var(--ink); --field-line:var(--ink-70); --field-placeholder:var(--ink-75);}
+.band{position:relative; z-index:1;}
+.band--blue{--valance:var(--blue); background:var(--blue);}
+.band--amber{--valance:var(--amber); background:var(--amber);}
+.band--rouge{--valance:var(--rouge); background:var(--rouge);}
+.band::after{content:""; position:absolute; left:0; right:0; top:100%; height:14px; pointer-events:none;
+  background:radial-gradient(circle at 14px 0, var(--valance) 13.5px, transparent 14px) 0 0/28px 14px repeat-x;}
+.band + section{padding-top:calc(var(--section-y-tight) + 14px);}
+
+/* Hero */
+.hero{padding-top:var(--space-8); padding-bottom:var(--space-7);}
+.hero .lede{max-width:52ch;}
+.back{display:inline-block; margin-bottom:var(--space-5); color:var(--ink); font-weight:600; text-decoration:none;}
+.back:hover{text-decoration:underline;}
+h1{max-width:22ch;}
+
+/* Article */
+main.wrap{padding-top:var(--section-y-tight); padding-bottom:var(--space-7);}
+main h2{margin-top:var(--space-7);}
+main ul{padding-left:1.25em; max-width:68ch;}
+main li{margin:0 0 .5em;}
+main a{color:var(--accent-text); font-weight:600; text-underline-offset:2px;}
+.about{margin:0 0 var(--space-6); background:var(--surface); border-left:6px solid var(--amber); border-radius:var(--r-md); box-shadow:var(--shadow-card); padding:var(--space-4) var(--space-5);}
+.about p{margin:0;}
+.table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:var(--space-4) 0 var(--space-5); background:var(--surface); border-radius:var(--r-md); box-shadow:var(--shadow-card);}
+.table-scroll:focus-visible{outline:3px solid var(--focus); outline-offset:3px;}
+table{border-collapse:collapse; width:100%; min-width:560px; font-size:var(--fs-sm); line-height:1.45;}
+th,td{text-align:left; vertical-align:top; padding:10px 14px; border-bottom:var(--bw-hair) solid var(--line);}
+th{font-weight:600; background:rgba(245,183,0,.22);}
+tr:last-child td{border-bottom:0;}
+.closing{margin-top:var(--space-6); color:var(--text-soft);}
+
+/* Footer */
+.foot{padding:var(--section-y-tight) 0 var(--space-8);}
+.foot h2{font-style:italic;}
+.foot .fine{font-size:var(--fs-xs); font-style:italic; color:var(--ink-75); margin-top:var(--space-5);}
+.wordmark{font-family:var(--font-display); font-weight:600; font-size:var(--fs-base);}
+.wordmark span{color:var(--rouge-deep);}
+
+.foot .disclaimer{font-size:var(--fs-xs); color:var(--ink-75); max-width:none;}
+</style>
+<!-- share previews -->
+<link rel="canonical" href="https://goldensoulcircus.org/safe-staffing/">
+<meta property="og:title" content="Gradually, Then Suddenly: A Speculative Safe Staffing Roadmap | Golden Soul Circus">
+<meta property="og:description" content="A speculative, nurse-led safe staffing roadmap any state could borrow or argue with: public staffing data, a nurse pipeline, nurse-written unit plans and narrow critical-care floors.">
+<meta property="og:url" content="https://goldensoulcircus.org/safe-staffing/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Golden Soul Circus">
+<meta property="og:image" content="https://goldensoulcircus.org/assets/og/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Golden Soul Circus">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://goldensoulcircus.org/assets/og/default.png">
+</head>
+<body>
+
+<header class="band band--blue on-bright">
+  <div class="wrap hero">
+    <a class="back" href="../">&larr; Golden Soul Circus</a>
+    <h1>Gradually, Then Suddenly: A Speculative Safe Staffing Roadmap</h1>
+    <p class="lede"><em>A thought experiment for any state or health system to borrow, argue with, or improve.</em></p>
+  </div>
+</header>
+
+<main class="wrap">
+<blockquote class="about">
+<p><strong>About this page.</strong> This is a speculative plan, shared for discussion. Golden Soul Circus is not running a campaign on it, backing a bill, or endorsing any candidate or party. It's an idea from a hospice nurse's notebook, put out in the open so people can chew on it. It is not legal, medical or policy advice. Facts were gathered in fall 2026 from the sources at the bottom; laws and numbers change, so check them before you lean on them.</p>
+</blockquote>
+<h2>The idea in one sentence</h2>
+<p>Within about six years, every hospital unit runs on a staffing plan its own nurses helped write, that patients can see, and that the state enforces.</p>
+<p><strong>What that could look like on an ordinary Tuesday:</strong></p>
+<ul>
+<li><strong>Patient-centered:</strong> A family can look up how many patients each nurse carries on their loved one's unit, the same way they check a restaurant's health score.</li>
+<li><strong>Family-oriented:</strong> A patient-and-family advisor sits on every hospital's staffing committee, so the people who live with the results help set them.</li>
+<li><strong>Nurse-driven:</strong> Bedside nurses co-write each unit's plan with management, and the plan is binding, not a suggestion.</li>
+<li><strong>Guaranteed where it matters most:</strong> Critical units like the ICU have firm floors; other units flex with patient acuity under plans the state checks.</li>
+<li><strong>Sustainable:</strong> A state-funded pipeline produces the nurses those plans require, so no hospital has to choose between safe staffing and staying open.</li>
+<li><strong>Humane:</strong> Nurses have time for what patients remember: pain control, discharge teaching, and goals-of-care conversations at the end of life.</li>
+</ul>
+<p><strong>Gradually, then suddenly.</strong> Each step is small enough to stand on its own. Transparency creates pressure, committees create ownership, the pipeline answers the biggest objection, and floors lock in the gains. One day the safe unit is simply normal.</p>
+<h2>Why bother: the case in one page</h2>
+<p>Nurses leave when the load is unsustainable, and every exit makes the load heavier for whoever stays.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>The number</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hospital RN turnover, 2025</td>
+<td>17.6% a year</td>
+<td><a href="https://www.nsinursingsolutions.com/documents/library/nsi_national_health_care_retention_report.pdf" target="_blank" rel="noopener">NSI 2026 report</a>, via <a href="https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage" target="_blank" rel="noopener">AACN</a></td>
+</tr>
+<tr>
+<td>Cost to replace one bedside RN</td>
+<td>$60,090</td>
+<td><a href="https://www.nsinursingsolutions.com/documents/library/nsi_national_health_care_retention_report.pdf" target="_blank" rel="noopener">NSI 2026</a>, via <a href="https://www.beckershospitalreview.com/workforce/the-cost-of-nurse-turnover-in-10-points-2026/" target="_blank" rel="noopener">Becker's</a></td>
+</tr>
+<tr>
+<td>Savings to an average hospital per 1-point drop in RN turnover</td>
+<td>about $295,000 a year</td>
+<td><a href="https://www.nsinursingsolutions.com/documents/library/nsi_national_health_care_retention_report.pdf" target="_blank" rel="noopener">NSI 2026</a>, via <a href="https://www.beckershospitalreview.com/workforce/the-cost-of-nurse-turnover-in-10-points-2026/" target="_blank" rel="noopener">Becker's</a></td>
+</tr>
+<tr>
+<td>Time to recruit an experienced RN</td>
+<td>56 to 102 days</td>
+<td><a href="https://www.nsinursingsolutions.com/documents/library/nsi_national_health_care_retention_report.pdf" target="_blank" rel="noopener">NSI 2026</a>, via <a href="https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage" target="_blank" rel="noopener">AACN</a></td>
+</tr>
+<tr>
+<td>Departing nurses who named insufficient staffing as a reason (2018 to 2021)</td>
+<td>21%</td>
+<td><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2817317" target="_blank" rel="noopener">Muir et al., JAMA Network Open, 2024</a></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Workload drives exits.</strong> Burnout and short staffing push nurses out, and each exit restarts a two-to-three-month hiring cycle that leaves the remaining nurses even shorter.</li>
+<li><strong>Workload reaches patients.</strong> Across 43 units in academic hospitals, patients on understaffed shifts faced about 6% higher mortality risk (Needleman, NEJM 2011). In 6.5 million Medicare records, a 10-point drop in the RN share of nursing staff was tied to 7% higher odds of in-hospital death (Lasater, Medical Care 2024). Both via <a href="https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage" target="_blank" rel="noopener">AACN</a>.</li>
+<li><strong>Many places have no number anyone can check.</strong> Some states hold hospitals only to a general "sufficient staffing" standard. Tennessee, for example, sets numeric minimums only in nursing homes (<a href="https://nursa.com/blog/rn-to-patient-staffing-ratios" target="_blank" rel="noopener">Nursa's state-by-state summary</a>).</li>
+</ul>
+<p>The frame: safe staffing is a retention strategy that pays back much of its own cost, not just an expense.</p>
+<h2>The roadmap at a glance</h2>
+<p>Five steps after the groundwork, each small enough to stand alone and each producing the proof the next one needs. Step 2, the nurse pipeline, runs alongside Steps 1 to 4, so every standard arrives with the nurses to meet it.</p>
+<ul>
+<li><strong>Step 0. Build the table:</strong> a broad coalition before anything is proposed.</li>
+<li><strong>Step 1. See it:</strong> public staffing data.</li>
+<li><strong>Step 2. Grow it:</strong> a nurse pipeline paired with every step.</li>
+<li><strong>Step 3. Own it:</strong> nurse-led staffing committees with plans hospitals have to keep.</li>
+<li><strong>Step 4. Guarantee it:</strong> narrow staffing floors where the stakes are highest.</li>
+<li><strong>Step 5. Suddenly:</strong> the culture shift.</li>
+</ul>
+<h2>Step 0. Build the table</h2>
+<p>Before anything is proposed, gather people broad enough that nobody sees safe staffing as one side's fight.</p>
+<ul>
+<li><strong>Name it for patients, not workers.</strong> Families open doors that a labor-only framing can close.</li>
+<li><strong>Talk with hospital leaders first, privately.</strong> Show them the stepwise plan, starting with transparency, and ask what they'd need to support it. Oregon's 2023 deal began when lawmakers sent hospitals and unions to negotiate together (<a href="https://www.klcc.org/health-medicine/2023-03-29/oregon-hospitals-unions-reach-historic-consensus-on-safe-staffing-legislation" target="_blank" rel="noopener">KLCC</a>).</li>
+<li><strong>Collect a local staffing snapshot.</strong> A short, anonymous nurse survey (unit type, shift, patients assigned, breaks missed) gives decision-makers a local number instead of another state's.</li>
+<li><strong>Build a story bank, with consent.</strong> Patients, families and nurses, especially end-of-life stories where a short-staffed shift changed what a family remembers.</li>
+</ul>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Seat</th>
+<th>Why they matter</th>
+<th>What they need from the plan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bedside nurses and nurse groups</td>
+<td>Credibility</td>
+<td>Workloads they can sustain, protection when they speak up</td>
+</tr>
+<tr>
+<td>Patients and families</td>
+<td>The most persuasive voice in any room</td>
+<td>Safety, the right to know, time with their nurse</td>
+</tr>
+<tr>
+<td>Hospital leaders and chief nursing officers</td>
+<td>They can stop anything they oppose</td>
+<td>Flexibility, a workforce pipeline, no surprise mandates</td>
+</tr>
+<tr>
+<td>Rural hospitals</td>
+<td>Their communities have the least slack</td>
+<td>Waivers and phase-ins they can actually meet</td>
+</tr>
+<tr>
+<td>Nursing schools</td>
+<td>The pipeline itself</td>
+<td>Faculty and clinical-placement funding</td>
+</tr>
+<tr>
+<td>Employers and faith communities</td>
+<td>Broad, nonpartisan support</td>
+<td>Healthy workers, dignity in care</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Step 1. See it: public staffing data</h2>
+<p>The first ask is information, not a mandate: hospitals report actual nurse staffing by unit and shift, and the state publishes it.</p>
+<p><strong>What it could include</strong></p>
+<ul>
+<li>Each hospital reports quarterly: average and peak patients per RN, by unit type and by day and night shift.</li>
+<li>It also reports RN turnover, vacancies and use of agency or travel nurses.</li>
+<li>The state posts the results by hospital on a plain-language public dashboard.</li>
+<li>Each unit posts its planned and actual staffing at the start of every shift, where nurses and families can see it.</li>
+<li>Nurses who report unsafe staffing in good faith are protected from retaliation, as Texas already does for nurses who raise staffing concerns (<a href="https://statutes.capitol.texas.gov/Docs/HS/htm/HS.257.htm" target="_blank" rel="noopener">Texas Health and Safety Code ch. 257</a>).</li>
+<li>No ratio, and no new penalties beyond failing to report.</li>
+</ul>
+<p><strong>Why it could work</strong></p>
+<ul>
+<li><strong>Data-first has been done before.</strong> In 2024, Tennessee had school districts report their school-nurse ratios to the state first, so lawmakers could see the gaps before deciding anything else (<a href="https://digital-release.wkrn.com/news/tennessee-news/tennessee-lawmaker-pushes-for-more-school-nurses/" target="_blank" rel="noopener">WKRN</a>).</li>
+<li><strong>Hospitals already track this.</strong> Since January 2026, Joint Commission accreditation asks hospitals to show staffing meets patients' needs under its Goal 12, though it sets no fixed ratios (<a href="https://www.beckershospitalreview.com/hospital-management-administration/why-the-joint-commissions-2026-national-performance-goals-redefine-staffing-as-patient-safety/" target="_blank" rel="noopener">Becker's</a>). Reporting turns private paperwork into public data.</li>
+<li><strong>Other states require disclosure.</strong> New Jersey, Vermont and Rhode Island require hospitals to post or report staffing levels (<a href="https://nursa.com/blog/rn-to-patient-staffing-ratios" target="_blank" rel="noopener">Nursa</a>).</li>
+<li><strong>It rewards good hospitals.</strong> Well-staffed hospitals get a public score to recruit nurses and reassure patients.</li>
+</ul>
+<p>A year of public data then shows which units run safe and which don't, and that becomes the starting point for the committees in Step 3.</p>
+<h2>Step 2. Grow it: a nurse pipeline paired with every step</h2>
+<p>Pair every staffing standard with money to train and keep nurses, so no hospital can say the standard is impossible to meet.</p>
+<p>The strongest objection is supply. In Washington, hospital executives argued ratios would mean hiring thousands of nurses who didn't exist, leaving beds empty (<a href="https://senatedemocrats.wa.gov/mullet/2023/03/07/everett-herald-a-handshake-a-deal-then-hospital-staffing-bill-emerges-from-senate/" target="_blank" rel="noopener">Everett Herald</a>). Their association then backed nurse loan repayment and preceptor funding alongside the 2023 staffing deal (<a href="https://www.wsha.org/articles/hospitals-and-unions-reach-important-compromise-to-support-safe-staffing/" target="_blank" rel="noopener">WSHA</a>).</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>What it does</th>
+<th>Precedent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preceptor tax credit</td>
+<td>Pays experienced nurses who train students and new graduates</td>
+<td>Georgia created the first preceptor incentive in 2014 and later made it a tax credit; APRN preceptors can earn up to $6,375 a year (<a href="https://www.acponline.org/sites/default/files/documents/about_acp/chapters/ga/on_march_25.pdf" target="_blank" rel="noopener">Georgia ACP summary</a>). Maryland gives $1,000 per student, up to $10,000 (<a href="https://campaignforaction.org/hawaii-joins-states-using-tax-laws-to-support-nursing-education" target="_blank" rel="noopener">Campaign for Action</a>).</td>
+</tr>
+<tr>
+<td>Nurse faculty pay and loan forgiveness</td>
+<td>Opens seats that schools now turn away</td>
+<td>U.S. nursing schools turned away 92,672 qualified applications in 2025, citing faculty, clinical sites and preceptors (<a href="https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage" target="_blank" rel="noopener">AACN</a>)</td>
+</tr>
+<tr>
+<td>Bedside loan repayment</td>
+<td>Repays loans for nurses who stay at the bedside, rural and safety-net hospitals first</td>
+<td>Washington's hospitals backed nurse loan repayment in 2023 (<a href="https://www.wsha.org/articles/hospitals-and-unions-reach-important-compromise-to-support-safe-staffing/" target="_blank" rel="noopener">WSHA</a>)</td>
+</tr>
+<tr>
+<td>New-graduate residency grants</td>
+<td>Keeps first-year nurses, the group most likely to leave</td>
+<td>Nashville General Hospital runs a 9-month residency for new graduates (<a href="https://jobs.jobvite.com/nashvillegeneralhospital/job/oZ58zfwv" target="_blank" rel="noopener">job posting</a>)</td>
+</tr>
+<tr>
+<td>Simulation capacity grants</td>
+<td>More training seats without more clinical placements</td>
+<td>Tennessee's GIVE grants funded a nursing virtual-reality lab at the University of Memphis Lambuth campus (<a href="https://www.memphis.edu/research/impact/newsletter_2022/may_stories/harrell_thec.php" target="_blank" rel="noopener">University of Memphis</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why it could work</strong></p>
+<ul>
+<li>It turns the debate from "mandates versus hospitals" into "we grow our own nurses," something people across parties can support.</li>
+<li>Retention pays back. NSI estimates each 1-point drop in RN turnover saves an average hospital about $295,000 a year (<a href="https://www.beckershospitalreview.com/workforce/the-cost-of-nurse-turnover-in-10-points-2026/" target="_blank" rel="noopener">Becker's</a>).</li>
+<li>Money can follow good behavior: hospitals that report data (Step 1) and run working staffing committees (Step 3) get first claim on it.</li>
+</ul>
+<h2>Step 3. Own it: nurse-led staffing committees with plans hospitals keep</h2>
+<p>Every hospital sets unit staffing through a committee led by its own bedside nurses, and keeps the plan it writes.</p>
+<p><strong>What it could include</strong></p>
+<ul>
+<li><strong>A committee in every hospital.</strong> At least 60% are direct-care nurses chosen by their peers (the Texas standard), plus one seat for a patient-and-family advisor.</li>
+<li><strong>A plan for every unit.</strong> Patients per nurse by shift, adjustments for acuity, coverage for breaks, and a surge plan. The hospital's board adopts it and files it with the state.</li>
+<li><strong>Keep your word.</strong> Hospitals meet their own plan on at least 80% of shifts, measured with the Step 1 data. Falling short brings a corrective action plan, then fines, as in Washington.</li>
+<li><strong>A clear tie-breaker.</strong> If a committee deadlocks after mediation, the unit uses a default: the statewide median staffing for that unit type, taken from Step 1 data.</li>
+<li><strong>No mandatory overtime</strong> except in declared emergencies, and no retaliation against nurses who raise staffing concerns. Texas has both in law.</li>
+<li><strong>Rural flexibility.</strong> Critical access hospitals file plans and report, with waivers and longer timelines.</li>
+</ul>
+<p><strong>Why it could work</strong></p>
+<ul>
+<li><strong>Texas has done it since 2009.</strong> Every Texas hospital must have a standing staffing committee, at least 60% peer-selected direct-care nurses, reporting staffing and outcomes to its board twice a year (<a href="https://statutes.capitol.texas.gov/Docs/HS/htm/HS.257.htm" target="_blank" rel="noopener">Texas Health and Safety Code ch. 257</a>).</li>
+<li><strong>Washington passed it with hospital support.</strong> The 2023 deal dropped ratios, required hospitals to meet their own plans 80% of the time, added state enforcement, and exempted small critical access hospitals (<a href="https://www.wsha.org/articles/hospitals-and-unions-reach-important-compromise-to-support-safe-staffing/" target="_blank" rel="noopener">WSHA</a>; <a href="https://senatedemocrats.wa.gov/mullet/2023/03/07/everett-herald-a-handshake-a-deal-then-hospital-staffing-bill-emerges-from-senate/" target="_blank" rel="noopener">Everett Herald</a>).</li>
+<li><strong>It's local control.</strong> The people who know each unit set its numbers; the state only checks that hospitals keep their word.</li>
+<li><strong>It fits accreditation.</strong> The Joint Commission's 2026 staffing goal already puts the nurse executive in charge of staffing (<a href="https://www.beckershospitalreview.com/hospital-management-administration/why-the-joint-commissions-2026-national-performance-goals-redefine-staffing-as-patient-safety/" target="_blank" rel="noopener">Becker's</a>); committees give that work a documented, nurse-led process.</li>
+</ul>
+<p><strong>The Oregon lesson:</strong> write the tie-breaker and the meaning of every number in plain words. Oregon's committees are half nurses and half managers, and deadlocks fall back to the statutory ratios after 60 days of mediation. Hospitals and nurses later fought over whether those ratios were a floor or the norm, and Oregon had its largest health care strike (<a href="https://seasidesignal.com/2025/02/04/a-landmark-oregon-hospital-staffing-law-wasnt-enough-to-avert-a-massive-nurses-strike/" target="_blank" rel="noopener">Seaside Signal / The Oregonian</a>).</p>
+<h2>Step 4. Guarantee it: narrow floors where the stakes are highest</h2>
+<p>Once data and committees are in place, put firm floors in law only where agreement is easiest and the stakes are highest: critical care.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>Possible floor (max patients per RN)</th>
+<th>Where the number comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ICU</td>
+<td>2, or 1 when acuity requires</td>
+<td>California, Oregon and Massachusetts all cap ICUs at 2</td>
+</tr>
+<tr>
+<td>Trauma in the emergency department</td>
+<td>1</td>
+<td>Oregon</td>
+</tr>
+<tr>
+<td>Operating room</td>
+<td>1</td>
+<td>California and Oregon</td>
+</tr>
+<tr>
+<td>Labor and delivery, active labor</td>
+<td>1</td>
+<td>Oregon</td>
+</tr>
+<tr>
+<td>Recovery room (PACU)</td>
+<td>2</td>
+<td>Oregon</td>
+</tr>
+<tr>
+<td>Step-down</td>
+<td>3</td>
+<td>Oregon</td>
+</tr>
+<tr>
+<td>General emergency department</td>
+<td>4 averaged over the shift, 5 at most</td>
+<td>Oregon's compromise</td>
+</tr>
+</tbody>
+</table></div>
+<p>Oregon figures are from <a href="https://www.opb.org/article/2023/03/29/oregon-bill-cap-how-many-patients-can-be-assigned-to-a-single-hospital-nurse/" target="_blank" rel="noopener">OPB</a>. Medical-surgical units keep committee-set plans until the data supports a floor.</p>
+<p><strong>Built-in flexibility</strong></p>
+<ul>
+<li><strong>Phase-ins.</strong> California started med-surg at 1 nurse to 6 patients for 18 months before moving to 1 to 5 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3209821/" target="_blank" rel="noopener">McHugh et al., 2011</a>). Oregon set med-surg at 1 to 5 in 2024 and 1 to 4 in 2026 (<a href="https://www.opb.org/article/2023/03/29/oregon-bill-cap-how-many-patients-can-be-assigned-to-a-single-hospital-nurse/" target="_blank" rel="noopener">OPB</a>).</li>
+<li><strong>Rural waivers.</strong> Oregon's rural hospitals can request a waiver if their own staffing committee agrees (<a href="https://www.opb.org/article/2023/03/29/oregon-bill-cap-how-many-patients-can-be-assigned-to-a-single-hospital-nurse/" target="_blank" rel="noopener">OPB</a>). In this plan, every waiver gets posted publicly.</li>
+<li><strong>Emergency exemptions</strong> for declared disasters and mass-casualty events.</li>
+<li><strong>"Floor, not target,"</strong> in the law's own words. Committee plans still govern above the floor, so no hospital can staff down to it.</li>
+</ul>
+<p><strong>Why it could work</strong></p>
+<ul>
+<li><strong>Narrow floors pass where broad mandates stall.</strong> After 15 years of debate, Massachusetts passed an ICU-only law in 2014: 1 or 2 patients per nurse, set by an acuity tool and the unit's nurses (<a href="https://www.littler.com/publication-press/publication/massachusetts-governor-signs-compromise-health-care-staffing-bill" target="_blank" rel="noopener">Littler</a>; <a href="https://www.wbur.org/news/2014/06/26/nurse-ratio-bill" target="_blank" rel="noopener">WBUR</a>).</li>
+<li><strong>Floors raise the bottom, not just the average.</strong> California's mandate cut about one patient per nurse overall, with the biggest gains at hospitals that started worst, safety-net hospitals included (<a href="https://www.milbank.org/quarterly/articles/impact-of-nurse-staffing-mandates-on-safety-net-hospitals-lessons-from-california/" target="_blank" rel="noopener">Milbank Quarterly</a>).</li>
+<li><strong>By then, the cost is known.</strong> Two years of public data show how many units already meet each floor, so the cost debate runs on local numbers, not guesses.</li>
+</ul>
+<h2>Step 5. Suddenly: the culture shift</h2>
+<p>Public data creates pressure, nurse-led plans fix weak units, lighter loads keep nurses, and more nurses produce better numbers to publish. The pipeline and the floors feed that loop from outside.</p>
+<p><strong>What families notice first</strong></p>
+<ul>
+<li>In VA hospitals, families rated end-of-life care higher where nurse staffing was better, including being alerted before a death and getting emotional support after (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4344422" target="_blank" rel="noopener">Journal of Pain and Symptom Management, 2015</a>).</li>
+<li>Across nearly 500 U.S. hospitals, nurses in the best work environments, including manageable workloads, were 55% less likely to rate their hospital's end-of-life care poorly (<a href="https://ldi.upenn.edu/healthpolicysense/improving-end-life-care-ask-nurses" target="_blank" rel="noopener">Penn LDI</a>).</li>
+<li>When shifts run short, the care nurses drop first is comforting and talking with patients (66%) and teaching them (52%) (<a href="https://eprints.soton.ac.uk/355664" target="_blank" rel="noopener">Ball et al., 2014</a>).</li>
+</ul>
+<p><strong>Three ways families stay at the center</strong></p>
+<ul>
+<li><strong>A family seat at the table:</strong> a patient-and-family advisor on every staffing committee (Step 3).</li>
+<li><strong>Know your nurse number:</strong> unit staffing posted every shift (Step 1), with a simple way for families to raise a concern.</li>
+<li><strong>Time for The Talk:</strong> protected nurse time for goals-of-care conversations, tracked as a quality measure.</li>
+</ul>
+<h2>Objections, and honest answers</h2>
+<p>People who oppose mandated ratios have real points. This plan is built around them rather than against them.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Objection</th>
+<th>Who raises it</th>
+<th>Honest answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fixed ratios are rigid and ignore acuity and team-based care</td>
+<td>National nurse-executive and hospital groups (<a href="https://www.aonl.org/news/Begley-explains-mandatory-staffing-ratios-disadvantages" target="_blank" rel="noopener">AONL</a>)</td>
+<td>Fair for most units. That's why most units get nurse-led plans with acuity adjustments, and fixed floors cover only critical care. A leading evidence review says minimums work best alongside acuity tools, not instead of them (<a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>).</td>
+</tr>
+<tr>
+<td>There aren't enough nurses; beds will close</td>
+<td>Hospital executives in Washington and Oregon (<a href="https://senatedemocrats.wa.gov/mullet/2023/03/07/everett-herald-a-handshake-a-deal-then-hospital-staffing-bill-emerges-from-senate/" target="_blank" rel="noopener">Everett Herald</a>)</td>
+<td>The pipeline comes first and floors come last, with phase-ins. One leading researcher reports no evidence that California hospitals closed because of ratios, and closure lawsuits there were thrown out (<a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon</a>).</td>
+</tr>
+<tr>
+<td>Ratios raise costs and enrich staffing agencies</td>
+<td>The Connecticut Hospital Association (<a href="https://www.beckershospitalreview.com/workforce/3-states-slide-nurse-staffing-mandates-on-the-table/" target="_blank" rel="noopener">Becker's</a>)</td>
+<td>Costs are real. The plan funds permanent nurses, not agencies: in four English hospitals, adding permanent staff cut the hazard of death by 7.7% versus 4.1% for temporary staff (<a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>). Turnover costs about $60,090 per bedside RN.</td>
+</tr>
+<tr>
+<td>The evidence that mandates save lives is disputed</td>
+<td>Economists and some nurse researchers (<a href="https://www.bristol.ac.uk/news/2012/8266.html" target="_blank" rel="noopener">University of Bristol</a>)</td>
+<td>True. The plan leads with transparency, workload and retention, where the evidence is strongest, and lets local data guide any floor.</td>
+</tr>
+<tr>
+<td>Rural hospitals can't comply</td>
+<td>Rural legislators (<a href="https://senatedemocrats.wa.gov/mullet/2023/03/07/everett-herald-a-handshake-a-deal-then-hospital-staffing-bill-emerges-from-senate/" target="_blank" rel="noopener">Everett Herald</a>)</td>
+<td>Waivers, longer timelines, and pipeline money to rural hospitals first. Washington exempted small critical access hospitals.</td>
+</tr>
+<tr>
+<td>Hospitals will hit the number by cutting aides or skill mix</td>
+<td>Researchers studying California (<a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon</a>; <a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>)</td>
+<td>Step 1 reports the whole staffing mix, committees plan for support staff too, and floors count RNs only.</td>
+</tr>
+<tr>
+<td>Ratios become ceilings</td>
+<td>Nurses in Oregon (<a href="https://seasidesignal.com/2025/02/04/a-landmark-oregon-hospital-staffing-law-wasnt-enough-to-avert-a-massive-nurses-strike/" target="_blank" rel="noopener">Seaside Signal</a>)</td>
+<td>The law says "floor, not target," and committee plans above the floor still govern.</td>
+</tr>
+<tr>
+<td>This is a labor fight, not a patient issue</td>
+<td>A common framing</td>
+<td>The coalition is led by patients, families and nurses, and its first ask is public information, not a mandate.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where the other side is right:</strong> a one-size, statewide ratio mandate would be costly, hard to staff in a shortage, and its mortality benefit is contested. This plan doesn't ask for one.</p>
+<h2>What the evidence says: settled vs. disputed</h2>
+<p>Researchers agree that more registered nurses means better care. They disagree about whether ratio mandates themselves save lives. Both belong out loud.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Status</th>
+<th>What the research shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>More RN staffing goes with better patient outcomes</td>
+<td>Strongly supported</td>
+<td>Hundreds of studies point the same way; reviews call the pattern clear and compelling (<a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>). Researchers on both sides of the mandate debate agree (<a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon</a>).</td>
+</tr>
+<tr>
+<td>Short staffing means care gets left undone</td>
+<td>Supported</td>
+<td>14 of 18 studies linked low RN staffing to more missed care, and adding support workers did not fix it (<a href="https://researchportal.port.ac.uk/en/publications/the-association-between-nurse-staffing-and-omissions-in-nursing-c/" target="_blank" rel="noopener">Griffiths et al., 2018</a>).</td>
+</tr>
+<tr>
+<td>Mandates raise staffing</td>
+<td>Supported</td>
+<td>California's law cut about one patient per nurse, most at the worst-staffed hospitals (<a href="https://www.milbank.org/quarterly/articles/impact-of-nurse-staffing-mandates-on-safety-net-hospitals-lessons-from-california/" target="_blank" rel="noopener">Milbank Quarterly</a>).</td>
+</tr>
+<tr>
+<td>Mandates lower nurse burnout</td>
+<td>Supported</td>
+<td>Burnout and dissatisfaction fell in California, and occupational injuries ran lower than in other states (<a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>).</td>
+</tr>
+<tr>
+<td>Mandates lower patient deaths</td>
+<td>Disputed</td>
+<td>Linda Aiken links each added patient per nurse to about 7% higher mortality and reports similar gains in longitudinal data. Joanne Spetz found no systematic improvement after California's law (<a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon</a>), and a 294-hospital study found no drop in deaths after complications (<a href="https://www.bristol.ac.uk/news/2012/8266.html" target="_blank" rel="noopener">University of Bristol</a>).</td>
+</tr>
+<tr>
+<td>Mandates are worth their cost</td>
+<td>Disputed</td>
+<td>A Massachusetts state agency put a 2018 ratio ballot measure at up to $1 billion in added costs; other researchers said it undercounted savings (<a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon</a>). Economic reviews find RN increases can be cost-effective, and modeling in four English hospitals found net savings (<a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>).</td>
+</tr>
+<tr>
+<td>Mandates close hospitals</td>
+<td>Not supported</td>
+<td>No clear evidence of hospital closures or margin damage from California's law (<a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon</a>; <a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">RCN, 2025</a>).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lead with the strongly supported rows. On mortality, the research is split, and this plan is designed to produce its own local answer.</p>
+<h2>How you'd know it's working</h2>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Source</th>
+<th>Direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hospitals publicly reporting staffing</td>
+<td>Voluntary reporting, then a state dashboard</td>
+<td>Up, to every hospital</td>
+</tr>
+<tr>
+<td>Patients per RN, by unit type and shift</td>
+<td>Step 1 data</td>
+<td>Down toward each committee's plan</td>
+</tr>
+<tr>
+<td>Shifts that meet the hospital's own plan</td>
+<td>Step 3 reports</td>
+<td>At least 80%</td>
+</tr>
+<tr>
+<td>RN turnover</td>
+<td>Hospital reports, against NSI's 17.6% national rate for 2025</td>
+<td>Below the national rate</td>
+</tr>
+<tr>
+<td>First-year nurse turnover</td>
+<td>Hospital reports</td>
+<td>Down</td>
+</tr>
+<tr>
+<td>Funded nursing faculty seats and preceptors</td>
+<td>Nursing schools and the state</td>
+<td>Up</td>
+</tr>
+<tr>
+<td>Families who had a goals-of-care conversation when they needed one</td>
+<td>Patient experience surveys</td>
+<td>Up</td>
+</tr>
+</tbody>
+</table></div>
+<p>Got a better idea, a hole in the logic, or a number that has changed? Good. That's what this page is for.</p>
+<h2>Sources</h2>
+<p><strong>National data and accreditation</strong></p>
+<ul>
+<li><a href="https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage" target="_blank" rel="noopener">AACN: Nursing Shortage Fact Sheet</a></li>
+<li><a href="https://www.nsinursingsolutions.com/documents/library/nsi_national_health_care_retention_report.pdf" target="_blank" rel="noopener">NSI: 2026 National Health Care Retention and RN Staffing Report</a></li>
+<li><a href="https://www.beckershospitalreview.com/workforce/the-cost-of-nurse-turnover-in-10-points-2026/" target="_blank" rel="noopener">Becker's: The cost of nurse turnover in 10 points (2026)</a></li>
+<li><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2817317" target="_blank" rel="noopener">Muir et al., JAMA Network Open (2024)</a></li>
+<li><a href="https://www.beckershospitalreview.com/quality/defining-moment-for-nursing-joint-commission-recognizes-staffing-as-quality-component/" target="_blank" rel="noopener">Becker's: Joint Commission recognizes staffing as a quality component</a></li>
+<li><a href="https://www.beckershospitalreview.com/hospital-management-administration/why-the-joint-commissions-2026-national-performance-goals-redefine-staffing-as-patient-safety/" target="_blank" rel="noopener">Becker's: How the 2026 National Performance Goals redefine staffing</a></li>
+<li><a href="https://nursa.com/blog/rn-to-patient-staffing-ratios" target="_blank" rel="noopener">Nursa: Nurse staffing laws by state</a></li>
+</ul>
+<p><strong>State examples</strong></p>
+<ul>
+<li><a href="https://digital-release.wkrn.com/news/tennessee-news/tennessee-lawmaker-pushes-for-more-school-nurses/" target="_blank" rel="noopener">WKRN: Tennessee lawmaker pushes for more school nurses (2024)</a></li>
+<li><a href="https://www.klcc.org/health-medicine/2023-03-29/oregon-hospitals-unions-reach-historic-consensus-on-safe-staffing-legislation" target="_blank" rel="noopener">KLCC: Oregon hospitals and unions reach consensus (2023)</a></li>
+<li><a href="https://www.opb.org/article/2023/03/29/oregon-bill-cap-how-many-patients-can-be-assigned-to-a-single-hospital-nurse/" target="_blank" rel="noopener">OPB: Oregon's compromise ratios (2023)</a></li>
+<li><a href="https://seasidesignal.com/2025/02/04/a-landmark-oregon-hospital-staffing-law-wasnt-enough-to-avert-a-massive-nurses-strike/" target="_blank" rel="noopener">Seaside Signal / The Oregonian: Oregon's law and the Providence strike (2025)</a></li>
+<li><a href="https://www.wsha.org/articles/hospitals-and-unions-reach-important-compromise-to-support-safe-staffing/" target="_blank" rel="noopener">WSHA: Washington hospitals and unions reach compromise (2023)</a></li>
+<li><a href="https://senatedemocrats.wa.gov/mullet/2023/03/07/everett-herald-a-handshake-a-deal-then-hospital-staffing-bill-emerges-from-senate/" target="_blank" rel="noopener">Everett Herald: Washington SB 5236 clears the Senate (2023)</a></li>
+<li><a href="https://statutes.capitol.texas.gov/Docs/HS/htm/HS.257.htm" target="_blank" rel="noopener">Texas Health and Safety Code, chapter 257</a></li>
+<li><a href="https://www.littler.com/publication-press/publication/massachusetts-governor-signs-compromise-health-care-staffing-bill" target="_blank" rel="noopener">Littler: Massachusetts ICU staffing law (2014)</a></li>
+<li><a href="https://www.wbur.org/news/2014/06/26/nurse-ratio-bill" target="_blank" rel="noopener">WBUR: Massachusetts Senate passes ICU bill (2014)</a></li>
+<li><a href="https://www.acponline.org/sites/default/files/documents/about_acp/chapters/ga/on_march_25.pdf" target="_blank" rel="noopener">Georgia preceptor tax credit summary (HB 287)</a></li>
+<li><a href="https://campaignforaction.org/hawaii-joins-states-using-tax-laws-to-support-nursing-education" target="_blank" rel="noopener">Campaign for Action: state preceptor tax incentives</a></li>
+<li><a href="https://jobs.jobvite.com/nashvillegeneralhospital/job/oZ58zfwv" target="_blank" rel="noopener">Nashville General Hospital: nurse residency program (job posting)</a></li>
+<li><a href="https://www.memphis.edu/research/impact/newsletter_2022/may_stories/harrell_thec.php" target="_blank" rel="noopener">University of Memphis: GIVE grant nursing VR lab</a></li>
+<li><a href="https://www.beckershospitalreview.com/workforce/3-states-slide-nurse-staffing-mandates-on-the-table/" target="_blank" rel="noopener">Becker's: Connecticut Hospital Association on ratios</a></li>
+<li><a href="https://www.aonl.org/news/Begley-explains-mandatory-staffing-ratios-disadvantages" target="_blank" rel="noopener">AONL: Opposition to mandated ratios (2023)</a></li>
+</ul>
+<p><strong>Research</strong></p>
+<ul>
+<li><a href="https://www.milbank.org/quarterly/articles/impact-of-nurse-staffing-mandates-on-safety-net-hospitals-lessons-from-california/" target="_blank" rel="noopener">McHugh et al., Milbank Quarterly (2012)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3209821/" target="_blank" rel="noopener">McHugh et al., Health Affairs (2011)</a></li>
+<li><a href="https://commonwealthbeacon.org/health-care/researchers-at-odds-on-agencys-nurse-staffing-report/" target="_blank" rel="noopener">CommonWealth Beacon: Researchers at odds on nurse staffing (2018)</a></li>
+<li><a href="https://www.bristol.ac.uk/news/2012/8266.html" target="_blank" rel="noopener">University of Bristol: Cook and Gaynor study (2012)</a></li>
+<li><a href="https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2025/October/012-306.pdf" target="_blank" rel="noopener">Dall'Ora and Griffiths, RCN evidence brief (2025)</a></li>
+<li><a href="https://researchportal.port.ac.uk/en/publications/the-association-between-nurse-staffing-and-omissions-in-nursing-c/" target="_blank" rel="noopener">Griffiths et al., missed care review (2018)</a></li>
+<li><a href="https://eprints.soton.ac.uk/355664" target="_blank" rel="noopener">Ball et al., care left undone (2014)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4344422" target="_blank" rel="noopener">Nursing organization and end-of-life care for veterans (Journal of Pain and Symptom Management, 2015)</a></li>
+<li><a href="https://ldi.upenn.edu/healthpolicysense/improving-end-life-care-ask-nurses" target="_blank" rel="noopener">Penn LDI: Improving end-of-life care</a></li>
+</ul>
+<p class="closing"><em>Speculative and educational. Not legal, medical or policy advice. Golden Soul Circus does not support or oppose any candidate, party or bill. Written by a Nashville hospice nurse; research gathered fall 2026.</em></p>
+</main>
+
+<footer class="band band--rouge on-bright">
+  <div class="wrap foot">
+    <p class="wordmark">Golden Soul <span>Circus</span></p>
+    <p class="disclaimer"><strong>Disclaimer:</strong> Our views are our own. We are unaffiliated with any institution. We advocate for all Patients of Earth, inside and outside all big and small buildings. The information provided is for educational and informational purposes only. I am a licensed nurse; however, I am not offering medical advice, diagnosis or treatment in this capacity, and I am not practicing under my nursing license for this content. It is not a substitute for consultation with qualified healthcare professionals. Always seek the guidance of your physician or other licensed healthcare provider for specific medical questions, especially before making any changes to your health regimen.</p>
+  </div>
+</footer>
+</body>
+</html>
