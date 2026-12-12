@@ -1,0 +1,149 @@
+{
+  "code": "OH",
+  "status": "verified",
+  "form": {
+    "title": "Ohio Revised Code 1337.12, Durable power of attorney for health care (the signing and witness rules), Ohio Laws and Administrative Rules",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-1337.12",
+    "source": "oh_1337_12"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "Ohio law sets the rules for a durable power of attorney for health care in Revised Code section 1337.12, which you can read on the state's Ohio Laws website. Section 1337.17 says a printed form of a durable power of attorney for health care that is sold or otherwise distributed in Ohio for use by adults who are not advised by an attorney must include a notice set out in that section.",
+      "source": "oh_1337_17"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Section 1337.12 says an adult who is of sound mind may voluntarily create a valid durable power of attorney for health care.",
+      "source": "oh_1337_12"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "The durable power of attorney for health care must be signed at the end by you and must state the date it was signed. It must also either be witnessed by two qualified adults or be acknowledged before a notary public. If you use witnesses, you sign (or acknowledge your signature) in the presence of each witness, and each witness signs after you. Your signature and the witnesses' signatures do not have to be on the same page.",
+      "source": "oh_1337_12"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "You need at least two witnesses who are adults. These people can't be witnesses: anyone related to you by blood, marriage or adoption; anyone named in the document as your attorney in fact or alternate attorney in fact; your attending physician; and the administrator of any nursing home where you are receiving care. Each witness, by signing, attests that you appear to be of sound mind and not under or subject to duress, fraud or undue influence.",
+      "source": "oh_1337_12"
+    },
+    {
+      "id": "notary",
+      "label": "Notary instead of witnesses",
+      "text": "Instead of two witnesses, you may acknowledge the document before a notary public. The notary attests that you appear to be of sound mind and not under or subject to duress, fraud or undue influence.",
+      "source": "oh_1337_12"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your agent",
+      "text": "The document may name any competent adult as your attorney in fact (agent), with these exceptions. Your attending physician and the administrator of any nursing home where you are receiving care can't be named. An employee or agent of your attending physician, or of any health care facility where you are being treated, also can't be named. That ban on employees and agents has an exception: you may name one who is a competent adult related to you by blood, marriage or adoption, or who is a competent adult and a member of the same religious order as you.",
+      "source": "oh_1337_12"
+    },
+    {
+      "id": "when",
+      "label": "When it starts",
+      "text": "Section 1337.13 says your attorney in fact may make health care decisions for you only when your attending physician determines that you have lost the capacity to make informed health care decisions, and subject to any limits you write in the document.",
+      "source": "oh_1337_13"
+    },
+    {
+      "id": "limits",
+      "label": "Life-sustaining treatment",
+      "text": "Section 1337.13 says your attorney in fact generally may not refuse or withdraw life-sustaining treatment unless you are in a terminal condition or a permanently unconscious state, and other conditions in that section are met. Refusing or withdrawing nutrition and hydration has its own extra conditions. For a permanently unconscious state, they include authorizing it in the document itself, with a statement in capital letters or other conspicuous type (or a checked box beside such a statement on a printed form) and your initials or signature underneath or next to it.",
+      "source": "oh_1337_13"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "You may revoke a durable power of attorney for health care, or the naming of your attorney in fact, at any time and in any manner. The revocation takes effect when you express that you mean to revoke. If you had made your attending physician aware of the document, the revocation takes effect when it is communicated to that physician. A newer valid durable power of attorney for health care revokes an older one, unless the newer one says otherwise.",
+      "source": "oh_1337_14"
+    },
+    {
+      "id": "lw_who",
+      "label": "Living will: who can make one",
+      "text": "Under section 2133.02, an adult who is of sound mind may voluntarily make a declaration (a living will) at any time about using or continuing, or withholding or withdrawing, life-sustaining treatment. The declaration must use either or both of the terms \"terminal condition\" and \"permanently unconscious state.\"",
+      "source": "oh_2133_02"
+    },
+    {
+      "id": "lw_signing",
+      "label": "Living will: signing and witnesses",
+      "text": "A living will must be signed at the end by you, or by another person at your direction, and must state the date it was signed. It must either be witnessed by two adults who were present when you (or the person signing for you) signed, or be acknowledged before a notary public. The witnesses must be adults who are not related to you by blood, marriage or adoption, are not your attending physician, and are not the administrator of any nursing home where you are receiving care. Each witness signs after your signature and attests that you appear to be of sound mind and not under or subject to duress, fraud or undue influence.",
+      "source": "oh_2133_02"
+    },
+    {
+      "id": "lw_nutrition",
+      "label": "Living will: nutrition and hydration",
+      "text": "Section 2133.02 covers a person whose living will authorizes withholding or withdrawing life-sustaining treatment and who intends that their attending physician withhold or withdraw nutrition or hydration when they are in a permanently unconscious state and it will not or no longer will provide comfort or relieve pain. That person's living will must include a statement in capital letters or other conspicuous type (or, on a printed form, a checked box or other mark beside such a statement), with their initials or signature underneath or next to it. This rule does not apply to the extent the living will covers withholding or withdrawing life-sustaining treatment in a terminal condition.",
+      "source": "oh_2133_02"
+    },
+    {
+      "id": "lw_change",
+      "label": "Living will: changing your mind",
+      "text": "You may revoke a living will at any time and in any manner. The revocation takes effect when you express that you mean to revoke. If you had made your attending physician aware of the living will, the revocation takes effect when it is communicated to that physician.",
+      "source": "oh_2133_04"
+    }
+  ],
+  "not_stated": [
+    "No state agency form: searches of ohio.gov, ohioattorneygeneral.gov and ohiosos.gov returned no Ohio state agency page with a fill-in advance directive form. Copies found were from county probate courts and the county recorder (franklincountyohio.gov, lakecountyohio.gov: county government, not on OH official_domains and not added), hospitals, health plans and CaringInfo (leads only). The page links R.C. 1337.12 as the form link and says no state form is claimed.",
+    "Whether the health care power of attorney or living will must be on a particular form: R.C. 1337.12 and 2133.02 set signing, dating and witness/notary requirements; 1337.17 governs the notice in printed forms sold or distributed. Neither section read says 'any form'; not claimed.",
+    "R.C. 1337.12(A)(1)(a) as read does not mention another person signing for the principal; not claimed either way for the power of attorney.",
+    "R.C. 1337.13 (B)(3) and (E) list further physician determinations for refusing or withdrawing life-sustaining treatment and nutrition and hydration; read only as summary, so the page states only the opening condition and points to the section.",
+    "R.C. 1337.12(D) (conflicts with a declaration and DNR identification) and (E) (nominating a guardian): not described.",
+    "R.C. 1337.17 notice text: read only as summary; the page doesn't quote it. It says witnesses must be present when you sign or acknowledge, matching 1337.12(B).",
+    "Ohio's DNR program (R.C. 2133.21 to 2133.26, OAC 3701-62, Department of Health DNR identification forms), mental health declarations (R.C. 2135), copies, registries, and divorce effects: not covered.",
+    "Pending bill: 136th GA H.B. 920 (do-not-intubate orders) would amend 1337.12(D) and several 2133 sections but not 1337.12(A)-(C), 1337.13, 1337.14, 1337.17, 2133.02 or 2133.04; legislature.ohio.gov shows it introduced in the House only, not law. Re-check at the 90-day re-check.",
+    "codes.ohio.gov pages were served as WebFetch stored copies retrieved 2026-12-10 and 2026-12-12."
+  ],
+  "sources": {
+    "oh_1337_12": {
+      "title": "Ohio Revised Code 1337.12, Durable power of attorney for health care (effective March 20, 2014, H.B. 126, 130th General Assembly), Ohio Laws and Administrative Rules",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1337.12",
+      "read": "2026-12-12",
+      "note": "Read (A)(1), (A)(2), (B) and (C) in targeted short verbatim quotes; also fetched codes.ohio.gov/orc/1337.12 (same text)."
+    },
+    "oh_1337_13": {
+      "title": "Ohio Revised Code 1337.13, Powers of attorney in fact (effective April 6, 2017), Ohio Laws and Administrative Rules",
+      "url": "https://codes.ohio.gov/orc/1337.13",
+      "read": "2026-12-12"
+    },
+    "oh_1337_14": {
+      "title": "Ohio Revised Code 1337.14, Revocation of durable power of attorney for health care (effective October 29, 2003), Ohio Laws and Administrative Rules",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1337.14",
+      "read": "2026-12-12"
+    },
+    "oh_1337_17": {
+      "title": "Ohio Revised Code 1337.17, Printed form for health care power of attorney (effective April 6, 2017, H.B. 451, 131st General Assembly), Ohio Laws and Administrative Rules",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1337.17",
+      "read": "2026-12-12"
+    },
+    "oh_2133_02": {
+      "title": "Ohio Revised Code 2133.02, Declaration (living will) (effective March 15, 2001), Ohio Laws and Administrative Rules",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-2133.02",
+      "read": "2026-12-12",
+      "note": "Read (A)(1)-(3) and (B)(1)-(2) in targeted short verbatim quotes."
+    },
+    "oh_2133_04": {
+      "title": "Ohio Revised Code 2133.04, Revocation of declaration (effective March 20, 2014), Ohio Laws and Administrative Rules",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-2133.04",
+      "read": "2026-12-12"
+    },
+    "oh_hb920": {
+      "title": "House Bill 920, 136th General Assembly (do-not-intubate orders), Ohio Legislature",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb920",
+      "read": "2026-12-12",
+      "note": "Introduced in the House only; not law. As-introduced text (search-prod.lis.state.oh.us) changes 1337.12(D) only, not (A)-(C)."
+    }
+  },
+  "verified": {
+    "date": "2026-12-12",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-12",
+      "result": "pass",
+      "notes": "Separate agent read Ohio Revised Code 1337.12, 1337.13, 1337.14, 1337.17, 2133.02 and 2133.04 on codes.ohio.gov and H.B. 920 (136th GA) status on legislature.ohio.gov. First pass 8/12 PASS, 4 NEEDS REWORD (limits: conspicuous statement wording; lw_signing: witnesses present when signed; lw_nutrition: printed-form checkbox and terminal-condition scope; lw_change: 'made aware'), plus prose fixes (witness presence, 'attending physician', competent-adult agent, POA-only witness bars). Second pass: all facts PASS; two prose rewords on acknowledging a signature (POA only) applied after it. No newer amendments seen; H.B. 920 not law and doesn't touch (A)-(C)."
+    }
+  }
+}
