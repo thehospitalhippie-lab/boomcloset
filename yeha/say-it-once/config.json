@@ -20,7 +20,7 @@
     "TX": {"name": "Texas", "slug": "texas", "official_domains": ["texas.gov", "state.tx.us"]},
     "FL": {"name": "Florida", "slug": "florida", "official_domains": ["flsenate.gov", "floridahealth.gov", "state.fl.us", "healthfinder.fl.gov"]},
     "NY": {"name": "New York", "slug": "new-york", "official_domains": ["ny.gov", "nysenate.gov"]},
-    "PA": {"name": "Pennsylvania", "slug": "pennsylvania", "official_domains": ["pa.gov", "state.pa.us"]},
+    "PA": {"name": "Pennsylvania", "slug": "pennsylvania", "official_domains": ["pa.gov", "state.pa.us", "palegis.us"]},
     "IL": {"name": "Illinois", "slug": "illinois", "official_domains": ["illinois.gov", "ilga.gov", "state.il.us"]},
     "OH": {"name": "Ohio", "slug": "ohio", "official_domains": ["ohio.gov", "ohioattorneygeneral.gov", "ohiosos.gov"]},
     "MI": {"name": "Michigan", "slug": "michigan", "official_domains": ["michigan.gov", "mi.gov"]},

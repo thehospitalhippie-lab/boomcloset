@@ -1,0 +1,119 @@
+{
+  "code": "PA",
+  "status": "verified",
+  "form": {
+    "title": "20 Pa.C.S. Chapter 54 (Health Care), including the example combined living will and health care power of attorney in section 5471, Pennsylvania General Assembly",
+    "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.054..HTM",
+    "source": "pa_ch54"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "Section 5471 of Pennsylvania's health care law sets out an example of a document that combines a living will and a health care power of attorney. You can read it on the General Assembly's website. The example says you are free to create your own advance health care directive. The law also says a living will may be in any written form expressing your wishes about life-sustaining treatment (section 5447), a health care power of attorney may be in any written form that identifies you, appoints a health care agent and says you authorize that agent to make health care decisions for you (section 5465), and a Commonwealth agency that licenses health care providers or regulates health care may not prescribe a mandatory form (section 5433).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "An individual of sound mind may make a living will or a health care power of attorney if the individual is 18 years of age or older, has graduated from high school, has married, or is an emancipated minor (sections 5442 and 5452).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "A living will and a health care power of attorney must each be dated and signed by you, by signature or mark. If you are unable to sign but specifically direct another person to sign, that person may sign on your behalf and at your direction. Each document must also be witnessed by two people, each 18 years of age or older (sections 5442 and 5452).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can witness",
+      "text": "You need two witnesses, each 18 or older. A person who signs the document on your behalf and at your direction may not witness it. A health care provider, or its agent, may not sign the document on your behalf if that provider or agent provides health care services to you (sections 5442(c) and 5452(c)).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "witness_pref",
+      "label": "Witnesses (the example form's advice)",
+      "text": "The example form's instructions say it is preferable if the witnesses are not your heirs, nor your creditors, nor employed by any of your health care providers. That is the form's advice; the law's only bar on witnesses is the one above.",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "The instructions in the law's example form (section 5471) say notarization of the document is not required by Pennsylvania law, and that two witnesses at least 18 years of age are required. They add that a document that is both witnessed and notarized is more likely to be honored by the laws of some other states.",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your agent",
+      "text": "Unless related to you by blood, marriage or adoption, your health care agent may not be your attending physician or other health care provider, or an owner, operator or employee of a health care provider in which you are receiving care (section 5455(b)).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "agents_more",
+      "label": "More than one agent",
+      "text": "You may appoint more than one health care agent, who act jointly unless your health care power of attorney expressly says otherwise, and one or more successor agents, who serve in the order named unless you expressly direct otherwise (section 5455(a)).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "when",
+      "label": "When it starts",
+      "text": "Unless your health care power of attorney says otherwise, it becomes operative when a copy is provided to your attending physician and your attending physician determines that you are incompetent. Unless it says otherwise, it becomes inoperative during any time your attending physician determines you are competent (section 5454).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "lw_when",
+      "label": "When a living will applies",
+      "text": "A living will becomes operative when a copy is provided to your attending physician and your attending physician determines that you are incompetent and have an end-stage medical condition or are permanently unconscious (section 5443).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind: health care power of attorney",
+      "text": "While of sound mind, you may revoke a health care power of attorney by a writing executed under the same rules as section 5452 (signed, dated and witnessed), or by personally informing your attending physician, a health care provider or your health care agent that it is revoked. A health care provider may rely on the document unless notified that it was revoked (section 5459).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "lw_change",
+      "label": "Changing your mind: living will",
+      "text": "You may revoke a living will at any time and in any manner, regardless of your mental or physical condition. The revocation takes effect when you, or a witness to the revocation, communicate it to your attending physician or another health care provider (section 5444).",
+      "source": "pa_ch54"
+    },
+    {
+      "id": "polst",
+      "label": "Seriously ill? POLST",
+      "text": "The Pennsylvania Department of Aging's caregiver page says a POLST form translates a seriously ill patient's wishes for care into an actionable medical order. It says the form travels with the patient across medical settings and is completed by a healthcare professional.",
+      "source": "pa_aging_eol"
+    }
+  ],
+  "not_stated": [
+    "No state agency fill-in form: the Department of Aging's end-of-life care page defines advance directives but links no form; the old aging.pa.gov 'Legal Requirements' PDF redirects to pa.gov search. The form link is Chapter 54 itself, which contains the section 5471 example form.",
+    "The chapter page on legis.state.pa.us was served as a WebFetch stored copy (metadata revised 2024-03-04, no retrieval date; the independent checker read all 100,235 characters). History notes on it show Act 79 of 2016 (5422, 5454(d), 5456, 5460) and Act 90 of 2018 (5471) as the only amendments after 2006 to the sections used; none to 5442, 5443, 5444, 5447, 5452, 5455, 5459 or 5465.",
+    "2025-26 SB 730 (Yaw; statutory POLST, new Subchapter F): the independent checker read its palegis.us bill page and PN 2054 (stored copies dated Nov. 21 and 26, 2026): Senate passed 49-0 on 6/23/2026, House amended (PN 2054) 10/19 and passed 128-75 on 10/20/2026, then referred to Senate Rules; no Act number, so not law as read. PN 2054 amends 5421(a), 5422 (incl. the 'health care provider' definition used by 5442(c), 5452(c) and 5455(b)), 5432, 5445(b), 5483-5487, repeals 5488, adds 5489 and 5491-5498.18; it does not amend 5433, 5442-5444, 5447, 5452, 5454, 5455, 5459, 5465 or 5471. Yeha's own fetches of palegis.us PDFs failed (SERVER_ERROR). At the re-check: confirm on palegis.us whether it was enacted (Yeha believes the 2025-26 session ended Nov. 30, 2026, not confirmed officially); if so, re-verify the 5422 definition and the POLST fact.",
+    "Act 50 of 2025 (HB 1176) amends Title 20 on intestate succession and related estate topics per a lead; not read officially; not known to touch Chapter 54.",
+    "Section 5454(d) (amended 2016), section 5456 (agent authority), 5460 (guardians), 5461 (health care representatives when there is no agent), out-of-hospital DNR rules (sections 5483-5488), out-of-state documents (5446), copies and registries: not covered.",
+    "palegis.us (the General Assembly's new host) added to PA official_domains on 2026-12-12 with Micaiah's explicit approval in this session; tonight's chapter text came from legis.state.pa.us, and palegis.us bill PDFs failed WebFetch."
+  ],
+  "sources": {
+    "pa_ch54": {
+      "title": "Title 20 (Decedents, Estates and Fiduciaries), Chapter 54 (Health Care), Pennsylvania Consolidated Statutes, Pennsylvania General Assembly (added 2006, P.L.1484, No.169; amendment notes through Act 90 of 2018)",
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/20/00.054..HTM",
+      "read": "2026-12-12",
+      "note": "Read sections 5442, 5443(a), 5444, 5447, 5452, 5454(a)-(c), 5455(a)-(b), 5459, 5465, 5433(a)(2) and 5471's introduction and instructions in consecutive short verbatim quotes, plus the history notes."
+    },
+    "pa_aging_eol": {
+      "title": "PA CareKit: End-of-Life Care (Caregiver Resources), Pennsylvania Department of Aging",
+      "url": "https://www.pa.gov/agencies/aging/pa-carekit/caregiving-resources/end-of-life-care.html",
+      "read": "2026-12-12"
+    }
+  },
+  "verified": {
+    "date": "2026-12-12",
+    "by": "Yeha, run requested by Micaiah",
+    "independent_check": {
+      "date": "2026-12-12",
+      "result": "pass",
+      "notes": "Separate agent read all of 20 Pa.C.S. Chapter 54 on legis.state.pa.us (sections 5433, 5442-5444, 5447, 5452, 5454, 5455, 5459, 5465, 5471; amendment notes end with Act 90 of 2018), the Department of Aging CareKit end-of-life page on pa.gov, and SB 730's palegis.us bill page and PN 2054 (not enacted; doesn't amend the sections used). First pass 9/12 PASS, 3 NEEDS REWORD (form: 5433/5447/5465 narrowed; agents_more: dropped 'unless' conditions; polst: 'medical settings'), plus prose fixes (living will scope, revocation writing, eligibility, notary in other states). Second pass: all facts PASS; one prose reword (POA-only opt-out on when documents start) applied after it."
+    }
+  }
+}
