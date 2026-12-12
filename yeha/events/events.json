@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -18,7 +18,7 @@
    "caveat": "The church's page lists \"Wednesday, Dec. 16\" without a description; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
    "source_url": "https://christpres.org/christmas/",
    "source_title": "Christ Presbyterian Church: Christmas services",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "confidence": "official"
   },
   {
@@ -37,7 +37,7 @@
    "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
    "source_url": "https://westendumc.org/events/service-of-the-longest-night",
    "source_title": "West End UMC: Service of the Longest Night",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "confidence": "official"
   },
   {
@@ -181,11 +181,11 @@
    "host": "Open Table Nashville",
    "type": "vigil",
    "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-   "status": "The 2026 date wasn't posted as of Dec 9.",
+   "status": "The 2026 date wasn't posted as of Dec 12.",
    "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
    "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
    "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-   "checked": "2026-12-09"
+   "checked": "2026-12-12"
   },
   {
    "id": "alive-holiday-grief",
@@ -217,10 +217,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "The 2026 session wasn't posted as of Dec 9 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
+   "status": "The 2026 session wasn't posted as of Dec 12 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-12-09"
+   "checked": "2026-12-12"
   }
  ],
  "faq": [
