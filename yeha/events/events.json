@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -37,7 +37,7 @@
    "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
    "source_url": "https://westendumc.org/events/service-of-the-longest-night",
    "source_title": "West End UMC: Service of the Longest Night",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "confidence": "official"
   },
   {
@@ -56,7 +56,7 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-11",
+   "checked": "2026-12-13",
    "confidence": "official",
    "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
@@ -76,7 +76,7 @@
    "caveat": "The church's Advent page lists \"Sunday, Dec. 20\"; Dec. 20 falls on a Sunday in 2026. Confirm with the church before you go.",
    "source_url": "https://fpcnashville.org/ministry/advent",
    "source_title": "First Presbyterian Church Nashville: Advent",
-   "checked": "2026-12-11",
+   "checked": "2026-12-13",
    "confidence": "official"
   },
   {
@@ -155,11 +155,11 @@
    "host": "Nashville-area churches, through GriefShare",
    "type": "grief-support",
    "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
-   "next": "New groups listed on GriefShare's Nashville page as of Dec 10: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3. Check each church's listing to register.",
+   "next": "New groups listed on GriefShare's Nashville page as of Dec 13: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3. Check each church's listing to register.",
    "contact": "find.griefshare.org → Nashville, TN",
    "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
    "source_title": "GriefShare: groups in Nashville, Tennessee",
-   "checked": "2026-12-10"
+   "checked": "2026-12-13"
   }
  ],
  "annual": [
@@ -181,11 +181,11 @@
    "host": "Open Table Nashville",
    "type": "vigil",
    "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-   "status": "The 2026 date wasn't posted as of Dec 12.",
+   "status": "The 2026 date wasn't posted as of Dec 13 (Open Table's memorial page says details will come later in the year).",
    "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
    "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
    "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "id": "alive-holiday-grief",
