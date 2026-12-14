@@ -1,0 +1,154 @@
+{
+  "code": "NJ",
+  "status": "verified",
+  "form": {
+    "title": "Advance Directive Forms & FAQs (Proxy Directive and Instruction Directive), New Jersey Department of Health",
+    "url": "https://www.nj.gov/health/advancedirective/ad/forums-faqs/index.shtml",
+    "source": "doh_faq"
+  },
+  "facts": [
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "New Jersey's Long-Term Care Ombudsman says anyone who is over the age of 18 and understands the document can prepare an advance directive.",
+      "source": "ltco"
+    },
+    {
+      "id": "form",
+      "label": "The official forms",
+      "text": "New Jersey has two kinds of advance directive, and you may have one or both. A proxy directive (durable power of attorney for health care) names a health care representative to make health care decisions for you if you become unable to make them yourself, the same decisions you would have made. An instruction directive (living will) tells your physician and family the situations in which you would or would not want life-sustaining treatment if you can't make your own decisions.",
+      "source": "doh_what"
+    },
+    {
+      "id": "forms",
+      "label": "Where to get the forms",
+      "text": "The Department of Health's Forms & FAQs page links two forms you can download from its website: a Proxy Directive and an Instruction Directive. The Department says you can have an instruction directive without a proxy directive, and a proxy directive without an instruction directive.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "lawyer",
+      "label": "Do you need a lawyer?",
+      "text": "No. The Department of Health says you can complete an advance directive on your own.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "The Department of Health gives two ways. You can have your advance directive notarized, and then you don't need witnesses. Or you can sign and date it in front of two adult witnesses, who also sign and date it. The Department says it does not have to be notarized.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "signing_ltco",
+      "label": "What a valid one needs",
+      "text": "The Long-Term Care Ombudsman says a valid advance directive must be in writing and signed by you. Your signature must be witnessed by two adult witnesses (over 18), or by a notary public or other legal official, like a New Jersey attorney or judge.",
+      "source": "ltco"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness",
+      "text": "The Department of Health says the person you appoint as your health care representative cannot be a witness.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "witnesses_form",
+      "label": "What the witnesses sign on the state's forms",
+      "text": "On the Instruction Directive form, each witness declares that you signed it (or asked another person to sign it for you) in their presence, that they know you personally, that you appear to be of sound mind and free of duress or undue influence, and that they are 18 or older and are not named, in that document or any other, as your health care representative or as an alternate health care representative.",
+      "source": "form_instruction"
+    },
+    {
+      "id": "when",
+      "label": "When it takes effect",
+      "text": "The Department of Health says an advance directive only goes into effect if your physician has evaluated you and found that you can't understand your diagnosis, your treatment options, or the possible benefits and harms of those options.",
+      "source": "doh_what"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "Give a copy to your primary health care representative, your alternate health care representative(s), family members and physicians. If you are treated at a hospital or enter a nursing home, also give them a copy when you are admitted.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "change",
+      "label": "Changing it",
+      "text": "The Department of Health says you can change it any time by completing a new one, signing and dating it, and having two witnesses sign and date it.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "cancel",
+      "label": "Canceling it",
+      "text": "You can cancel it any time. The Department of Health says to tell your physician, family, health care representative, nurse, social worker or a reliable witness that you want to cancel it. You can tell them out loud or send a letter.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "required",
+      "label": "Can anyone make you have one?",
+      "text": "No. The Department of Health says your life insurance company, health insurance company, physician, hospital, nursing home or any other health care facility can't require you to have an advance directive.",
+      "source": "doh_faq"
+    },
+    {
+      "id": "polst",
+      "label": "Advance directive vs. POLST",
+      "text": "A POLST (Practitioner Orders for Life-Sustaining Treatment) is signed by a patient's attending physician, advanced practice nurse or physician assistant. It lets patients record their preferences about life-sustaining treatment and gives health care staff instructions for a range of life-prolonging interventions.",
+      "source": "doh_polst"
+    },
+    {
+      "id": "polst_ltco",
+      "label": "How POLST fits with your directive",
+      "text": "The Long-Term Care Ombudsman describes POLST as for people facing a serious illness and/or end-of-life planning. It says a POLST complements an advance directive and does not totally replace it. Unlike an advance directive, a completed POLST is a medical order that becomes part of your medical record.",
+      "source": "ltco"
+    }
+  ],
+  "not_stated": [
+    "The statute itself (N.J.S.A. 26:2H-56, execution of an advance directive) was not read on an official host: tonight it came back only on lead sites (Justia, FindLaw), and no New Jersey Legislature statutes page came back in search. The rules here come from the Department of Health, the Long-Term Care Ombudsman and the state's forms; at the re-check, search again for an njleg statutes page carrying 26:2H-56 and the minimum age for each document.",
+    "The two Commission forms on the Department of Health site have witness lines only and no notary block; how a notary acknowledgment is added to them isn't stated.",
+    "The Proxy Directive form's own witness statement was only summarized by WebFetch, not quoted, so the witness fact cites the Instruction Directive form only.",
+    "Whether health care workers, relatives or heirs may witness (the official pages and forms read tonight don't say).",
+    "The proxy form's alternate-representative order and the physician determinations that make a proxy operative (read only as a summary tonight).",
+    "Remote witnessing or remote notarization: P.L.2020, c.26 allowed remote notarial acts only until Executive Order 103 of 2020 is rescinded, and doesn't mention advance directives.",
+    "Pending 2026 A1352 (Dementia Dignity and Advance Care Planning Act; dementia-specific directives and a registry) is a bill, not law, as read tonight on pub.njleg.gov.",
+    "Voluntary nonopioid directives (P.L.2025, c.383, effective in 2027) and mental health advance directives (P.L.2005, c.233) are separate documents and aren't covered.",
+    "Registry: no official page read tonight describes a New Jersey advance directive registry.",
+    "What a notary charges."
+  ],
+  "sources": {
+    "doh_faq": {
+      "title": "Advance Directive Forms & FAQs, New Jersey Department of Health (last reviewed 12/23/2015)",
+      "url": "https://www.nj.gov/health/advancedirective/ad/forums-faqs/index.shtml",
+      "read": "2026-12-14"
+    },
+    "doh_what": {
+      "title": "What is an Advance Directive?, New Jersey Department of Health (last reviewed 12/21/2015)",
+      "url": "https://www.nj.gov/health/advancedirective/ad/what-is/index.shtml",
+      "read": "2026-12-14"
+    },
+    "form_instruction": {
+      "title": "Instruction Directive (form), New Jersey Commission on Legal and Ethical Problems in the Delivery of Health Care, on the Department of Health website",
+      "url": "https://www.nj.gov/health/advancedirective/documents/instruction_directive.pdf",
+      "read": "2026-12-14"
+    },
+    "form_proxy": {
+      "title": "Proxy Directive (Durable Power of Attorney for Health Care) (form), New Jersey Commission on Legal and Ethical Problems in the Delivery of Health Care, on the Department of Health website",
+      "url": "https://www.nj.gov/health/advancedirective/documents/proxy_directive.pdf",
+      "read": "2026-12-14"
+    },
+    "ltco": {
+      "title": "Advance Directives and POLST, New Jersey Office of the Long-Term Care Ombudsman",
+      "url": "https://nj.gov/ooie/div-assets/docs/AdvanceDirectives2019.pdf",
+      "read": "2026-12-14"
+    },
+    "doh_polst": {
+      "title": "POLST, New Jersey Department of Health (last reviewed 1/21/2025)",
+      "url": "https://www.nj.gov/health/advancedirective/polst",
+      "read": "2026-12-14"
+    }
+  },
+  "verified": {
+    "date": "2026-12-14",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-14",
+      "result": "pass",
+      "notes": "Separate agent read the DOH Forms & FAQs and What is an Advance Directive pages, the Instruction Directive and Proxy Directive form PDFs, the Long-Term Care Ombudsman's Advance Directives and POLST PDF and the DOH POLST page (all nj.gov). First pass 13/15 PASS, 2 NEEDS REWORD (form: 'if you become unable' condition on both documents; when: dropped 'possible benefits and harms'), plus prose fixes (no notary block on the forms, POLST audience attributed to the Ombudsman, alternates barred as witnesses on the Instruction Directive, 'mark your choices' plus attached statement, 'free' unsourced, 'work just fine' overstated). Optional additions applied (witnesses sign and date; sound mind wording; POLST audience). Second pass: all 5 changed facts PASS; one prose reword ('the Instruction Directive's witness statement') applied as worded."
+    }
+  }
+}
