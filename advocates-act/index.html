@@ -119,6 +119,8 @@ p{margin:0 0 1em; max-width:62ch;}
 .breath-ball{width:56px; height:56px; border-radius:var(--r-round); background:var(--aqua); transition:transform 4s ease-in-out;}
 .breath-ball.in{transform:scale(2.3); transition-duration:4s;}
 .breath-ball.out{transform:scale(1); transition-duration:6s;}
+/* The ball is the exercise itself: slow, and it only moves after a tap, so it keeps breathing even with Reduce Motion on. */
+@media (prefers-reduced-motion: reduce){ .breath-ball.in{transition:transform 4s ease-in-out !important;} .breath-ball.out{transition:transform 6s ease-in-out !important;} }
 .breath-word{position:absolute; inset:0; display:grid; place-items:center; font-family:var(--font-display); font-style:italic; font-size:var(--fs-md); color:var(--ink); pointer-events:none;}
 .grounding{display:grid; grid-template-columns:repeat(3,1fr); gap:var(--space-3); margin-top:var(--space-6);}
 @media (max-width:640px){ .grounding{grid-template-columns:1fr;} }
@@ -195,6 +197,8 @@ p{margin:0 0 1em; max-width:62ch;}
 .field{min-height:44px; padding:10px 14px; background:var(--field-bg); color:var(--field-fg); border:var(--bw) solid var(--field-line); border-radius:var(--r-sm); font-family:var(--font-body); font-size:var(--fs-sm); width:100%;}
 .on-bright .field{color-scheme:light;}
 .field::placeholder{color:var(--field-placeholder);}
+.in-letter{display:none; margin-left:8px; font-family:var(--font-mono); font-size:var(--fs-xs); font-weight:500; color:var(--accent-text);}
+.has .in-letter{display:inline;}
 textarea.field{resize:vertical; line-height:1.45; min-height:96px;}
 .clock-out{margin-top:var(--space-5); display:grid; grid-template-columns:repeat(2,1fr); gap:var(--space-3);}
 @media (max-width:600px){ .clock-out{grid-template-columns:1fr;} }
@@ -230,8 +234,10 @@ textarea.field{resize:vertical; line-height:1.45; min-height:96px;}
 .wordmark span{color:var(--rouge-deep);}
 
 .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0;}
-.toast{position:fixed; left:50%; bottom:20px; transform:translateX(-50%) translateY(140%); background:var(--ink); color:var(--mint); padding:12px 20px; border-radius:var(--r-pill); font-weight:600; font-size:var(--fs-sm); box-shadow:var(--shadow-card); transition:transform var(--dur-med), visibility var(--dur-med); visibility:hidden; z-index:10; max-width:calc(100% - 32px); text-align:center;}
-.toast.show{transform:translateX(-50%) translateY(0); visibility:visible;}
+.toast{position:fixed; left:16px; right:16px; bottom:calc(20px + env(safe-area-inset-bottom, 0px)); margin:0 auto; width:fit-content; max-width:480px; transform:translateY(160%); background:var(--ink); color:var(--mint); padding:12px 20px; border-radius:22px; font-weight:600; font-size:var(--fs-sm); box-shadow:var(--shadow-card); transition:transform var(--dur-med), visibility var(--dur-med); visibility:hidden; z-index:10; text-align:center;}
+.toast.show{transform:translateY(0); visibility:visible;}
+/* Phones: sit above Safari's bottom bar */
+@media (max-width:640px){ .toast{bottom:calc(88px + env(safe-area-inset-bottom, 0px));} }
 </style>
 <!-- share previews -->
 <link rel="canonical" href="https://goldensoulcircus.org/advocates-act/">
@@ -358,7 +364,7 @@ textarea.field{resize:vertical; line-height:1.45; min-height:96px;}
     <div class="clock-grid">
       <div class="field-wrap">
         <label class="field-label" for="injDate">Date of the injury or the bad care</label>
-        <input class="field" type="date" id="injDate" value="2026-10-01">
+        <input class="field" type="date" id="injDate">
       </div>
       <div class="field-wrap">
         <label class="field-label" for="discDate">Date you found out, if later (optional)</label>
@@ -400,11 +406,11 @@ textarea.field{resize:vertical; line-height:1.45; min-height:96px;}
     <p>They can investigate, cite and discipline. They can't award money, so pair them with a lawyer if someone was really hurt.</p>
     <div class="dir">
       <div class="dir-card"><h3>Health Facilities Commission</h3><p>Hospitals, nursing homes, assisted living, home health and hospice.</p><p class="how"><a href="https://www.tn.gov/hfc/division-of-licensure-and-regulation/filing-a-complaint.html">File a complaint online</a> or mail 502 Deaderick St., 9th Floor, Nashville 37243</p></div>
-      <div class="dir-card"><h3>Dept. of Health licensing boards</h3><p>A specific doctor, nurse, pharmacist or therapist. You can file anonymously.</p><p class="how"><a href="https://www.tn.gov/health/health-program-areas/health-professional-boards/report-a-concern.html">Report a concern</a> · 1-800-852-2187</p></div>
+      <div class="dir-card"><h3>Dept. of Health licensing boards</h3><p>A specific doctor, nurse, pharmacist or therapist. You can file anonymously.</p><p class="how"><a href="https://www.tn.gov/health/licensure.html">Report a concern</a> (open the "Report Concerns" tab) · <a href="tel:+18008522187">1-800-852-2187</a></p></div>
       <div class="dir-card"><h3>Acentra Health (Medicare)</h3><p>Medicare patients: doctors review whether care met standards; fast appeals if discharged too soon.</p><p class="how"><a href="https://acentraqio.com/bene/qualityofcarecomp">Quality-of-care complaint</a> · they'll help you write it</p></div>
       <div class="dir-card"><h3>The Joint Commission</h3><p>Safety concerns at accredited hospitals and agencies. Can be anonymous.</p><p class="how"><a href="https://www.jointcommission.org/resources/patient-safety-topics/report-a-patient-safety-concern-or-complaint/">Online form</a>, about two pages max</p></div>
-      <div class="dir-card"><h3>Long-Term Care Ombudsman</h3><p>A free advocate for residents of nursing homes and assisted living.</p><p class="how">877-236-0013 routes you to your district</p></div>
-      <div class="dir-card"><h3>HHS Office for Civil Rights</h3><p>Privacy breaches, records requests ignored, or discrimination.</p><p class="how">hhs.gov/ocr, usually within 180 days</p></div>
+      <div class="dir-card"><h3>Long-Term Care Ombudsman</h3><p>A free advocate for residents of nursing homes and assisted living.</p><p class="how"><a href="tel:+18772360013">877-236-0013</a> routes you to your district</p></div>
+      <div class="dir-card"><h3>HHS Office for Civil Rights</h3><p>Privacy breaches, records requests ignored, or discrimination.</p><p class="how"><a href="https://www.hhs.gov/ocr/complaints/index.html">File with OCR</a>, usually within 180 days</p></div>
     </div>
     <p style="margin-top:var(--space-6)"><strong>One more place to look (not a referee).</strong> For parents of babies and kids:</p>
     <div class="dir">
@@ -555,16 +561,33 @@ textarea.field{resize:vertical; line-height:1.45; min-height:96px;}
 
   list.addEventListener('click', function(e){
     var b = e.target.closest('.acc-btn');
-    if (b){ var p = document.getElementById(b.getAttribute('aria-controls')); var open = b.getAttribute('aria-expanded') === 'true'; b.setAttribute('aria-expanded', String(!open)); p.hidden = open; return; }
+    if (b){ var p = document.getElementById(b.getAttribute('aria-controls')); var open = b.getAttribute('aria-expanded') === 'true'; b.setAttribute('aria-expanded', String(!open)); p.hidden = open; saveOpen(); return; }
     var c = e.target.closest('[data-copy]');
-    if (c){ copy(acts[+c.dataset.copy].say, 'Copied. Fill in the brackets and go.'); }
+    if (c){ copy(acts[+c.dataset.copy].say, 'Copied. Fill in the brackets and go.', c); }
+  });
+
+  /* Remember which acts are open, so a refresh lands in the same spot */
+  function saveOpen(){ state.open = acts.map(function(a){ return document.getElementById('p' + a.n).hidden === false; }); store.set(state); }
+  (state.open || []).forEach(function(isOpen, n){
+    if (!isOpen) return;
+    var p = document.getElementById('p' + n), b = document.querySelector('[aria-controls="p' + n + '"]');
+    if (p && b){ b.setAttribute('aria-expanded', 'true'); p.hidden = false; }
   });
 
   var toastEl = document.getElementById('toast'), tt;
   function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(function(){ toastEl.classList.remove('show'); }, 3200); }
-  function copy(text, msg){
-    try { navigator.clipboard.writeText(text).then(function(){ toast(msg); }, function(){ toast('Copy was blocked. Select the text and copy it by hand.'); }); }
-    catch(e){ toast('Copy was blocked. Select the text and copy it by hand.'); }
+  function copy(text, msg, btn){
+    var blocked = function(){ toast('Copy was blocked. Select the text and copy it by hand.'); };
+    try {
+      navigator.clipboard.writeText(text).then(function(){
+        toast(msg);
+        if (btn){ /* say it on the button too, so it's never hidden behind Safari's toolbar */
+          if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+          btn.textContent = 'Copied ✓'; clearTimeout(btn._reset);
+          btn._reset = setTimeout(function(){ btn.textContent = btn.dataset.label; }, 2500);
+        }
+      }, blocked);
+    } catch(e){ blocked(); }
   }
 
   render();
@@ -662,10 +685,28 @@ textarea.field{resize:vertical; line-height:1.45; min-height:96px;}
       'Please send your written response, including the name of the contact person, the steps taken to investigate, and the results, by ' + f(due) + '. Please also send a copy of your grievance policy.\n\n' +
       'Thank you,\n' + val('fYou', '[Your name]') + '\n' + val('fRel', '[Your relationship to the patient]') + '\n[Phone] · [Email]\nAttached: timeline' ;
     document.getElementById('letterOut').textContent = txt;
+    ids.forEach(function(id){ var el = document.getElementById(id); el.parentNode.classList.toggle('has', !!el.value.trim()); });
   }
-  ids.forEach(function(id){ document.getElementById(id).addEventListener('input', renderLetter); });
+  ids.forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input', renderLetter);
+    el.addEventListener('change', renderLetter); /* AutoFill can skip the input event */
+    /* On a phone the keyboard hides the letter, so the label shows a tick as each answer goes in */
+    var lab = document.querySelector('label[for="' + id + '"]');
+    if (lab){ var s = document.createElement('span'); s.className = 'in-letter'; s.setAttribute('aria-hidden', 'true'); s.textContent = '✓ in your letter'; lab.appendChild(s); }
+  });
   renderLetter();
-  document.getElementById('copyLetter').addEventListener('click', function(){ copy(document.getElementById('letterOut').textContent, 'Letter copied. Breathe, paste, send.'); });
+  document.getElementById('copyLetter').addEventListener('click', function(){ copy(document.getElementById('letterOut').textContent, 'Letter copied. Breathe, paste, send.', this); });
+
+  /* After a refresh, come back to the same spot (Safari sometimes starts over at the top) */
+  try {
+    var navEntry = performance.getEntriesByType('navigation')[0];
+    var savedY = +sessionStorage.getItem('gsc-advocate-act-y') || 0;
+    if (navEntry && navEntry.type === 'reload' && savedY > 0){
+      window.addEventListener('load', function(){ setTimeout(function(){ if (window.scrollY < 40) window.scrollTo(0, savedY); }, 60); });
+    }
+    window.addEventListener('pagehide', function(){ try { sessionStorage.setItem('gsc-advocate-act-y', String(Math.round(window.scrollY))); } catch(e){} });
+  } catch(e){}
 })();
 </script>
 <aside id="gsc-next" style="margin:40px auto 0;max-width:780px;padding:20px 16px 28px;font:500 16px/1.5 'Work Sans',-apple-system,'Segoe UI',sans-serif;color:#14213D;background:#D5F9DE;border-top:2px dashed rgba(20,33,61,.3);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><span>Want word when something new opens, or to book us?</span><span style="display:flex;flex-wrap:wrap;gap:8px"><a href="https://tally.so/r/je6qB4?interest=advocates-act&amp;source=page" style="display:inline-block;padding:10px 18px;border-radius:999px;background:#14213D;color:#F5B700;text-decoration:none;font-weight:600">Join the email list</a><a href="../catalog/" style="display:inline-block;padding:10px 18px;border-radius:999px;border:1.5px solid #14213D;color:#14213D;text-decoration:none;font-weight:600">See everything we offer</a></span></aside>
