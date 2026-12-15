@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -37,7 +37,7 @@
    "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
    "source_url": "https://westendumc.org/events/service-of-the-longest-night",
    "source_title": "West End UMC: Service of the Longest Night",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "confidence": "official"
   },
   {
@@ -56,7 +56,7 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "confidence": "official",
    "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
@@ -76,7 +76,26 @@
    "caveat": "The church's Advent page lists \"Sunday, Dec. 20\"; Dec. 20 falls on a Sunday in 2026. Confirm with the church before you go.",
    "source_url": "https://fpcnashville.org/ministry/advent",
    "source_title": "First Presbyterian Church Nashville: Advent",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
+   "confidence": "official"
+  },
+  {
+   "id": "dpc-nashville-longest-night-2026",
+   "title": "The Longest Night: A Service of Hope and Healing",
+   "host": "The Downtown Presbyterian Church",
+   "type": "remembrance",
+   "start": "2026-12-21T18:00",
+   "end": "2026-12-21T19:00",
+   "venue": "The Downtown Presbyterian Church",
+   "address": "154 Rep. John Lewis Way N, Nashville, TN 37219",
+   "format": "In person",
+   "cost": "Not stated",
+   "summary": "A Longest Night service of hope and healing for anyone carrying loss or a hard season through the holidays.",
+   "how_to_show_up": "Come as you are. The church's site lists the date and time; check its events page for details.",
+   "caveat": "The church's home page lists the service for December 21, 2026, 6–7 p.m., but doesn't say where in the building it's held, whether it's streamed, or the cost. Confirm with the church before you go.",
+   "source_url": "https://dpchurch.com/",
+   "source_title": "The Downtown Presbyterian Church: events",
+   "checked": "2026-12-15",
    "confidence": "official"
   },
   {
