@@ -1,0 +1,189 @@
+{
+  "code": "WA",
+  "status": "verified",
+  "form": {
+    "title": "RCW 70.122.030, Directive to withhold or withdraw life-sustaining treatment (the health care directive form), Revised Code of Washington",
+    "url": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2070%20%20TITLE/RCW%20%2070%20.122%20%20CHAPTER/RCW%20%2070%20.122%20.030.htm",
+    "source": "rcw_70_122_030"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The health care directive (living will)",
+      "text": "RCW 70.122.030 sets out a form for a health care directive, a written directive about withholding or withdrawing life-sustaining treatment. The law says the directive may be in that form, and may also include other specific directions. On the form, the directions apply if you are diagnosed in writing to be in a terminal condition by your attending physician, or in a permanent unconscious condition by two physicians.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "RCW 70.122.030 says any adult person may make a health care directive. RCW 70.122.020 defines an adult person as someone who has reached the age of majority under RCW 26.28.010 and 26.28.015 and who has the capacity to make health care decisions.",
+      "source": "rcw_70_122_020"
+    },
+    {
+      "id": "signing",
+      "label": "How to make the directive legal",
+      "text": "You sign the directive. Then you either acknowledge it before a notary public or other individual authorized by law to take acknowledgments, or you sign it in the presence of two witnesses.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness the directive",
+      "text": "The two witnesses can't be related to you by blood or marriage. They also can't be people who would be entitled to any portion of your estate when you die, under a will or codicil you have then, or by operation of law at the time of the directive. A witness to a directive also can't be your attending physician, an employee of your attending physician, or an employee of a health facility in which you are a patient. Nor can a witness be anyone who, at the time the directive is signed, has a claim against any portion of your estate when you die.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "nutrition",
+      "label": "Feeding tubes and IV fluids",
+      "text": "The form has a choice to mark: whether you DO or DO NOT want artificially provided nutrition and hydration.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "pregnancy",
+      "label": "The old pregnancy paragraph",
+      "text": "Chapter 56, Laws of 2025 (House Bill 1215, effective July 27, 2025) removed from the form in RCW 70.122.030 the paragraph that said the directive would have no force or effect during the course of a pregnancy.",
+      "source": "sl_2025_56"
+    },
+    {
+      "id": "change",
+      "label": "Changing the directive's wording",
+      "text": "The form says you can add to, delete from or otherwise change its wording, and that any changes must be consistent with Washington state law or federal constitutional law to be legally valid.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "records",
+      "label": "Where the directive goes",
+      "text": "RCW 70.122.030 says the directive, or a copy of it, is to be made part of your medical records kept by your attending physician.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "cancel",
+      "label": "Canceling the directive",
+      "text": "RCW 70.122.040 says you may revoke a directive at any time, without regard to your mental state or competency. You can destroy it (or have someone destroy it in your presence and at your direction). You can sign and date a written revocation. Or you can say out loud that you intend to revoke it. A written or spoken revocation takes effect only when it is communicated to your attending physician.",
+      "source": "rcw_70_122_040"
+    },
+    {
+      "id": "out_of_state",
+      "label": "A directive from another state",
+      "text": "RCW 70.122.030 says a directive made in another political jurisdiction is valid to the extent permitted by Washington state law and federal constitutional law.",
+      "source": "rcw_70_122_030"
+    },
+    {
+      "id": "poa_signing",
+      "label": "How to make a power of attorney for health care legal",
+      "text": "Washington's power of attorney law (chapter 11.125 RCW) covers a power of attorney that names an agent for health care. RCW 11.125.050 says it must be signed and dated by you. Then either you acknowledge your signature before a notary public or other person authorized by law to take acknowledgments, or two or more competent witnesses sign it in your presence and at your direction or request.",
+      "source": "rcw_11_125_050"
+    },
+    {
+      "id": "poa_witnesses",
+      "label": "Who can't witness the power of attorney",
+      "text": "RCW 11.125.050 says the witnesses can't be your home care providers, or care providers at an adult family home or long-term care facility where you live. They also can't be related to you or to your agent by blood, marriage or state registered domestic partnership.",
+      "source": "rcw_11_125_050"
+    },
+    {
+      "id": "poa_durable",
+      "label": "Make sure it lasts",
+      "text": "Under RCW 11.125.040, a power of attorney ends if you become incapacitated, unless the document shows you meant it to keep working. The law gives an example of words that do this: \"This power of attorney shall not be affected by disability of the principal.\"",
+      "source": "rcw_11_125_chapter"
+    },
+    {
+      "id": "poa_health",
+      "label": "What a health care agent can do",
+      "text": "RCW 11.125.400 says that unless the power of attorney provides otherwise, if it grants general authority over health care matters, the agent may act as your personal representative under HIPAA and may give informed consent for health care decisions on your behalf. The agent's authority is subject to the same limits that apply to a guardian under chapter 11.130 RCW, except for inpatient admission or electroconvulsive therapy you consented to in a mental health advance directive under chapter 71.32 RCW.",
+      "source": "rcw_11_125_400"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your health care agent",
+      "text": "RCW 11.125.400 says none of these may act as your agent for health care decisions: any of your physicians, your physicians' employees, or the owners, administrators or employees of the health care facility or long-term care facility where you live or receive care. This bar does not apply if the person is your spouse, state registered domestic partner, parent, adult child or sibling.",
+      "source": "rcw_11_125_400"
+    },
+    {
+      "id": "poa_end",
+      "label": "When an agent's authority ends",
+      "text": "RCW 11.125.100 says an agent's authority ends when you revoke it. It also ends when an action is filed for dissolution or annulment of the agent's marriage or state registered domestic partnership with you, or for your legal separation from the agent, unless the power of attorney provides otherwise. If that action is dismissed with both parties' consent, or the petition is withdrawn, the authority is reinstated.",
+      "source": "rcw_11_125_chapter"
+    },
+    {
+      "id": "polst",
+      "label": "Advance directive vs. POLST",
+      "text": "The Department of Health describes POLST (Portable Orders for Life Sustaining Treatment) as a \"portable\" physician order form that describes a patient's care directions. It calls the form a way of summarizing a person's wishes regarding life sustaining treatment identified in an advance directive, such as a Health Care Directive or a Durable Power of Attorney for Health Care.",
+      "source": "doh_polst"
+    }
+  ],
+  "not_stated": [
+    "No state agency fill-in advance directive form was found on Washington's official domains: search returned only hospital, health-plan, medical-association, university and legal-aid copies. The health care directive's form is printed in RCW 70.122.030, so the form link is that section; chapter 11.125 RCW has no statutory form for a health care power of attorney.",
+    "An older copy of chapter 70.122 with the form, from 1998, sits on doh.wa.gov (Documents/2300/70-122.pdf); per the independent check it still has the pregnancy paragraph struck in 2025, so it isn't linked. The guide only tells readers to check older copies against current law.",
+    "The number 18: RCW 70.122.020 points to the age of majority in RCW 26.28.010 and 26.28.015, which were not read tonight, so the page doesn't state an age.",
+    "Registry: RCW 70.122.130 (the Department of Health's health care declarations registry) and the online revocation method in 70.122.040(1)(d) were not read in full tonight; whether the registry is operating isn't stated. 2025 SHB 1724 (a statewide POLST registry) does not appear in the Legislature's list of 2026 bills passed.",
+    "Whether a form signed before July 27, 2025 that still has the old pregnancy paragraph is affected by the 2025 change (the session law was read only for what it removed).",
+    "Remote or electronic witnessing and electronic notarization of advance directives.",
+    "Mental health advance directives (chapter 71.32 RCW) and Washington's Death with Dignity Act are separate and aren't covered.",
+    "RCW 70.122.040(3) (a directive stays in effect while the declarer can't communicate) was seen only as a WebFetch summary and isn't claimed.",
+    "2026 HB 2127 (physician assistant to physician associate) amends many health statutes; it was read only in part and does not appear in the 2026 bills-passed list read tonight.",
+    "The DSHS PDF 'Powers of Attorney and Health Care Directives' on dshs.wa.gov says it is current as of August 2015, before chapter 11.125 RCW took effect on January 1, 2017, so it is not used as a source.",
+    "What a notary charges.",
+    "2026 c 177 (ESSB 5837) amended guardianship sections in chapter 11.130 RCW, whose limits RCW 11.125.400 borrows; what those guardian limits now say isn't described on the page.",
+    "Other ways an agent's authority ends under RCW 11.125.100 (agent's death, incapacity or resignation) and RCW 70.122.040(2)-(3) aren't described."
+  ],
+  "sources": {
+    "rcw_70_122_030": {
+      "title": "RCW 70.122.030, Directive to withhold or withdraw life-sustaining treatment, Revised Code of Washington (history: 2025 c 56 s 1; 2019 c 209 s 2; 1992 c 98 s 3; 1979 c 112 s 4), Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2070%20%20TITLE/RCW%20%2070%20.122%20%20CHAPTER/RCW%20%2070%20.122%20.030.htm",
+      "read": "2026-12-15",
+      "note": "Also read the section PDF (certified 8/15/2025) and the chapter 70.122 combined PDF (history notes, 70.122.030(2)-(3)). app.leg.wa.gov failed WebFetch (robots_disallowed)."
+    },
+    "rcw_70_122_020": {
+      "title": "RCW 70.122.020, Definitions, Revised Code of Washington (history: 2025 c 58 s 2040; 2012 c 10 s 53; 1992 c 98 s 2; 1979 c 112 s 3), Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/Law/RCW/RCW%20%2070%20%20TITLE/RCW%20%2070%20.122%20%20CHAPTER/RCW%20%2070%20.122%20.020.htm",
+      "read": "2026-12-15"
+    },
+    "rcw_70_122_040": {
+      "title": "RCW 70.122.040, Revocation of directive, Revised Code of Washington (certified 7/12/2024; history: 2006 c 108 s 4; 1979 c 112 s 5), Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2070%20%20TITLE/RCW%20%2070%20.122%20%20CHAPTER/RCW%20%2070%20.122%20.040.pdf",
+      "read": "2026-12-15"
+    },
+    "sl_2025_56": {
+      "title": "Chapter 56, Laws of 2025 (House Bill 1215), session law, Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1215.sl.pdf",
+      "read": "2026-12-15"
+    },
+    "rcw_11_125_050": {
+      "title": "RCW 11.125.050, Execution of power of attorney, Revised Code of Washington (certified 7/15/2026; history: 2026 c 101 s 2; 2016 c 209 s 105), Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2011%20%20TITLE/RCW%20%2011%20.125%20%20CHAPTER/RCW%20%2011%20.125%20.050.pdf",
+      "read": "2026-12-15",
+      "note": "2026 c 101 is HB 2604 (vehicle ownership transfers to insurers), per the Legislature's 2026 bills-passed summary."
+    },
+    "rcw_11_125_chapter": {
+      "title": "Chapter 11.125 RCW, Uniform Power of Attorney Act, combined chapter (certified 7/15/2026), Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2011%20%20TITLE/RCW%20%2011%20.125%20%20CHAPTER/RCW%20%2011%20.125%20%20COMBINEDCHAPTER.pdf",
+      "read": "2026-12-15",
+      "note": "Read 11.125.020(2), 11.125.040, 11.125.100 and the history notes of 040, 050, 090, 100 and 400."
+    },
+    "rcw_11_125_400": {
+      "title": "RCW 11.125.400, Agent authority, health care, Revised Code of Washington (history: 2020 c 312 s 722; 2016 c 209 s 217), Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2011%20%20TITLE/RCW%20%2011%20.125%20%20CHAPTER/RCW%20%2011%20.125%20.400.pdf",
+      "read": "2026-12-15"
+    },
+    "leg_2026_passed": {
+      "title": "2026 final bills passed the Legislature (summary), Washington State Legislature",
+      "url": "https://leg.wa.gov/media/nh4pycyr/2026-final-bills-passed-the-leg.pdf",
+      "read": "2026-12-15",
+      "note": "Used only to confirm no 2026 law changed chapters 70.122 or 11.125 beyond HB 2604 (C 101 L 26)."
+    },
+    "doh_polst": {
+      "title": "Portable Orders for Life Sustaining Treatment (POLST), Washington State Department of Health",
+      "url": "https://doh.wa.gov/fj/node/6728",
+      "read": "2026-12-15",
+      "note": "The page came back in English under a language-prefixed path."
+    }
+  },
+  "verified": {
+    "date": "2026-12-15",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-15",
+      "result": "pass",
+      "notes": "Separate agent read RCW 70.122.020, 70.122.030, 70.122.040, the chapter 70.122 and 11.125 combined PDFs, RCW 11.125.050 and 11.125.400, Chapter 56, Laws of 2025 (HB 1215), 2026 ESSB 5837 session law, the Legislature's 2026 bills-passed summary and the DOH POLST page (all wa.gov). First pass 13/16 PASS, 3 NEEDS REWORD (witnesses: 'at the time of the execution' attaches only to the estate-claim clause, and the will/codicil/operation-of-law wording; poa_health: 'general authority with respect to health care matters'; polst: quoted 'portable' and 'regarding life sustaining treatment'), plus prose fixes (an outdated 1998 form copy on doh.wa.gov, no statutory POA form, records 'or a copy', 'seriously ill' unsourced, revocation details, divorce heading narrowed). Second pass: all 8 changed facts PASS; poa_end 'legal separation from the agent' and three prose nits applied as worded."
+    }
+  }
+}
