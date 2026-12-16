@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -8,17 +8,17 @@
    "host": "Christ Presbyterian Church (Cool Springs campus)",
    "type": "remembrance",
    "start": "2026-12-16T18:30",
-   "end": "",
+   "end": "2026-12-16T20:00",
    "venue": "Christ Presbyterian Church, Cool Springs campus",
    "address": "325 Seaboard Ln., Suite 100, Franklin, TN 37067",
    "format": "In person",
    "cost": "Not stated",
-   "summary": "A Blue Christmas service at the church's Cool Springs campus, a quieter service for people finding the holidays hard.",
-   "how_to_show_up": "Come as you are; it's at the church's Cool Springs campus.",
-   "caveat": "The church's page lists \"Wednesday, Dec. 16\" without a description; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
-   "source_url": "https://christpres.org/christmas/",
-   "source_title": "Christ Presbyterian Church: Christmas services",
-   "checked": "2026-12-14",
+   "summary": "A Blue Christmas service for those experiencing grief, loss and suffering, held open-house style as a time of guided prayer and quiet.",
+   "how_to_show_up": "Come as you are, and come and go during the open-house hours; it's at the church's Cool Springs campus.",
+   "caveat": "The church's events page lists \"Wednesday, Dec. 16, 6:30 pm - 8:00 pm\"; Dec. 16 falls on a Wednesday in 2026. Confirm with the church before you go.",
+   "source_url": "https://christpres.org/events/",
+   "source_title": "Christ Presbyterian Church: Events",
+   "checked": "2026-12-16",
    "confidence": "official"
   },
   {
@@ -37,7 +37,7 @@
    "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
    "source_url": "https://westendumc.org/events/service-of-the-longest-night",
    "source_title": "West End UMC: Service of the Longest Night",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "confidence": "official"
   },
   {
@@ -56,7 +56,7 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "confidence": "official",
    "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
@@ -126,11 +126,11 @@
    "host": "Alive Hospice",
    "type": "grief-support",
    "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
-   "next": "Alive's online calendar listed no individual December 2026 events when checked Dec 11; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
+   "next": "Alive's online calendar listed no individual December 2026 events when checked Dec 16; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
    "contact": "615-963-4732 · AliveHospice.org/Calendar",
    "source_url": "https://www.alivehospice.org/Calendar/",
    "source_title": "Alive Hospice events calendar",
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   {
    "id": "larkspur-death-over-donuts",
@@ -150,11 +150,11 @@
    "host": "Until Death Doulas",
    "type": "talk",
    "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, with Alive Hospice and The BookShop. Meets at The BookShop, 1043 West Eastland Ave, East Nashville, and also in Goodlettsville and Murfreesboro. Buy the month's book to join.",
-   "next": "Next save-the-date on Until Death Doulas' page: Goodlettsville, Thursday, Dec. 17 (time and venue not posted as of Dec 11; the page shows no year). No December meeting in Murfreesboro; the page lists \"Saturday, January 22\" next, with no year and no clear location, so confirm with the organizers.",
-   "contact": "Until Death Doulas events page",
-   "source_url": "https://untildeathdoulas1.squarespace.com/events",
-   "source_title": "Until Death Doulas: The Last Chapter Book Club",
-   "checked": "2026-12-11"
+   "next": "No December date is posted: Until Death Doulas' Events & Gatherings page, checked Dec 16, no longer shows the Dec. 17 Goodlettsville save-the-date seen Dec 11. It lists a Last Chapter gathering on Thursday, Feb. 5, 6-7 p.m., at Hanna Bee Coffee (enter through The BookShop, 1043 West Eastland Ave), with no year shown; Feb. 5 fell on a Thursday in 2026, so confirm with the organizers.",
+   "contact": "Until Death Doulas Events & Gatherings page",
+   "source_url": "https://untildeathdoulas1.squarespace.com/events-services",
+   "source_title": "Until Death Doulas: Events & Gatherings",
+   "checked": "2026-12-16"
   },
   {
    "id": "nashville-mortal-matters",
