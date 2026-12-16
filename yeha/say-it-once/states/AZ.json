@@ -1,0 +1,195 @@
+{
+  "code": "AZ",
+  "status": "verified",
+  "form": {
+    "title": "Life Care Planning forms (Health Care Power of Attorney, Living Will and more), Arizona Attorney General's Office",
+    "url": "https://www.azag.gov/seniors/life-care-planning",
+    "source": "ag_lcp_page"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's forms",
+      "text": "The Arizona Attorney General's Life Care Planning page lets you download a complete packet or individual forms, including a Health Care Power of Attorney, a Mental Health Care Power of Attorney, a Living Will (End of Life Care), a Pre-Hospital Medical Directive (Do Not Resuscitate) and a POLST form. Most forms are also offered in Spanish; the POLST form is listed in English only.",
+      "source": "ag_lcp_page"
+    },
+    {
+      "id": "any_form",
+      "label": "You don't have to use one exact form",
+      "text": "A.R.S. 36-3224 says any writing that meets the requirements of A.R.S. 36-3221 may be used to create a health care power of attorney. The sample form printed in that section is offered as a sample only and does not prevent you from using other language or another form.",
+      "source": "ars_36_3224"
+    },
+    {
+      "id": "any_form_lw",
+      "label": "The living will can be your own writing too",
+      "text": "A.R.S. 36-3262 says any writing that meets the requirements of the living will article may be used to create a living will, and its sample living will is offered as a sample only.",
+      "source": "ars_36_3262"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "A.R.S. 36-3221 says a person who is an adult may make a health care power of attorney, naming another adult individual or other adult individuals to make health care decisions on their behalf (or to provide funeral and disposition arrangements after their death).",
+      "source": "ars_36_3221"
+    },
+    {
+      "id": "who_lw",
+      "label": "Who can make a living will",
+      "text": "A.R.S. 36-3261 says an adult may prepare a written statement known as a living will to control the health care treatment decisions that can be made on their behalf.",
+      "source": "ars_36_3261"
+    },
+    {
+      "id": "signing",
+      "label": "How to make a health care power of attorney legal",
+      "text": "A.R.S. 36-3221 says the health care power of attorney must contain language that clearly shows you intend to create one, and must be dated and signed or marked by you. It must also be notarized, or witnessed in writing by at least one adult. The notary or witness affirms being present when you dated and signed or marked it, and that you appeared to be of sound mind and free from duress at the time. If you are physically unable to sign or mark it, the notary or each witness must verify on the document that you directly indicated it expressed your wishes and that you intended to adopt it at that time.",
+      "source": "ars_36_3221"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to make a living will legal",
+      "text": "A.R.S. 36-3261 says a living will that is not part of a health care power of attorney is verified in the same manner as a health care power of attorney under A.R.S. 36-3221.",
+      "source": "ars_36_3261"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't be the witness or notary (the law)",
+      "text": "A.R.S. 36-3221 says the notary or witness may not be a person designated to make medical decisions on your behalf. The notary or witness also may not be a person directly involved with providing health care to you at the time the document is signed. If only one person witnesses it, that witness may not be related to you by blood, marriage or adoption. That one witness also may not be entitled to any part of your estate by will or by operation of law at the time it is signed.",
+      "source": "ars_36_3221"
+    },
+    {
+      "id": "witnesses_form",
+      "label": "Who can't be the witness or notary (the Attorney General's power of attorney form)",
+      "text": "The Attorney General's Health Care Power of Attorney form (updated 08/2026) lists a longer set. It says the witness or notary can't be anyone who is under 18, related to you by blood, adoption or marriage, entitled to any part of your estate, appointed as your agent, or involved in providing your health care at the time the form is signed. It says to have the form signed in front of a witness or a notary, not both, and not to sign until the witness or notary is present.",
+      "source": "ag_hcpoa_form"
+    },
+    {
+      "id": "witnesses_form_lw",
+      "label": "The Attorney General's living will form",
+      "text": "The Living Will form in the Attorney General's packet (updated 08/2026) gives the same list of people who can't be the witness or notary. It says at least one adult witness, not including the proxy if there is one, or a notary public must witness your signature, and not both.",
+      "source": "ag_packet"
+    },
+    {
+      "id": "copies",
+      "label": "Copies and the registry step",
+      "text": "The Attorney General's Life Care Planning packet says to give copies to the person you choose as your agent, and to your doctor. Its steps call registering your documents on the Arizona Health Care Directives Registry optional.",
+      "source": "ag_packet"
+    },
+    {
+      "id": "change",
+      "label": "Canceling or changing it",
+      "text": "A.R.S. 36-3202 says you may revoke your own health care directive, or disqualify a surrogate, by a written revocation or written statement, by orally notifying the surrogate or a health care provider, by making a new health care directive, or by any other act that shows a specific intent to revoke or disqualify. A mental health care power of attorney follows its own rule (A.R.S. 36-3285).",
+      "source": "ars_36_3202"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Older documents and documents from another state",
+      "text": "A.R.S. 36-3208 says a health care directive prepared before September 30, 1992, or prepared in another state, district or territory of the United States, is valid in Arizona if it was valid where and when it was adopted, and only to the extent it does not conflict with Arizona's criminal laws.",
+      "source": "ars_36_3208"
+    },
+    {
+      "id": "registry",
+      "label": "The state's directive registry",
+      "text": "A.R.S. 36-3291 says a qualifying health information exchange organization, designated by the Department of Health Services, establishes and maintains a health care directives registry, subject to the availability of money.",
+      "source": "ars_36_3291"
+    },
+    {
+      "id": "registry_sos",
+      "label": "Where the registry moved",
+      "text": "The Secretary of State's page says the Advance Directive Registry moved to AzHDR, Arizona's health information exchange, and that the office stopped processing advance directive documents effective September 24, 2021. It says documents received after that date are forwarded to AzHDR.",
+      "source": "sos_registry"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Orders for emergencies (DNR and POLST)",
+      "text": "The Attorney General's Life Care Planning page offers a Pre-Hospital Medical Directive (Do Not Resuscitate) and a POLST form.",
+      "source": "ag_lcp_page"
+    }
+  ],
+  "not_stated": [
+    "The Attorney General's form PDFs were read only for signing, witness, copies and registry wording; their full choices (autopsy, organ donation, funeral) are not stated as rules.",
+    "The exact age that makes someone an adult under A.R.S. 36-3201 (definitions) was not read; the page gives only the AG forms' 'under the age of 18' witness bar.",
+    "A.R.S. 36-3251 (prehospital medical care directive, orange background, signature and witness lines) was not read directly tonight. Chapter 113, Laws of 2026 (HB 2772) amends 36-3251 and takes effect from and after December 31, 2026; what it changes in 36-3251 couldn't be told from the text read (no change markings). Re-check at Arizona's re-check.",
+    "Printing rules for the Pre-Hospital Medical Directive (color, orange paper or orange background): the AG page and 36-3251(B) were seen only in part, and 36-3251 is amended effective after December 31, 2026, so the page tells readers to follow each form's own instructions.",
+    "Chapter 113, Laws of 2026 (HB 2772) also lets driver license holders show a medical care directive indicator on their license from 2027 (A.R.S. 28-3167); not claimed on the page.",
+    "The mental health care power of attorney's own signing and revocation rules (A.R.S. 36-3281 to 36-3287) were not read.",
+    "Who can access the health care directives registry, whether filing affects validity, and AzHDR's own registration steps (azhdr.org is not on AZ's official_domains).",
+    "The Attorney General's Life Care Planning page still names a 'Secretary of State Registration Agreement' though the Secretary of State says the registry moved to AzHDR in 2021; the page doesn't explain this.",
+    "Effect of divorce on a spouse agent, and who may not serve as an agent beyond 36-3221(E) (suspended or revoked fiduciaries).",
+    "The sample living will's pregnancy choice (A.R.S. 36-3262) is not described.",
+    "Remote or electronic witnessing and electronic notarization.",
+    "What a notary charges."
+  ],
+  "sources": {
+    "ag_lcp_page": {
+      "title": "Life Care Planning, Arizona Attorney General's Office",
+      "url": "https://www.azag.gov/seniors/life-care-planning",
+      "read": "2026-12-16",
+      "note": "Came back as a stored copy with no last-updated date; button links not shown."
+    },
+    "ag_hcpoa_form": {
+      "title": "Health Care Power of Attorney (Life Care Planning, updated 08/2026), Arizona Attorney General's Office",
+      "url": "https://www.azag.gov/sites/default/files/2026-08/LCP%20-%20Healthcare%20POA_8.4.26.pdf",
+      "read": "2026-12-16"
+    },
+    "ag_packet": {
+      "title": "Life Care Planning Complete Packet (updated 08/2026), Arizona Attorney General's Office",
+      "url": "https://www.azag.gov/sites/default/files/2026-08/LCP%20Complete%20Packet%20-%20Eng.%20White%20DNR_8.4.26.pdf",
+      "read": "2026-12-16"
+    },
+    "ars_36_3221": {
+      "title": "A.R.S. 36-3221, Health care power of attorney; scope; requirements; limitations; fiduciaries, Arizona Legislature",
+      "url": "https://azleg.gov/ars/36/03221.htm",
+      "read": "2026-12-16"
+    },
+    "ars_36_3224": {
+      "title": "A.R.S. 36-3224, Sample health care power of attorney, Arizona Legislature",
+      "url": "https://www.azleg.gov/ars/36/03224.htm",
+      "read": "2026-12-16",
+      "note": "Read the opening sentences only."
+    },
+    "ars_36_3261": {
+      "title": "A.R.S. 36-3261, Living will; verification; liability, Arizona Legislature",
+      "url": "https://www.azleg.gov/ars/36/03261.htm",
+      "read": "2026-12-16"
+    },
+    "ars_36_3262": {
+      "title": "A.R.S. 36-3262, Sample living will, Arizona Legislature",
+      "url": "https://azleg.gov/ars/36/03262.htm",
+      "read": "2026-12-16"
+    },
+    "ars_36_3202": {
+      "title": "A.R.S. 36-3202, Revocation of health care directive; disqualification of surrogate, Arizona Legislature",
+      "url": "https://www.azleg.gov/ars/36/03202.htm",
+      "read": "2026-12-16"
+    },
+    "ars_36_3208": {
+      "title": "A.R.S. 36-3208, Prior and out of state health care directives; validity, Arizona Legislature",
+      "url": "https://www.azleg.gov/ars/36/03208.htm",
+      "read": "2026-12-16"
+    },
+    "ars_36_3291": {
+      "title": "A.R.S. 36-3291(A)-(B), Health care directives registry; exemption, Arizona Legislature",
+      "url": "https://azleg.gov/ars/36/03291.htm",
+      "read": "2026-12-16"
+    },
+    "sos_registry": {
+      "title": "Advance Directive Registry notice, Arizona Secretary of State",
+      "url": "https://azsos.gov/node/71",
+      "read": "2026-12-16"
+    },
+    "laws_2026_ch113": {
+      "title": "Chapter 113, Laws of 2026 (HB 2772), Arizona Legislature",
+      "url": "https://www.azleg.gov/legtext/57leg/2R/laws/0113.htm",
+      "read": "2026-12-16",
+      "note": "Amends 28-440, 28-3167 and 36-3251; effective from and after December 31, 2026. Chapter 74, Laws of 2026 (SB 1668) amends 36-831 only."
+    }
+  },
+  "verified": {
+    "date": "2026-12-16",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-16",
+      "result": "pass",
+      "notes": "Separate agent read A.R.S. 36-3221, 36-3224, 36-3261, 36-3262, 36-3202, 36-3208, 36-3291 and 36-3251 on azleg.gov, the AG Life Care Planning pages and the 08/2026 HCPOA form and complete packet on azag.gov, and the Secretary of State registry notice on azsos.gov. First pass got only the guide (the fact list failed to render) and flagged prose: garbled description, an unverified 'print in color' DNR claim (AG page and 36-3251(B) also mention orange paper/background), the unable-to-sign rule missing from the steps, the adult requirement missing from the law paragraph, the neighbor joke's 'not your agent' (statute: anyone designated to make medical decisions), and an out-of-state wording it later withdrew. Second pass: all 16 facts PASS (36-3208 confirmed verbatim); three prose nits applied (description, 'one or more adults', DNR/POLST instructions)."
+    }
+  }
+}
