@@ -1,0 +1,198 @@
+{
+  "code": "MA",
+  "status": "verified",
+  "form": {
+    "title": "M.G.L. c. 201D, section 2, Appointment of health care agents; execution of proxy; alternate agents (the signing and witness rules), Massachusetts Legislature",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section2",
+    "source": "mgl_201d_2"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "What the document must say",
+      "text": "Massachusetts law (M.G.L. c. 201D, section 4) says a health care proxy must: (i) identify you and your health care agent; (ii) indicate that you intend the agent to have authority to make health care decisions on your behalf; (iii) describe the limitation, if any, that you intend to impose on the agent's authority; and (iv) indicate that the agent's authority becomes effective if it is determined under section 6 that you lack capacity to make health care decisions. The law itself does not print a fill-in form.",
+      "source": "mgl_201d_4"
+    },
+    {
+      "id": "form_mass_gov",
+      "label": "A fill-in form on mass.gov",
+      "text": "A fill-in Massachusetts Health Care Proxy form, made under Chapter 201D by the Central Massachusetts Partnership to Improve Care at the End of Life and dated 12/03, is posted on mass.gov. It has lines for an alternate agent, a place for someone else to sign at your direction if you are unable to sign, and a statement for two witnesses.",
+      "source": "massgov_hcp_form"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "M.G.L. c. 201D, section 2 says every competent adult has the right to appoint a health care agent by executing a health care proxy. For that section, every adult is presumed to be competent.",
+      "source": "mgl_201d_2"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "M.G.L. c. 201D, section 2 says the health care proxy must be in writing and signed by you, or signed at your direction, in the presence of two other adults who sign their names as witnesses to that signature. The witnesses must affirm in writing that you appeared to be at least eighteen years of age, of sound mind and under no constraint or undue influence. Every health care proxy is presumed to be properly executed unless a court determines otherwise.",
+      "source": "mgl_201d_2"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't be a witness",
+      "text": "M.G.L. c. 201D, section 2 says no person who has been named as health care agent in a health care proxy may act as a witness to the execution of that proxy.",
+      "source": "mgl_201d_2"
+    },
+    {
+      "id": "witnesses_form",
+      "label": "The mass.gov fill-in form's witness statement",
+      "text": "On the fill-in form posted on mass.gov (dated 12/03), the two witnesses also declare that neither of them has been named as Health Care Agent or alternate Health Care Agent in that Health Care Proxy.",
+      "source": "massgov_hcp_form"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your agent",
+      "text": "M.G.L. c. 201D, section 3 says an operator, administrator or employee of a facility may not be appointed health care agent by an adult who, when the proxy is signed, is a patient or resident of that facility or has applied for admission to it. That bar does not apply if the operator, administrator or employee is related to you by blood, marriage or adoption. Section 1 defines an agent as an adult, and defines a facility by reference to section 70E of chapter 111.",
+      "source": "mgl_201d_3"
+    },
+    {
+      "id": "alternate",
+      "label": "Naming a backup agent",
+      "text": "M.G.L. c. 201D, section 2 says a competent adult may name an alternate health care agent as part of a valid health care proxy. The alternate may serve when the named agent is not available, willing or competent to serve and is not expected to become available, willing or competent to make a timely decision given your medical circumstances. The alternate may also serve if the agent is disqualified under other requirements of chapter 201D.",
+      "source": "mgl_201d_2"
+    },
+    {
+      "id": "when",
+      "label": "When it starts working",
+      "text": "M.G.L. c. 201D, section 6 says your agent's authority begins after a determination, made under that section, that you lack the capacity to make or to communicate health care decisions. The attending physician makes that determination according to accepted standards of medical judgment. If the attending physician determines that you have regained capacity, the agent's authority ceases and your consent for treatment is required. The agent's authority recommences if you later lose capacity again.",
+      "source": "mgl_201d_6"
+    },
+    {
+      "id": "agent_power",
+      "label": "What your agent can do",
+      "text": "M.G.L. c. 201D, section 5 says your agent may make any and all health care decisions on your behalf, including decisions about life-sustaining treatment, subject to any express limitations in the health care proxy. After consulting health care providers and fully considering acceptable medical alternatives, the agent decides by the agent's assessment of your wishes, including your religious and moral beliefs. If your wishes are unknown, the agent decides by the agent's assessment of your best interests.",
+      "source": "mgl_201d_5"
+    },
+    {
+      "id": "copies",
+      "label": "Getting it into your chart",
+      "text": "M.G.L. c. 201D, section 5 says a physician who is provided with a health care proxy must arrange for the proxy or a copy of it to be inserted in your medical record.",
+      "source": "mgl_201d_5"
+    },
+    {
+      "id": "change",
+      "label": "Canceling or changing it",
+      "text": "M.G.L. c. 201D, section 7 says you may revoke a health care proxy by notifying the agent or a health care provider orally or in writing, or by any other act showing a specific intent to revoke it. A health care proxy is also revoked when you execute a later health care proxy. It is also revoked by your divorce or legal separation, where your spouse is your agent.",
+      "source": "mgl_201d_7"
+    },
+    {
+      "id": "out_of_state",
+      "label": "A proxy from another state",
+      "text": "M.G.L. c. 201D, section 11 says nothing in the chapter limits the enforceability of a health care proxy or similar instrument executed in another state or jurisdiction in compliance with that state's or jurisdiction's law. It adds that no person, health care provider or facility is required to enforce such a proxy where doing so would violate sections 14 and 15 of the chapter, as long as their responsibilities under those sections are fulfilled.",
+      "source": "mgl_201d_11"
+    },
+    {
+      "id": "living_will",
+      "label": "A living will (personal directive)",
+      "text": "The Trial Court Law Libraries' page on health care proxies and living wills lists a living will form (Personal directive) from Honoring Choices Massachusetts. It quotes that form's description saying a Personal Directive or any Living Will in Massachusetts is not legally binding on your doctors, though it gives all your care providers clear evidence of what you want and do not want for care.",
+      "source": "lawlib_page"
+    },
+    {
+      "id": "dph",
+      "label": "The Department of Public Health's letter",
+      "text": "A June 3, 2026 Department of Public Health letter asks colleagues to share information on a Health Care Proxy and Personal Directive (Living Will) with their residents and patients over the age of 18. It says DPH is partnering with Honoring Choices Massachusetts and the Massachusetts Health & Hospital Association to offer a free multilingual Health Care Proxy and Personal Directive (Living Will).",
+      "source": "dph_letter"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Orders for emergencies (MOLST, moving to POLST)",
+      "text": "The Executive Office of Aging & Independence's MOLST to POLST page says MOLST is a medical order form (similar to a prescription), intended for people with serious illness and very different from a health care proxy form. It says Massachusetts is moving from the MOLST form to the National POLST model in 2027, that health care providers should keep using the MOLST form until further notice, and that a MOLST you already have is still valid and will be honored after the transition.",
+      "source": "molst_polst"
+    }
+  ],
+  "not_stated": [
+    "No state agency fill-in form was found on a state host: the mass.gov-hosted form is from the Central Massachusetts Partnership to Improve Care at the End of Life (dated 12/03); the multilingual Health Care Proxy DPH offers with Honoring Choices Massachusetts and the Massachusetts Health & Hospital Association, and the CaringInfo form the Law Library lists, are on non-state hosts (not read). The page links the statute as the form link.",
+    "Chapter 201D does not define 'adult'; the page doesn't claim a minimum age beyond the witnesses' affirmation that you appeared to be at least 18 and DPH's 'over the age of 18' audience.",
+    "Notary: chapter 201D section 2 as read names two adult witnesses and no notary; the page doesn't say a notary is or isn't allowed or required.",
+    "Section 3's full text could not be quoted verbatim in one read (WebFetch paraphrased it); the fact keeps the read wording, including 'when the proxy is signed'.",
+    "Section 6's rules on mental illness or developmental disability consultations, physician-agents, the written determination, notice and the principal's objections prevailing were read only as a summary and are not claimed.",
+    "The Trial Court Law Libraries page says the POLST rollout is 'tentatively scheduled to begin in 2026'; the page follows the Executive Office of Aging & Independence's own page (2027).",
+    "Section 5's third paragraph (agent's right to medical information after death) and pending 194th GA H.4329 (would add a sentence to section 5 and a new chapter 201G on surrogate decision making; referred to House Ways and Means 12/4/2025, not law) are not claimed. S.1093 went to a study order 12/18/2025.",
+    "Sections 14 and 15 (provider objections) were not read.",
+    "Living wills: no Massachusetts statute on living wills was read; the page only reports the Law Library's quote of the Honoring Choices form.",
+    "Durable power of attorney under M.G.L. c. 190B, Art. V, Part 5 (financial) is not covered.",
+    "Registries, wallet cards and remote or electronic witnessing.",
+    "What a notary charges."
+  ],
+  "sources": {
+    "mgl_201d_2": {
+      "title": "M.G.L. c. 201D, section 2, Appointment of health care agents; execution of proxy; alternate agents, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section2",
+      "read": "2026-12-17",
+      "note": "Stored copy, no retrieval date."
+    },
+    "mgl_201d_3": {
+      "title": "M.G.L. c. 201D, section 3, Eligibility to serve as agent, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section3",
+      "read": "2026-12-17",
+      "note": "WebFetch quoted the prohibition and paraphrased the rest; the independent check read the timing clause verbatim ('at the time of executing the health care proxy')."
+    },
+    "mgl_201d_4": {
+      "title": "M.G.L. c. 201D, section 4, Contents of proxy, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section4",
+      "read": "2026-12-17"
+    },
+    "mgl_201d_5": {
+      "title": "M.G.L. c. 201D, section 5, Authority of agent, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section5",
+      "read": "2026-12-17"
+    },
+    "mgl_201d_6": {
+      "title": "M.G.L. c. 201D, section 6, Incapacity of patient; regained capacity, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section6",
+      "read": "2026-12-17",
+      "note": "First two sentences and the regained-capacity clause (cease, recommence, consent) read verbatim, the last confirmed by the independent check; the rest as a summary."
+    },
+    "mgl_201d_7": {
+      "title": "M.G.L. c. 201D, section 7, Revocation of proxy, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section7",
+      "read": "2026-12-17",
+      "note": "Stored copy retrieved 2026-10-22."
+    },
+    "mgl_201d_11": {
+      "title": "M.G.L. c. 201D, section 11, Foreign proxies; enforceability, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section11",
+      "read": "2026-12-17"
+    },
+    "massgov_hcp_form": {
+      "title": "Massachusetts Health Care Proxy form (Central Massachusetts Partnership to Improve Care at the End of Life, 12/03), posted on mass.gov",
+      "url": "https://www.mass.gov/doc/download-the-massachusetts-healthcare-proxy-form/download",
+      "read": "2026-12-17"
+    },
+    "lawlib_page": {
+      "title": "Massachusetts law about health care proxies and living wills, Trial Court Law Libraries (mass.gov, last updated October 28, 2026)",
+      "url": "https://www.mass.gov/info-details/massachusetts-law-about-health-care-proxies-and-living-wills",
+      "read": "2026-12-17"
+    },
+    "dph_letter": {
+      "title": "DPH letter: Health Care Proxy and Personal Directive (Living Will), June 3, 2026, Massachusetts Department of Public Health",
+      "url": "https://www.mass.gov/doc/dph-letter-health-care-proxy-and-personal-directive-living-will-june-3-2026/download",
+      "read": "2026-12-17"
+    },
+    "molst_polst": {
+      "title": "MOLST Transition to POLST, Executive Office of Aging & Independence (mass.gov)",
+      "url": "https://www.mass.gov/molst-to-polst-transition",
+      "read": "2026-12-17",
+      "note": "Stored copy retrieved 2026-12-16; no last-updated date."
+    },
+    "h4329": {
+      "title": "H.4329 (194th General Court), An Act improving medical decision making, bill page, Massachusetts Legislature",
+      "url": "https://malegislature.gov/Bills/194/H4329",
+      "read": "2026-12-17",
+      "note": "Latest action 12/4/2025: referred to House Ways and Means; not enacted. Would add a sentence to 201D section 5 and a new chapter 201G."
+    }
+  },
+  "verified": {
+    "date": "2026-12-17",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-17",
+      "result": "pass",
+      "notes": "Separate agent read M.G.L. c. 201D sections 1-7 and 11 and the chapter index on malegislature.gov, H.4329's text and bill page, and on mass.gov the 12/03 Health Care Proxy form, the Trial Court Law Libraries page, DPH's June 3, 2026 letter and the AGE MOLST to POLST page. First pass: 13/16 PASS, 3 NEEDS REWORD (living_will quote wording, dph 'health care colleagues', medical_orders 'separate from' vs 'very different from'), six wrong section titles, and prose fixes (a 'no state agency form' line contradicted by DPH's partnership letter, 'nonprofit' and 'free download' for the private 12/03 form, out-of-state exceptions written as validity limits, regained capacity missing cease/recommence, 'works today'). Second pass: all 16 facts PASS, no prose issue changing legal meaning."
+    }
+  }
+}

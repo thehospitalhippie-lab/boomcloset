@@ -4,18 +4,8 @@ PRODID:-//Golden Soul Circus//Nashville events//EN
 X-WR-CALNAME:Nashville death-positive & grief events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:christpres-blue-christmas-2026@goldensoulcircus.org
-DTSTAMP:20261216T090957Z
-DTSTART;TZID=America/Chicago:20261216T183000
-DTEND;TZID=America/Chicago:20261216T200000
-SUMMARY:Blue Christmas Service (Christ Presbyterian Church (Cool Springs campus))
-LOCATION:Christ Presbyterian Church\, Cool Springs campus\, 325 Seaboard Ln.\, Suite 100\, Franklin\, TN 37067
-DESCRIPTION:A Blue Christmas service for those experiencing grief\, loss and suffering\, held open-house style as a time of guided prayer and quiet. Source: https://christpres.org/events/
-URL:https://christpres.org/events/
-END:VEVENT
-BEGIN:VEVENT
 UID:west-end-umc-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261216T090957Z
+DTSTAMP:20261217T070407Z
 DTSTART;TZID=America/Chicago:20261218T183000
 DTEND;TZID=America/Chicago:20261218T193000
 SUMMARY:Service of the Longest Night (West End United Methodist Church)
@@ -25,7 +15,7 @@ URL:https://westendumc.org/events/service-of-the-longest-night
 END:VEVENT
 BEGIN:VEVENT
 UID:brentwood-umc-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261216T090957Z
+DTSTAMP:20261217T070407Z
 DTSTART;TZID=America/Chicago:20261220T160000
 DTEND;TZID=America/Chicago:20261220T170000
 SUMMARY:The Longest Night Service (Brentwood United Methodist Church)
@@ -35,7 +25,7 @@ URL:https://bumc.net/advent
 END:VEVENT
 BEGIN:VEVENT
 UID:fpc-nashville-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261216T090957Z
+DTSTAMP:20261217T070407Z
 DTSTART;TZID=America/Chicago:20261220T183000
 DTEND;TZID=America/Chicago:20261220T193000
 SUMMARY:Longest Night Service (First Presbyterian Church Nashville)
@@ -45,7 +35,7 @@ URL:https://fpcnashville.org/ministry/advent
 END:VEVENT
 BEGIN:VEVENT
 UID:dpc-nashville-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261216T090957Z
+DTSTAMP:20261217T070407Z
 DTSTART;TZID=America/Chicago:20261221T180000
 DTEND;TZID=America/Chicago:20261221T190000
 SUMMARY:The Longest Night: A Service of Hope and Healing (The Downtown Presbyterian Church)
@@ -55,7 +45,7 @@ URL:https://dpchurch.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:larkspur-death-over-donuts-wintering-2027@goldensoulcircus.org
-DTSTAMP:20261216T090957Z
+DTSTAMP:20261217T070407Z
 DTSTART;TZID=America/Chicago:20270121T110000
 DTEND;TZID=America/Chicago:20270121T120000
 SUMMARY:Death Over Donuts: Wintering (Larkspur Conservation)
