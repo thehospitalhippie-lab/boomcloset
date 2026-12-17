@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -37,7 +37,7 @@
    "caveat": "The church's page gives the date without a year; its site is on the 2026 season. Confirm with the church before you go.",
    "source_url": "https://westendumc.org/events/service-of-the-longest-night",
    "source_title": "West End UMC: Service of the Longest Night",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "confidence": "official"
   },
   {
@@ -56,7 +56,7 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "confidence": "official",
    "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
@@ -95,7 +95,7 @@
    "caveat": "The church's home page lists the service for December 21, 2026, 6–7 p.m., but doesn't say where in the building it's held, whether it's streamed, or the cost. Confirm with the church before you go.",
    "source_url": "https://dpchurch.com/",
    "source_title": "The Downtown Presbyterian Church: events",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "confidence": "official"
   },
   {
@@ -174,11 +174,11 @@
    "host": "Nashville-area churches, through GriefShare",
    "type": "grief-support",
    "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
-   "next": "New groups listed on GriefShare's Nashville page as of Dec 13: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3. Check each church's listing to register.",
+   "next": "New groups listed on GriefShare's Nashville page as of Dec 17: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3. Check each church's listing to register.",
    "contact": "find.griefshare.org → Nashville, TN",
    "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
    "source_title": "GriefShare: groups in Nashville, Tennessee",
-   "checked": "2026-12-13"
+   "checked": "2026-12-17"
   }
  ],
  "annual": [
@@ -236,10 +236,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "The 2026 session wasn't posted as of Dec 12 (the latest Eventbrite listing found was the Dec. 11, 2025 session).",
+   "status": "No 2026 session was posted as of Dec 17 (the latest Eventbrite listing found is still the Dec. 11, 2025 session).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-12-12"
+   "checked": "2026-12-17"
   }
  ],
  "faq": [
