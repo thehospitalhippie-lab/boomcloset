@@ -1,0 +1,176 @@
+{
+  "code": "MD",
+  "status": "verified",
+  "form": {
+    "title": "Maryland Advance Directive (Office of the Attorney General, May 2024 form, accessible version posted by the Maryland Department of Health)",
+    "url": "https://health.maryland.gov/phpa/ccdb/ADP/Documents/ACCESSIBLE%20Maryland%20Advance_Directive_Accessible.pdf",
+    "source": "mdh_form"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "The Maryland Advance Directive form, from the Office of the Attorney General and prepared from its May 2024 form and booklet, is posted by the Maryland Department of Health; you can download it from the Department's website. It has three parts: Part I, Selection of Health Care Agent; Part II, Treatment Preferences (Living Will); and Part III, Signature and Witnesses. The form says using it is completely optional and that other forms are also valid in Maryland.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "form_optional",
+      "label": "Other forms are valid too",
+      "text": "Maryland law (Health-General § 5-603) says using the advance directive form in that section is completely optional, and that other forms are also valid in Maryland.",
+      "source": "md_5_603"
+    },
+    {
+      "id": "living_will",
+      "label": "What Part II asks",
+      "text": "Part II of the state form asks what you want if your doctors certify that your death from a terminal condition is imminent, that you are in a persistent vegetative state, or that you are in an incurable end stage condition.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Maryland law (Health-General § 5-602(a)) says any competent individual may, at any time, make a written or electronic advance directive about the provision of health care to that individual, or the withholding or withdrawal of health care from that individual. Section 5-602(b)(2) says any competent individual may, at any time, make a written or electronic advance directive appointing an agent to make health care decisions for the individual under the circumstances stated in the advance directive.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "Maryland law (Health-General § 5-602(c)(1)) says a written or electronic advance directive must be dated, signed by or at the express direction of the declarant (you), and subscribed by two witnesses in your physical presence or electronic presence. The law makes exceptions for directives signed and witnessed under a 2020 executive order on remote witnessing while that order was in effect, and for the video directives described below.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness",
+      "text": "Maryland law (Health-General § 5-602(c)(2)) says any competent individual may serve as a witness, including an employee of a health care facility, nurse practitioner, physician assistant, or physician caring for you if acting in good faith. Two exceptions: your health care agent may not serve as a witness. And at least one of the witnesses must be an individual who is not knowingly entitled to any portion of your estate or knowingly entitled to any financial benefit by reason of your death.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "The state form says Maryland law does not require this document to be notarized.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "witness_statement",
+      "label": "What the witnesses sign",
+      "text": "On the state form, each witness states that you signed or acknowledged signing the document in their presence and, based on personal observation, appear to be emotionally and mentally competent to make the advance directive. The form also says anyone selected as a health care agent in Part I may not be a witness.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your agent",
+      "text": "Maryland law (Health-General § 5-602(b)(1) and (3)) says a disqualified person (an owner, operator, or employee of a health care facility from which you are receiving health care, or a spouse, parent, child, or sibling of one) may not serve as your health care agent unless that person would qualify as a surrogate decision maker under § 5-605(a), or was appointed by you before the date you received, or contracted to receive, health care from the facility. An individual also may not serve as your agent if they are the subject of an interim, temporary, or final protective order and you are a person eligible for relief under the order.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "agent_spouse",
+      "label": "A spouse after separation or divorce filing",
+      "text": "Maryland law (Health-General § 5-602(b)(3)(ii) and (iii)) says your spouse may not serve as your health care agent if the two of you have executed a separation agreement, or either of you has filed an application for divorce. That bar does not apply if you are able to make a decision about the appointment, or have otherwise indicated an intent to have that person serve as your agent.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "video",
+      "label": "Video advance directives",
+      "text": "Maryland law (Health-General § 5-602(c)(3)) says the State-designated health information exchange may accept as valid an unwitnessed electronic advance directive in the form of a video record or file, stating your health care wishes or appointing an agent, if the video is dated and is stored in an electronic file by an electronic advance directives service recognized by the Maryland Health Care Commission.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "oral",
+      "label": "Spoken (oral) advance directives",
+      "text": "Maryland law (Health-General § 5-602(d)) says a competent individual may make an oral advance directive to authorize the providing, withholding, or withdrawing of any life-sustaining procedure, or to appoint an agent to make health care decisions. It must be made in the presence of the attending physician, physician assistant, or nurse practitioner and one witness, and its substance documented as part of the medical record, with the documentation dated and signed by the clinician and the witness. Made that way, it has the same effect as a written or electronic advance directive.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "when",
+      "label": "When it starts working",
+      "text": "Maryland law (Health-General § 5-602(e)) says that unless otherwise provided in the document, an advance directive becomes effective when your attending physician and a second physician certify in writing that you are incapable of making an informed decision. If you are unconscious, or unable to communicate by any means, the second physician's certification is not required.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "when_form",
+      "label": "Your agent's start date on the state form",
+      "text": "On the state form, you initial one choice for when your agent's power is in effect: immediately after you sign, subject to your right to make any decision about your health care if you want and are able to; or whenever you are not able to make informed decisions about your health care, either because your attending physician decides you have lost this ability temporarily, or your attending physician and a consulting doctor agree you have lost it permanently.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "copies",
+      "label": "Telling your doctor and your agent",
+      "text": "Maryland law (Health-General § 5-602(f)-(g)) says it is your responsibility to notify your attending physician that an advance directive has been made; if you become comatose, incompetent, or otherwise incapable of communication, any other person may notify the physician. The physician must promptly make the directive, or a copy, part of your medical records. It is also your responsibility to notify a health care agent that they have been named.",
+      "source": "md_5_602"
+    },
+    {
+      "id": "copies_form",
+      "label": "Who gets copies",
+      "text": "The state form says to give copies to your doctor, your health care agent and backup agents, any hospital or nursing home where you will be staying, and family members or friends who should know your wishes. If your wishes change, it says to make a new advance directive and share updated copies with your agent, your doctor, and others who may need it.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "change",
+      "label": "Changing it",
+      "text": "The state form says an advance directive remains in effect unless you revoke it, that if your wishes change you should make a new advance directive and share updated copies, and that no one except you can change it while you have decision-making capacity.",
+      "source": "mdh_form"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (MOLST)",
+      "text": "The Maryland Department of Health's Advance Directive Program says a MOLST is created by your doctor.",
+      "source": "mdh_individual"
+    }
+  ],
+  "not_stated": [
+    "Minimum age: § 5-602 says 'competent individual'; § 5-601's definitions were not read on mgaleg.maryland.gov, so the page doesn't claim an age.",
+    "Revocation by statute: § 5-604 was not found on mgaleg.maryland.gov in search (only lead sites); the page reports only the form's 'remains in effect unless you revoke it' and 'make a new advance directive' wording.",
+    "What 'electronic presence' means (definition in § 5-601) was not read.",
+    "Notary: only the form's statement that the law does not require notarization is claimed.",
+    "The Attorney General's own pages (marylandattorneygeneral.gov) now redirect to the oag.maryland.gov home page; the AG's form PDF was not read there. The page links the MDH-posted accessible copy of the AG's May 2024 form.",
+    "Forms in other languages (MDH points to a county coalition site, not read), MyDirectives and other electronic services, CRISP and MHCC-recognized services by name, wallet cards.",
+    "MOLST details (marylandmolst.org not read).",
+    "Mental health advance directives (MDH Behavioral Health Administration form, not read).",
+    "2026 HB 1323 and SB 550 (surrogate decision making) were read on mgaleg.maryland.gov: neither enacted, neither amends §§ 5-602, 5-603 or 5-604.",
+    "What a notary charges.",
+    "'Person eligible for relief' (defined in § 5-602(b)(1)) and § 5-605(a) surrogates are not spelled out on the page."
+  ],
+  "sources": {
+    "md_5_602": {
+      "title": "Maryland Code, Health-General § 5-602 (2026 statute text), Maryland General Assembly",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ghg/5-602.pdf",
+      "read": "2026-12-18",
+      "note": "Stored copy retrieved 2026-10-10. (a), (c) and (e) read verbatim; (b), (d), (f)-(i) read as a summary with short quotes."
+    },
+    "md_5_603": {
+      "title": "Maryland Code, Health-General § 5-603 (2026 statute text), Maryland General Assembly",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ghg/5-603.pdf",
+      "read": "2026-12-18",
+      "note": "Stored copy retrieved 2026-10-22."
+    },
+    "mdh_form": {
+      "title": "Maryland Advance Directive (accessible version of the Office of the Attorney General's May 2024 form), Maryland Department of Health",
+      "url": "https://health.maryland.gov/phpa/ccdb/ADP/Documents/ACCESSIBLE%20Maryland%20Advance_Directive_Accessible.pdf",
+      "read": "2026-12-18",
+      "note": "Stored copy retrieved 2026-12-15."
+    },
+    "mdh_individual": {
+      "title": "Individual Resources, Maryland Advance Directive Program, Maryland Department of Health",
+      "url": "https://health.maryland.gov/phpa/ccdb/ADP/Pages/Individual-Resources.aspx",
+      "read": "2026-12-18"
+    },
+    "mga_hb1323": {
+      "title": "2026 House Bill 1323, Health Care Decisions Act – Surrogate Decision Making – Hospital Surrogate Committee, Maryland General Assembly",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1323f.pdf",
+      "read": "2026-12-18"
+    },
+    "mga_sb550": {
+      "title": "2026 Senate Bill 550, Health Care Decisions Act – Surrogate Decision Making – Mental Disorders, Maryland General Assembly",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0550F.pdf",
+      "read": "2026-12-18"
+    }
+  },
+  "verified": {
+    "date": "2026-12-18",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-18",
+      "result": "pass",
+      "notes": "Separate agent read Health-General §§ 5-602 and 5-603 (2026 statute text) and 2026 HB 1323 and SB 550 on mgaleg.maryland.gov, and the MDH-posted accessible AG May 2024 form and the MDH Individual Resources page on health.maryland.gov. First pass: 9/14 PASS, 5 NEEDS REWORD (form wording, who cite (b)(2), oral scope, when_form qualifiers, copies 'incompetent'), plus prose fixes (agent eligibility limits missing, witness joke dropped the estate/benefit rule, 'with you' vs electronic presence, Part II wording, copies list, emergency-orders heading, 'valid today' overstatement). Agent and agent_spouse facts added from § 5-602(b)(1) and (3) read verbatim. Second pass: 8/9 changed or new facts PASS, copies_form NEEDS REWORD (closed list, dropped qualifiers) and two prose rewords (copies bullet, spouse sentence), all applied. The title's 'free' follows YEHA.md (describes the download only)."
+    }
+  }
+}
