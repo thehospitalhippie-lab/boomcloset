@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -56,7 +56,7 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "confidence": "official",
    "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
@@ -95,7 +95,7 @@
    "caveat": "The church's home page lists the service for December 21, 2026, 6–7 p.m., but doesn't say where in the building it's held, whether it's streamed, or the cost. Confirm with the church before you go.",
    "source_url": "https://dpchurch.com/",
    "source_title": "The Downtown Presbyterian Church: events",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "confidence": "official"
   },
   {
@@ -150,11 +150,11 @@
    "host": "Until Death Doulas",
    "type": "talk",
    "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, with Alive Hospice and The BookShop. Meets at The BookShop, 1043 West Eastland Ave, East Nashville, and also in Goodlettsville and Murfreesboro. Buy the month's book to join.",
-   "next": "No December date is posted: Until Death Doulas' Events & Gatherings page, checked Dec 16, no longer shows the Dec. 17 Goodlettsville save-the-date seen Dec 11. It lists a Last Chapter gathering on Thursday, Feb. 5, 6-7 p.m., at Hanna Bee Coffee (enter through The BookShop, 1043 West Eastland Ave), with no year shown; Feb. 5 fell on a Thursday in 2026, so confirm with the organizers.",
+   "next": "Until Death Doulas' Events & Gatherings page, checked Dec 19, lists The Last Chapter Book Club on Thursday, Feb. 5, 6-7 p.m., entering through The BookShop, 1043 West Eastland Ave (Hanna Bee Coffee is closed), with no year shown; Feb. 5 fell on a Thursday in 2026, so confirm with the organizers. Joining asks that you buy the club's book from The BookShop. No December date is posted.",
    "contact": "Until Death Doulas Events & Gatherings page",
    "source_url": "https://untildeathdoulas1.squarespace.com/events-services",
    "source_title": "Until Death Doulas: Events & Gatherings",
-   "checked": "2026-12-16"
+   "checked": "2026-12-19"
   },
   {
    "id": "nashville-mortal-matters",
@@ -216,7 +216,7 @@
    "how_to_show_up": "RSVP first. Tinsel and Tears is made for kids and adults together.",
    "source_url": "https://www.alivehospice.org/wp-content/uploads/2023/11/Dec-2023-Community-Calendar.pdf",
    "source_title": "Alive Hospice: December 2023 community calendar (past example)",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "id": "griefshare-surviving-holidays",
