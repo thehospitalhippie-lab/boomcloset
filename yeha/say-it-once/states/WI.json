@@ -1,0 +1,126 @@
+{
+  "code": "WI",
+  "status": "verified",
+  "form": {
+    "title": "Power of Attorney for Health Care (F-00085), Wisconsin Department of Health Services",
+    "url": "https://dhs.wisconsin.gov/forms/advdirectives/f00085.pdf",
+    "source": "dhs_form"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "The Wisconsin Department of Health Services (DHS) publishes a Power of Attorney for Health Care form (F-00085, release date 02/2020); you can download it from the DHS website. The DHS forms page also lists a large-print version and translations into Chinese (Simplified), Hmong, Karen, Pashto, Spanish and Vietnamese.",
+      "source": "dhs_forms"
+    },
+    {
+      "id": "form_complete",
+      "label": "Fill in every page",
+      "text": "The DHS forms page says that to be valid, the form must be complete and signed, and that when you print it you should print and complete all pages of the form you are using.",
+      "source": "dhs_forms"
+    },
+    {
+      "id": "living_will",
+      "label": "A separate living will",
+      "text": "The DHS forms page also lists a separate form, Declaration to Health Care Professionals (Living Will) (F-00060), in English with Hmong, Pashto and Spanish translations. The rules on this page are for the power of attorney for health care only.",
+      "source": "dhs_forms"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Wisconsin law (Wis. Stat. § 155.05(1)) says an individual who is of sound mind and has attained age 18 may voluntarily execute a power of attorney for health care. An individual for whom an adjudication of incompetence and appointment of a guardian of the person is in effect in Wisconsin is presumed not to be of sound mind for this purpose.",
+      "source": "wi_ch155"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "Wisconsin law (Wis. Stat. § 155.10(1)) says a valid power of attorney for health care must be in writing; dated and signed by you, or by an individual who has attained age 18 at your express direction and in your presence; signed in the presence of 2 witnesses who meet the witness rules; and voluntarily executed.",
+      "source": "wi_155_10"
+    },
+    {
+      "id": "signing_form",
+      "label": "Everyone signs at the same time",
+      "text": "The state form says two witnesses are required, and that you and the witnesses all must sign the form at the same time.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness",
+      "text": "Wisconsin law (Wis. Stat. § 155.10(2)) says each witness must be an individual who has attained age 18. A witness may not, at the time you sign, be any of these: related to you by blood, marriage, or adoption, or your domestic partner under chapter 770; someone who knows they are entitled to or have a claim on any portion of your estate; directly financially responsible for your health care; a health care provider who is serving you at the time you sign; an employee of that health care provider, other than a chaplain or a social worker; an employee of an inpatient health care facility in which you are a patient, other than a chaplain or a social worker; or your health care agent.",
+      "source": "wi_155_10"
+    },
+    {
+      "id": "when",
+      "label": "When it starts working",
+      "text": "Wisconsin law (Wis. Stat. § 155.05(2)) says that unless your document specifies otherwise, it takes effect upon a finding of incapacity by 2 physicians, or one physician and one licensed advanced practice clinician, who personally examine you and sign a statement specifying that you have incapacity. Mere old age, eccentricity or physical disability, either singly or together, are insufficient to make a finding of incapacity. Neither of the people who make the finding may be your relative, or know that they are entitled to or have a claim on any portion of your estate. A copy of the statement, if made, is attached to your power of attorney for health care.",
+      "source": "wi_ch155"
+    },
+    {
+      "id": "form_choices",
+      "label": "Choices you mark on the state form",
+      "text": "The state form has Yes and No boxes for three decisions. Nursing homes and community-based residential facilities: if you check neither box, your agent may admit you only for short-term stays for recuperative care or respite care. Feeding tubes: if you check neither box, your agent may not have a feeding tube withdrawn from you. Pregnancy: if you check neither box, your agent may not make health care decisions for you if the agent knows you are pregnant.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "statement",
+      "label": "Your own wishes",
+      "text": "The state form has a section titled Statement of Desires, Special Provisions or Limitations.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "The state form lists these ways to revoke a power of attorney for health care: canceling, defacing, obliterating, burning, tearing or otherwise destroying it, or directing another person in your presence to destroy it; signing and dating a written statement that you intend to revoke it; saying out loud that you intend to revoke it, in the presence of 2 witnesses; or signing a later power of attorney for health care.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "copies",
+      "label": "Keeping it and copies",
+      "text": "The state form says an original signed form may be kept on file with your physician or other primary care provider, or in a safe, easily accessible place until needed, and that an original signed form, a legible photocopy, or an electronic facsimile copy is presumed to be valid.",
+      "source": "dhs_form"
+    }
+  ],
+  "not_stated": [
+    "Notary: neither the form nor § 155.10 as read mentions one; the page makes no claim about notaries.",
+    "Revocation by statute (§ 155.40) was not on the chapter page as read; the page reports only the form's list of revocation methods.",
+    "'Advanced practice clinician' is defined in § 155.01(1g) (read by the independent check, not by Yeha); the page uses only § 155.05(2)'s wording.",
+    "The living will (Declaration to Health Care Professionals, ch. 154): § 154.03 came back only as a 2024 stored summary, not verbatim; its signing and witness rules are not stated on the page.",
+    "Filing with the county Register in Probate (mentioned on the form; involves a fee) is not described.",
+    "Remote or electronic witnessing; out-of-state documents; POLST or other medical orders; DHS F-03435 and F-03436 (patient's representative forms).",
+    "The statement each witness signs on the form was read only as a summary.",
+    "What a notary or filing office charges."
+  ],
+  "sources": {
+    "wi_155_10": {
+      "title": "Wisconsin Statutes § 155.10, Wisconsin State Legislature (published 8-5-26)",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/155/10/3/a",
+      "read": "2026-12-19",
+      "note": "Stored copy. (1)(a)-(d) and (2)(a)-(e) read as consecutive short verbatim quotes. History: 1989 a. 200; 1991 a. 281; 2009 a. 28; 2023 a. 130."
+    },
+    "wi_ch155": {
+      "title": "Wisconsin Statutes chapter 155, § 155.05, Wisconsin State Legislature (published 8-5-26, updated through 2025 Wis. Act 247)",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/155",
+      "read": "2026-12-19",
+      "note": "Stored copy. § 155.05(1)-(2) read verbatim. History: 1989 a. 200; 2005 a. 387; 2019 a. 90."
+    },
+    "dhs_form": {
+      "title": "Power of Attorney for Health Care, F-00085 (Rev. 02/2020), Wisconsin Department of Health Services, Division of Public Health",
+      "url": "https://dhs.wisconsin.gov/forms/advdirectives/f00085.pdf",
+      "read": "2026-12-19"
+    },
+    "dhs_forms": {
+      "title": "Advance Directives: Forms, Wisconsin Department of Health Services (last revised July 17, 2026)",
+      "url": "https://www.dhs.wisconsin.gov/forms/advdirectives/adformspoa.htm",
+      "read": "2026-12-19"
+    }
+  },
+  "verified": {
+    "date": "2026-12-19",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-19",
+      "result": "pass",
+      "notes": "Separate agent read Wis. Stat. §§ 155.10 and 155.05 (published 8-5-26, updated through 2025 Wis. Act 247) on docs.legis.wisconsin.gov, the DHS Advance Directives: Forms page (last revised July 17, 2026) and the F-00085 PDF on dhs.wisconsin.gov. First pass (the brief's fact list was an unfilled $(cat), so the checker read WI.json itself): 10/11 PASS, form_choices FAIL (feeding tube 'withheld or withdrawn' vs form's 'withdrawn'; nursing-home default is short-term recuperative/respite stays, not 'longer admissions'), form attribution nit ('Rev.' vs page's 'release date'), plus prose fixes (three-boxes section, witness joke read as a complete checklist, 'alone or together', 'entitled to or has a claim', revocation 'intent to revoke', step 3 vs blank boxes, unsourced statement-of-desires line, near-guarantee closing line); statement fact added. Second pass: form, form_choices and statement PASS; all prose items fixed. The title's 'free' follows YEHA.md (describes the download only)."
+    }
+  }
+}

@@ -134,6 +134,10 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   points to ("a determination under subsection (2)"), and carry their conditions into the fact (added 2026-12-10,
   from the TX 2026-12-09 and FL 2026-12-10 lessons).
 
+## Briefing the independent check (added 2026-12-19)
+
+- Paste the rendered fact text into the checker's brief as literal text (never a placeholder, variable or `$(cat)`: nothing is substituted inside an Agent prompt), and re-read the brief before sending it (from the AZ 2026-12-16 and WI 2026-12-19 lessons).
+
 ## When no official text can be read (added 2026-12-07)
 
 - If a state's current signing and witness rules aren't on a readable official page (code site blocked or

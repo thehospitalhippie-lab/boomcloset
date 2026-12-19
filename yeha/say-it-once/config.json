@@ -5,7 +5,7 @@
   "waitlist_form_id": "OQGBJA",
   "recheck_due_days": 90,
   "recheck_hard_limit_days": 180,
-  "queue": ["TN", "KY", "GA", "NC", "VA", "MO", "AR", "TX", "FL", "NY", "PA", "IL", "OH", "MI", "NJ", "WA", "AZ", "MA", "IN", "MD", "WI", "CO", "MN", "SC", "LA", "OR", "OK", "CT", "UT", "IA", "NV", "KS", "NM", "NE", "ID", "WV", "HI", "NH", "ME", "MT", "RI", "DE", "SD", "ND", "AK", "VT", "WY", "CA", "AL", "MS"],
+  "queue": ["TN", "KY", "GA", "NC", "VA", "MO", "AR", "TX", "FL", "NY", "PA", "IL", "OH", "MI", "NJ", "WA", "AZ", "MA", "MD", "WI", "CO", "MN", "SC", "LA", "OR", "OK", "CT", "UT", "IA", "NV", "KS", "NM", "NE", "ID", "WV", "HI", "NH", "ME", "MT", "RI", "DE", "SD", "ND", "AK", "VT", "WY", "IN", "CA", "AL", "MS"],
   "states": {
     "TN": {"name": "Tennessee", "slug": "tennessee", "official_domains": ["tn.gov", "tennessee.gov"]},
     "KY": {"name": "Kentucky", "slug": "kentucky", "official_domains": ["ky.gov"]},
