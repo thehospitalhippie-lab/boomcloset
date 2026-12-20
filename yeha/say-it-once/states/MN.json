@@ -1,0 +1,163 @@
+{
+  "code": "MN",
+  "status": "verified",
+  "form": {
+    "title": "Health Care Directive (sample form), Minnesota Attorney General's Office",
+    "url": "https://ag.state.mn.us/CONSUMER/Handbooks/Probate/HealtCareDir.pdf",
+    "source": "ag_form"
+  },
+  "facts": [
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Minnesota law defines the principal (the person making the directive) as an individual age 18 or older who has executed a health care directive.",
+      "source": "mn_145c01"
+    },
+    {
+      "id": "capacity",
+      "label": "Capacity",
+      "text": "Minnesota law says a principal with the capacity to do so may execute a health care directive.",
+      "source": "mn_145c02"
+    },
+    {
+      "id": "form",
+      "label": "The state's form",
+      "text": "Minnesota law includes a suggested health care directive form, and the law says it is not a required form. You can use it to name a health care agent (Part I), give health care instructions (Part II), or both.",
+      "source": "mn_145c16"
+    },
+    {
+      "id": "ag_form",
+      "label": "Where to get a form",
+      "text": "You can download a sample Health Care Directive form from the Minnesota Attorney General's website. The Attorney General's handbook says anyone 18 or older can make a health care directive.",
+      "source": "ag_handbook"
+    },
+    {
+      "id": "contents",
+      "label": "What every directive must have",
+      "text": "To be legally sufficient in Minnesota, a health care directive must be in writing, be dated and state your name. It must be signed by you while you have the capacity to do so, or by another person you authorize to sign for you. That signature must be verified by a notary public or by witnesses. And it must include a health care instruction, a health care power of attorney, or both.",
+      "source": "mn_145c03"
+    },
+    {
+      "id": "signing",
+      "label": "How to make it legal",
+      "text": "The state's suggested form says it must be signed by you. It also must either be verified by a notary public (Option 1) or witnessed by two witnesses (Option 2). It must be dated when it is verified or witnessed.",
+      "source": "mn_145c16"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness or notarize",
+      "text": "Your health care agent or alternate health care agent can't act as a witness or notary public for the directive that appoints them. At least one witness must not be a health care provider providing direct care to you, or an employee of a health care provider providing direct care to you, on the date you sign.",
+      "source": "mn_145c03"
+    },
+    {
+      "id": "witnesses_form",
+      "label": "What each witness signs",
+      "text": "On the state's suggested form, each witness certifies that you acknowledged your signature (or that you authorized the person who signed for you) in the witness's presence, that the witness is at least 18 years of age, and that the witness is not named as a health care agent or alternate health care agent in the document. A witness who is a health care provider, or an employee of a health care provider, giving direct care to you must initial a box. Only one of the two witnesses can be a health care provider or an employee of a health care provider giving direct care to you on the day you sign.",
+      "source": "mn_145c16"
+    },
+    {
+      "id": "notary",
+      "label": "Using a notary",
+      "text": "A person notarizing a health care directive may be an employee of a health care provider providing direct care to you. Your health care agent or alternate health care agent can't be the notary for the directive that appoints them.",
+      "source": "mn_145c03"
+    },
+    {
+      "id": "agent_age",
+      "label": "Your health care agent",
+      "text": "Minnesota law defines a health care agent as an individual age 18 or older who is appointed by the principal in a health care power of attorney.",
+      "source": "mn_145c01"
+    },
+    {
+      "id": "agent",
+      "label": "Who can't be your agent",
+      "text": "Someone you appoint in the directive to determine your decision-making capacity can't be your health care agent. A health care provider attending you on the date you sign the directive, or on the date the agent must make decisions for you, can't be your agent. Neither can an employee of such a provider. Those two provider bars don't apply if the person is related to you by blood, marriage, registered domestic partnership or adoption. They also don't apply if your directive says otherwise.",
+      "source": "mn_145c03"
+    },
+    {
+      "id": "when",
+      "label": "When your agent steps in",
+      "text": "A health care power of attorney lets your agent make health care decisions for you when, in the judgment of your attending physician, advanced practice registered nurse or physician assistant, you lack decision-making capacity. Your directive can specify otherwise.",
+      "source": "mn_145c02"
+    },
+    {
+      "id": "change",
+      "label": "Changing or canceling it",
+      "text": "While you have the capacity to do so, you can revoke all or part of your directive at any time by: destroying it (or directing someone else, in your presence, to destroy it) with the intent to revoke it; signing a dated written statement saying you intend to revoke it; saying out loud that you intend to revoke it in the presence of two witnesses, who don't have to be present at the same time; or making a new directive, to the extent the new one is inconsistent with the old one.",
+      "source": "mn_145c09"
+    },
+    {
+      "id": "divorce",
+      "label": "If your agent is your spouse or partner",
+      "text": "If you named your spouse or registered domestic partner as your health care agent, that appointment is revoked when proceedings start to dissolve or annul the marriage or to end the registered domestic partnership. Your directive can specify otherwise.",
+      "source": "mn_145c09"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "The Attorney General's sample form reminds you to keep the document with your personal papers in a safe place (not in a safe deposit box), and to give signed copies to your doctors, family, close friends, health care agent and alternate health care agent. It says the document should be part of your medical record at your physician's office and at the hospital, home care agency, hospice or nursing facility where you receive your care.",
+      "source": "ag_form"
+    }
+  ],
+  "not_stated": [
+    "Section 145C.06 (when a directive takes effect and stops) came back only as a paraphrase plus its first line; the page relies on 145C.02's verbatim wording instead.",
+    "The Attorney General's handbook lists 'tell at least two people' as a way to cancel; the page states only 145C.09's wording (in the presence of two witnesses).",
+    "The Attorney General's sample form doesn't say whether it is the 145C.16 suggested form word for word; the page calls it a sample form only.",
+    "Sections 145C.04 (directives made before 1998 or in other states), 145C.05 (suggested provisions), 145C.07 (agent authority), 145C.10 (presumptions) and 145C.17 were not read.",
+    "POLST and other medical orders, mental health declarations (chapter 253F), remote or electronic witnessing, and filing or registry options.",
+    "2025-26 HF 1379 (nonopioid directives; amends 145C.01 and 145C.17, adds 145C.18) and SF 1918 (adds 145C.07 subd. 6 on visits; amends 145C.10) were seen only as engrossments with no chapter law; neither changes 145C.03, 145C.09 or 145C.16.",
+    "Colorado (tried first tonight) was not built: see log.md and lessons.md 2026-12-20.",
+    "What a notary charges."
+  ],
+  "sources": {
+    "mn_145c01": {
+      "title": "Minnesota Statutes 2026, section 145C.01 (Definitions), Office of the Revisor of Statutes",
+      "url": "https://www.revisor.mn.gov/statutes/?id=145C.01",
+      "read": "2026-12-20",
+      "note": "Stored copy (2026-12-19). Subd. 2 and subd. 8 read verbatim. History ends 1Sp2025 c 3 art 19 s 2-4."
+    },
+    "mn_145c02": {
+      "title": "Minnesota Statutes 2026, section 145C.02 (Health care directive), Office of the Revisor of Statutes",
+      "url": "https://www.revisor.mn.gov/statutes/?id=145C.02",
+      "read": "2026-12-20",
+      "note": "Read verbatim. History: 1993 c 312 s 3; 1998 c 399 s 12; 2020 c 115 art 4 s 68; 2022 c 58 s 79."
+    },
+    "mn_145c03": {
+      "title": "Minnesota Statutes 2026, section 145C.03 (Requirements), Office of the Revisor of Statutes",
+      "url": "https://www.revisor.mn.gov/statutes/?id=145C.03",
+      "read": "2026-12-20",
+      "note": "Subds. 1-3 read as consecutive short verbatim quotes; subds. 1 and 3 cross-checked against the Revisor's 2024 PDF of the section (identical). History: 1993 c 312 s 4; 1998 c 399 s 13."
+    },
+    "mn_145c09": {
+      "title": "Minnesota Statutes 2026, section 145C.09 (Revocation of health care directive), Office of the Revisor of Statutes (PDF)",
+      "url": "https://www.revisor.mn.gov/statutes/cite/145C.09/pdf",
+      "read": "2026-12-20",
+      "note": "Subds. 1-2 read verbatim. History: 1993 c 312 s 10; 1998 c 399 s 20; 2003 c 12 art 2 s 1; 2010 c 254 s 1."
+    },
+    "mn_145c16": {
+      "title": "Minnesota Statutes 2026, section 145C.16 (Suggested form), Office of the Revisor of Statutes (PDF)",
+      "url": "https://www.revisor.mn.gov/statutes/cite/145C.16/pdf",
+      "read": "2026-12-20",
+      "note": "Opening sentence, Part III signing sentence, notary and witness blocks read verbatim. History: 1998 c 399 s 24; 1999 c 14 s 1; 2020 c 115 art 4 s 72; 2022 c 58 s 83."
+    },
+    "ag_handbook": {
+      "title": "Health Care Directives and Planning a Funeral, Probate and Planning handbook, Minnesota Attorney General's Office",
+      "url": "https://www.ag.state.mn.us/consumer/handbooks/probate/CH6.asp",
+      "read": "2026-12-20"
+    },
+    "ag_form": {
+      "title": "Health Care Directive sample form ('Minnesota Statute § 145C'), Minnesota Attorney General's Office",
+      "url": "https://ag.state.mn.us/CONSUMER/Handbooks/Probate/HealtCareDir.pdf",
+      "read": "2026-12-20",
+      "note": "Stored copy (2026-12-15). Reminder block read verbatim; no revision date on the form."
+    }
+  },
+  "verified": {
+    "date": "2026-12-20",
+    "by": "Yeha, scheduled run",
+    "independent_check": {
+      "date": "2026-12-20",
+      "result": "pass",
+      "notes": "Separate agent read Minn. Stat. 145C.01, 145C.02, 145C.03 (subds. 1-3 verbatim), 145C.09 and 145C.16 (2026 Minnesota Statutes) on revisor.mn.gov, the Attorney General's Probate and Planning handbook ch. 6 and sample Health Care Directive form on ag.state.mn.us. First pass 14/15 facts PASS, agent_age NEEDS REWORD (dropped 'in a health care power of attorney'), plus prose fixes (agent made optional with eligibility pointer, 'sign or acknowledge your signature', 'can't help with this part' narrowed to witness/notary, witness age attributed to the form, joke now covers the alternate agent, new directive revokes only where inconsistent, 'breakup' narrowed to divorce/annulment/registered domestic partnership proceedings, medical-record list); second pass all changed items PASS. Its remaining notes ('free' title, medical orders line, organization claims) are house copy used on every guide."
+    }
+  }
+}

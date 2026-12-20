@@ -102,6 +102,7 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   back in a WebSearch result in this run. A URL typed from memory, built by editing a path, or copied from a
   JSON file triggers a permission prompt nobody answers at night. Search again with the `site:` operator
   before giving up. If WebFetch reports a redirect, fetch the redirect URL it names.
+- **Redirects to another host** (added 2026-12-20, from the AL 2026-12-05, IN 2026-12-18 and CO 2026-12-20 lessons): fetching a redirect target that no search returned needs a permission prompt nobody answers at night (PROVENANCE_REQUIRED). Search for the target URL itself (e.g. its file name with the new host) and fetch it only if it comes back as a result; otherwise count that route as unreadable and move on.
 - One dead host never ends the night: try the state's other official page, then move to the next state.
 - **Stall rule.** Count only `log.md` lines after the most recent "Reset" line. The stall rule never stops
   you from working. If the last 2 counted runs shipped nothing for the same reason, pick a different state
