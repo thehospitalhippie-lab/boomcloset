@@ -31,7 +31,7 @@
     "IN": {"name": "Indiana", "slug": "indiana", "official_domains": ["in.gov"]},
     "MD": {"name": "Maryland", "slug": "maryland", "official_domains": ["maryland.gov", "marylandattorneygeneral.gov"]},
     "WI": {"name": "Wisconsin", "slug": "wisconsin", "official_domains": ["wi.gov", "wisconsin.gov"]},
-    "CO": {"name": "Colorado", "slug": "colorado", "official_domains": ["colorado.gov"]},
+    "CO": {"name": "Colorado", "slug": "colorado", "official_domains": ["colorado.gov", "olls.info"]},
     "MN": {"name": "Minnesota", "slug": "minnesota", "official_domains": ["mn.gov", "state.mn.us"]},
     "SC": {"name": "South Carolina", "slug": "south-carolina", "official_domains": ["sc.gov", "scstatehouse.gov"]},
     "LA": {"name": "Louisiana", "slug": "louisiana", "official_domains": ["la.gov"]},

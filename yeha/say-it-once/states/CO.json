@@ -1,0 +1,116 @@
+{
+  "code": "CO",
+  "status": "verified",
+  "form": {
+    "title": "Advance Care Planning, Colorado Department of Public Health and Environment (links to Medical Durable Power of Attorney forms in English and Spanish)",
+    "url": "https://cdphe.colorado.gov/advance-care-planning",
+    "source": "cdphe"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "The Colorado Department of Public Health and Environment's Advance Care Planning page links to a Medical Durable Power of Attorney form in English and in Spanish. It says you can complete the form at home, with no attorney needed, and give it to the people who matter to you.",
+      "source": "cdphe"
+    },
+    {
+      "id": "mdpoa",
+      "label": "Medical durable power of attorney",
+      "text": "A medical durable power of attorney can set out your agent's authority to consent to or refuse medical treatment for you, including artificial nourishment and hydration. It may include any directive, condition or limitation of your agent's authority.",
+      "source": "co_title15"
+    },
+    {
+      "id": "mdpoa_when",
+      "label": "When your agent steps in",
+      "text": "An agent appointed in a medical durable power of attorney may provide informed consent to or refusal of medical treatment on your behalf when you lack decisional capacity. Colorado law defines decisional capacity as the ability to provide informed consent to or refusal of medical treatment, or the ability to make an informed health-care benefit decision.",
+      "source": "co_title15"
+    },
+    {
+      "id": "mdpoa_signing",
+      "label": "Signing a medical durable power of attorney",
+      "text": "The medical durable power of attorney sections of Colorado law (C.R.S. 15-14-503 to 15-14-509) don't use the words witness, notary or notarized.",
+      "source": "co_title15"
+    },
+    {
+      "id": "mdpoa_spouse",
+      "label": "If your agent is your spouse",
+      "text": "If you named your spouse as your agent, a later divorce, dissolution of marriage, annulment of marriage or legal separation between you automatically revokes that appointment. That rule doesn't apply if your medical durable power of attorney expressly says otherwise. The rest of the document stays in place.",
+      "source": "co_title15"
+    },
+    {
+      "id": "who",
+      "label": "Who can make a living will",
+      "text": "Any adult (age 18 or older) with decisional capacity may sign a declaration, often called a living will, under the Colorado Medical Treatment Decision Act.",
+      "source": "co_title15"
+    },
+    {
+      "id": "living_will",
+      "label": "What a living will does",
+      "text": "A declaration directs that life-sustaining procedures be withheld or withdrawn if, at some future time, you have a terminal condition or are in a persistent vegetative state, and you lack decisional capacity to accept or reject medical or surgical treatment. It is your responsibility, or the responsibility of someone acting for you, to give the declaration to your attending physician or advanced practice registered nurse for your medical record.",
+      "source": "co_title15"
+    },
+    {
+      "id": "signing",
+      "label": "How to make a living will legal",
+      "text": "A declaration must be either signed by you in the presence of two witnesses, or signed by you and acknowledged before a notary public or another individual authorized by law to take acknowledgments. The notary option applies unless a court decides, in the interest of justice, that it shouldn't apply to the declaration.",
+      "source": "co_title15"
+    },
+    {
+      "id": "signing_other",
+      "label": "If you can't sign",
+      "text": "If you are physically unable to sign the declaration, another person may sign it in your presence and at your direction. That person can't be anyone on the list below.",
+      "source": "co_title15"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't witness or notarize a living will",
+      "text": "None of these people may be a witness, the notary public, or the other individual who takes the acknowledgment: (a) the attending physician or any other physician; (b) an employee of the attending physician or of the health-care facility where you are a patient; (c) a person who has a claim against any portion of your estate at your death at the time the declaration is signed; (d) a person who knows or believes they are entitled to any portion of your estate when you die, either as a beneficiary of a will in existence at the time the declaration is signed or as an heir at law.",
+      "source": "co_title15"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind about a living will",
+      "text": "You may revoke a declaration orally, in writing, or by burning, tearing, canceling, obliterating or destroying it.",
+      "source": "co_title15"
+    }
+  ],
+  "not_stated": [
+    "The CDPHE Medical Durable Power of Attorney form itself (its file links weren't shown in the page text, so it wasn't read); the page describes it only through CDPHE's own words.",
+    "15-14-506(3.5): an optional organ and tissue donation document attached to a medical durable power of attorney is executed under the Revised Uniform Anatomical Gift Act (found by the independent check; that Act's signing rules weren't read).",
+    "Whether a medical durable power of attorney should be witnessed or notarized: the page says only that part 5 doesn't mention it. 15-14-501 and 15-14-502 mention a power of attorney 'in writing' but were not read in full.",
+    "Who may make a medical durable power of attorney (part 5 defines 'adult' but the sentence using it wasn't read); the 'who' fact is about the living will only.",
+    "15-14-506(2), (3) beyond its first sentence, (5)(d) (revoking an agent's appointment) and (6) (documents made before July 1, 1992).",
+    "15-18-104(3)-(6) (written statements on nutrition and hydration, organ donation), 15-18-107 and later (physician certification, effect, transfers).",
+    "CPR directives (article 18.6), MOST forms (article 18.7) and proxy decision-makers (article 18.5).",
+    "CDPHE's line that no one can automatically make medical decisions for you in Colorado (not used, because article 18.5 proxy rules weren't read).",
+    "Remote or electronic witnessing; out-of-state documents (15-14-509); notary fees.",
+    "No 2026 Colorado bill touching articles 14 or 18 came back in search; the 2026 CRS source notes for 15-18-106 end with SB 21-195 (2021)."
+  ],
+  "sources": {
+    "co_title15": {
+      "title": "Colorado Revised Statutes 2026, Title 15 (Probate, Trusts, and Fiduciaries), Office of Legislative Legal Services: sections 15-14-500.5, 15-14-501, 15-14-502, 15-14-503 to 15-14-509 and 15-18-103 to 15-18-109",
+      "url": "https://olls.info/crs/crs2026-title-15.htm",
+      "read": "2026-12-20",
+      "note": "Linked from the General Assembly's '2026 CRS Titles Download' page on content.leg.colorado.gov (current with the 2026 Second Regular Session). 15-14-506(1), (3) first sentence, (5)(a)-(d); 15-14-505(1), (4); 15-18-103(1); 15-18-104(1); 15-18-105(1)(a)-(d); 15-18-106(1)-(2); 15-18-109 read as short verbatim quotes. Part 5 checked for 'witness', 'notary', 'notarized' (none). Cross-check: the 2024 CRS Title 15 PDF on content.leg.colorado.gov (approved by Micaiah 2026-12-20) also has no witness or notary rule in 15-14-503 to 15-14-509."
+    },
+    "co_crs_download": {
+      "title": "2026 CRS Titles Download, Office of Legislative Legal Services, Colorado General Assembly",
+      "url": "https://content.leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download",
+      "read": "2026-12-20"
+    },
+    "cdphe": {
+      "title": "Advance Care Planning ('Who would speak for you and what would they say?'), Colorado Department of Public Health and Environment",
+      "url": "https://cdphe.colorado.gov/advance-care-planning",
+      "read": "2026-12-20"
+    }
+  },
+  "verified": {
+    "date": "2026-12-20",
+    "by": "Yeha, live session with Micaiah",
+    "independent_check": {
+      "date": "2026-12-20",
+      "result": "pass",
+      "notes": "Separate agent read C.R.S. 2026 Title 15 on olls.info (approved by Micaiah 2026-12-20): 15-14-500.3, 500.5, 501, 502, 503-509 (Part 5 searched for witness/notary: none) and 15-18-103 to 15-18-109, plus CDPHE's Advance Care Planning page. First pass all 11 facts PASS (mdpoa_signing with a suggested 506(3.5) organ-donation caveat, logged in not_stated); 11 prose fixes applied (meta description tied the witness-or-notary rule to the living will only, living will definition narrowed to 104(1), signing step added, attending physician/APRN, court proviso, 'other person taking the acknowledgment', 'claim at your death', cousin joke, full revocation list). Second pass all changed items PASS; one optional joke nit applied."
+    }
+  }
+}
