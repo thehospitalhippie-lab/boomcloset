@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -56,7 +56,7 @@
    "caveat": "The listing reads \"Sunday, December 20\" under the page's Advent 2026 heading. Confirm with the church before you go.",
    "source_url": "https://bumc.net/advent",
    "source_title": "Brentwood UMC: Advent 2026",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "confidence": "official",
    "image": "https://bumc.net/wp-content/uploads/2026/11/Longest-Night-Event-Graphic.png"
   },
@@ -76,7 +76,7 @@
    "caveat": "The church's Advent page lists \"Sunday, Dec. 20\"; Dec. 20 falls on a Sunday in 2026. Confirm with the church before you go.",
    "source_url": "https://fpcnashville.org/ministry/advent",
    "source_title": "First Presbyterian Church Nashville: Advent",
-   "checked": "2026-12-15",
+   "checked": "2026-12-20",
    "confidence": "official"
   },
   {
@@ -95,7 +95,7 @@
    "caveat": "The church's home page lists the service for December 21, 2026, 6–7 p.m., but doesn't say where in the building it's held, whether it's streamed, or the cost. Confirm with the church before you go.",
    "source_url": "https://dpchurch.com/",
    "source_title": "The Downtown Presbyterian Church: events",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "confidence": "official"
   },
   {
@@ -126,11 +126,11 @@
    "host": "Alive Hospice",
    "type": "grief-support",
    "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
-   "next": "Alive's online calendar listed no individual December 2026 events when checked Dec 16; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
+   "next": "Alive's online calendar listed no individual December 2026 events when checked Dec 20; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
    "contact": "615-963-4732 · AliveHospice.org/Calendar",
    "source_url": "https://www.alivehospice.org/Calendar/",
    "source_title": "Alive Hospice events calendar",
-   "checked": "2026-12-16"
+   "checked": "2026-12-20"
   },
   {
    "id": "larkspur-death-over-donuts",
@@ -174,11 +174,11 @@
    "host": "Nashville-area churches, through GriefShare",
    "type": "grief-support",
    "schedule": "13-week grief support groups that start several times a year at churches across Nashville, each week with a short video and group sharing. Faith-based; open to anyone grieving a death, recent or long ago.",
-   "next": "New groups listed on GriefShare's Nashville page as of Dec 17: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3. Check each church's listing to register.",
+   "next": "New groups listed on GriefShare's Nashville page as of Dec 20: Forest Hills Baptist Church, Sundays 3 p.m. from Jan. 10, 2027; Woodmont Christian Church, Wednesdays 6 p.m. from Jan. 13; Christ Church, Tuesdays 6:30 p.m. from Jan. 26; Covenant Presbyterian Church, Wednesdays 4:30 p.m. from Feb. 3; Mount Bethel Missionary Baptist Church, Saturdays 11 a.m. from Apr. 3. Check each church's listing to register.",
    "contact": "find.griefshare.org → Nashville, TN",
    "source_url": "https://find.griefshare.org/countries/us/states/tn/cities/nashville",
    "source_title": "GriefShare: groups in Nashville, Tennessee",
-   "checked": "2026-12-17"
+   "checked": "2026-12-20"
   }
  ],
  "annual": [
@@ -236,10 +236,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "No 2026 session was posted as of Dec 17 (the latest Eventbrite listing found is still the Dec. 11, 2025 session).",
+   "status": "No 2026 session was posted as of Dec 20 (the latest Eventbrite listing found is still the Dec. 11, 2025 session, now ended).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-12-17"
+   "checked": "2026-12-20"
   }
  ],
  "faq": [
