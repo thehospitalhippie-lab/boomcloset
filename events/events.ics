@@ -4,28 +4,8 @@ PRODID:-//Golden Soul Circus//Nashville events//EN
 X-WR-CALNAME:Nashville death-positive & grief events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:brentwood-umc-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261220T090959Z
-DTSTART;TZID=America/Chicago:20261220T160000
-DTEND;TZID=America/Chicago:20261220T170000
-SUMMARY:The Longest Night Service (Brentwood United Methodist Church)
-LOCATION:Chapel\, Brentwood United Methodist Church\, 309 Franklin Road\, Brentwood\, TN 37027
-DESCRIPTION:A service of healing and hope near the winter solstice for anyone facing loss\, life changes or illness that make the holidays hard\, with optional Communion and candle lighting. Source: https://bumc.net/advent
-URL:https://bumc.net/advent
-END:VEVENT
-BEGIN:VEVENT
-UID:fpc-nashville-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261220T090959Z
-DTSTART;TZID=America/Chicago:20261220T183000
-DTEND;TZID=America/Chicago:20261220T193000
-SUMMARY:Longest Night Service (First Presbyterian Church Nashville)
-LOCATION:Sanctuary\, First Presbyterian Church Nashville\, 4815 Franklin Pike\, Nashville\, TN 37220
-DESCRIPTION:A quiet service of worship\, prayer and scripture near the longest night of the year\, for anyone carrying darkness into the holidays. Source: https://fpcnashville.org/ministry/advent
-URL:https://fpcnashville.org/ministry/advent
-END:VEVENT
-BEGIN:VEVENT
 UID:dpc-nashville-longest-night-2026@goldensoulcircus.org
-DTSTAMP:20261220T090959Z
+DTSTAMP:20261221T065358Z
 DTSTART;TZID=America/Chicago:20261221T180000
 DTEND;TZID=America/Chicago:20261221T190000
 SUMMARY:The Longest Night: A Service of Hope and Healing (The Downtown Presbyterian Church)
@@ -35,7 +15,7 @@ URL:https://dpchurch.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:larkspur-death-over-donuts-wintering-2027@goldensoulcircus.org
-DTSTAMP:20261220T090959Z
+DTSTAMP:20261221T065358Z
 DTSTART;TZID=America/Chicago:20270121T110000
 DTEND;TZID=America/Chicago:20270121T120000
 SUMMARY:Death Over Donuts: Wintering (Larkspur Conservation)

@@ -1,0 +1,163 @@
+{
+  "code": "SC",
+  "status": "verified",
+  "form": {
+    "title": "South Carolina Health Care Power of Attorney (PDF), posted by the South Carolina Department on Aging",
+    "url": "https://aging.sc.gov/sites/default/files/documents/Legal/SCHealthCarePowerOfAttorney.pdf",
+    "source": "hcpoa_form"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "The South Carolina Department on Aging's Legal Assistance page links to a South Carolina Health Care Power of Attorney form in English, posted on the Department's website, that you can download.",
+      "source": "aging_legal"
+    },
+    {
+      "id": "who",
+      "label": "Who can make a health care power of attorney",
+      "text": "Under South Carolina's health care power of attorney law, a principal (the person making it) must be eighteen years of age or older and of sound mind.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "hcpoa_form",
+      "label": "Using the state's form",
+      "text": "A health care power of attorney signed on or after January 1, 2007, must be substantially in the form set out in Section 62-5-504. It is still valid if you don't initial any of the choices in Sections 4, 6 or 7 of the form, or if you don't name successor agents.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign a health care power of attorney",
+      "text": "It must be dated and signed by you, or signed in your name by another person in your presence and by your direction. It must also state the name and address of your agent.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "witnesses",
+      "label": "Witnesses for a health care power of attorney",
+      "text": "At least two people must sign it as witnesses. Each must have witnessed either your signing or your acknowledgment of your signature. Each witness must state in a declaration that, at the time it is signed and to the extent the witness knows: they are not related to you by blood, marriage or adoption, either as a spouse, lineal ancestor, descendant of your parents, or spouse of any of them; they are not directly financially responsible for your medical care; they are not entitled to a portion of your estate when you die under a will of yours then existing or as an heir by intestate succession; they are not a beneficiary of a life insurance policy of yours; and they are not appointed as your health care agent or successor health care agent in the document. The declaration also states that no more than one witness is an employee of a health facility in which you are a patient, that no witness is your attending physician or an employee of your attending physician, and that no witness has a claim against your estate when you die.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "notary",
+      "label": "Notary for a health care power of attorney",
+      "text": "The Department on Aging's form has a notary acknowledgment section, and the form says that section is optional and not required.",
+      "source": "hcpoa_form"
+    },
+    {
+      "id": "agent",
+      "label": "Who can be your agent",
+      "text": "Your health care agent must be an individual who is eighteen years of age or older and of sound mind. Your agent may not be a health care provider, or an employee of a provider, with whom you have a provider-patient relationship when you sign; an employee of a nursing care facility where you live; or a spouse of that provider or employee. That limit doesn't apply if the provider, employee or spouse is your relative.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "when",
+      "label": "When your agent steps in",
+      "text": "The statutory form creates a durable power of attorney that is effective upon, and only during, any period of mental incompetence. The exception is the form's paragraph on access to your health information, which is effective whether or not you are mentally competent.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind about a health care power of attorney",
+      "text": "The statutory form says you have the right to revoke the document, and end your agent's authority, by informing either your agent or your health care provider orally or in writing.",
+      "source": "sc_t62c5"
+    },
+    {
+      "id": "copies",
+      "label": "Copies of a health care power of attorney",
+      "text": "The Department on Aging's form says to discuss the document with your agent and your physician and give each a signed copy. It also says that if you are in a health care facility or a nursing care facility, a copy should be included in your medical record.",
+      "source": "hcpoa_form"
+    },
+    {
+      "id": "living_will",
+      "label": "What a living will does",
+      "text": "South Carolina's living will is called a Declaration of a Desire for a Natural Death. In it you direct that life-sustaining procedures be withheld or withdrawn, so you may die naturally with only medication or medical procedures necessary to provide comfort care, if two physicians who have personally examined you (one of them your attending physician) certify a terminal condition and determine your death could occur within a reasonably short time without those procedures, or certify that you are in a state of permanent unconsciousness, and the procedures would serve only to prolong the dying process.",
+      "source": "sc_t44c77"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to sign a living will",
+      "text": "A declaration must be dated and signed by you in the presence of an officer authorized to administer oaths and in the presence of two witnesses. One of the two witnesses may be the officer. The two witnesses must sign an affidavit that goes with the declaration, and at least one of them must swear to it.",
+      "source": "sc_t44c77"
+    },
+    {
+      "id": "ombudsman",
+      "label": "If you live in a hospital or nursing care facility",
+      "text": "If you are a patient in a hospital or a resident in a nursing care facility when you sign the declaration, one of the two witnesses must be an ombudsman designated by the State Ombudsman.",
+      "source": "sc_t44c77"
+    },
+    {
+      "id": "witnesses_lw",
+      "label": "Who can't witness a living will",
+      "text": "Each witness must be someone who is not related to you by blood, marriage or adoption, either as a spouse, lineal ancestor, descendant of your parents, or spouse of any of them; not directly financially responsible for your medical care; not entitled to a portion of your estate when you die under a will of yours then existing or as an heir by intestate succession; not a beneficiary of a life insurance policy of yours; not your attending physician or an employee of your attending physician; and not a person who has a claim against a portion of your estate. No more than one witness may be an employee of a health facility in which you are a patient. One of the two witnesses may be the officer authorized to administer oaths, if that person also meets these witness rules.",
+      "source": "sc_t44c77"
+    },
+    {
+      "id": "change_lw",
+      "label": "Changing your mind about a living will",
+      "text": "The statutory declaration form lists these ways to revoke it: defacing, tearing, obliterating or otherwise destroying it; a written revocation you sign and date; an oral expression of your intent to revoke it; or signing another declaration at a later time. An agent you name on the form to revoke it may do so only if you are incompetent to do so. A revocation is not effective until it is communicated to your attending physician.",
+      "source": "sc_t44c77"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (POST)",
+      "text": "South Carolina's Physician Orders for Scope of Treatment (POST) Act sets up a POST form, a document for use as part of advance care planning. Its use is limited to patients diagnosed with a serious illness, and signing one is voluntary.",
+      "source": "sc_t44c80"
+    }
+  ],
+  "not_stated": [
+    "The consequence clause of the statutory form's paragraph on a spouse-agent who is divorced or separated (only the opening words were read), so no divorce rule is stated on the page.",
+    "A separate statute section on revoking a health care power of attorney (none found in 62-5-503 to 62-5-510 as read; the page relies on the statutory form's revocation paragraph). 62-5-511 and later sections weren't read.",
+    "Health care powers of attorney signed before January 1, 2007, and documents from other states (62-5-502(b) was read only in part).",
+    "The independent check read 44-77-40(2)'s witness list verbatim; the page cites the statute for every living will rule. The Department on Aging's declaration PDF (Rev. 6/91) was read by Yeha but isn't linked or cited for a rule (not reachable by the checker through search; the Department's page links its English living will to eforms.com).",
+    "Revocation by another person relaying your oral revocation, and the agent's written or oral revocation details in 44-77-80 beyond the form's lines.",
+    "The State Ombudsman's current agency (the statute and form still say Office of the Governor); not stated on the page.",
+    "The Department on Aging page links the living will and the Spanish health care power of attorney to non-state hosts (not used). GetCareSC (Department on Aging) statements on notary and witnesses were read but not used.",
+    "Whether a living will and health care power of attorney can be combined, Five Wishes, remote or electronic witnessing, DNR/EMS orders, any state registry, notary fees.",
+    "2025-26 bills seen (S. 862, adds 44-17-412; H. 4388, adds 44-6-75; S. 146, amends 44-81-40) don't amend 62-5-503, 62-5-504 or Title 44 Chapter 77.",
+    "The 62-5-503(b) default on nutrition and hydration if neither Section 7 statement is marked (found by the independent check; not stated on the page)."
+  ],
+  "sources": {
+    "sc_t62c5": {
+      "title": "South Carolina Code of Laws, Title 62, Article 5 (South Carolina Probate Code: Protection of Persons Under Disability and Their Property), Part 5: sections 62-5-501, 62-5-502, 62-5-503 and 62-5-504 (statutory Health Care Power of Attorney form)",
+      "url": "https://www.scstatehouse.gov/code/t62c005",
+      "read": "2026-12-21",
+      "note": "62-5-503(a)(1)-(4) and (b) and the 62-5-504 form paragraphs read as short verbatim quotes (offset 100000). History of 62-5-504 ends with 2016 Act No. 279 (S.778), eff January 1, 2017."
+    },
+    "sc_t44c77": {
+      "title": "South Carolina Code of Laws, Title 44, Chapter 77 (Death With Dignity Act): sections 44-77-40, 44-77-50 and 44-77-80",
+      "url": "https://www.scstatehouse.gov/code/t44c077.php",
+      "read": "2026-12-21",
+      "note": "44-77-40(2)-(4) and the 44-77-50 statutory form (what the declaration directs, the witness affidavit, the revocation instructions) and 44-77-80 read as short verbatim fragments; the independent check read the 44-77-40(2) witness list and the 44-77-50 form verbatim. History of 44-77-40 and 44-77-50 ends with 1991 Act No. 149."
+    },
+    "sc_t44c80": {
+      "title": "South Carolina Code of Laws, Title 44, Chapter 80 (Physician Orders for Scope of Treatment (POST) Act): sections 44-80-10 and 44-80-80",
+      "url": "https://www.scstatehouse.gov/code/t44c080",
+      "read": "2026-12-21"
+    },
+    "aging_legal": {
+      "title": "Legal Assistance for older adults, South Carolina Department on Aging",
+      "url": "https://aging.sc.gov/node/24",
+      "read": "2026-12-21"
+    },
+    "hcpoa_form": {
+      "title": "South Carolina Health Care Power of Attorney (form PDF), South Carolina Department on Aging",
+      "url": "https://aging.sc.gov/sites/default/files/documents/Legal/SCHealthCarePowerOfAttorney.pdf",
+      "read": "2026-12-21"
+    },
+    "lw_form": {
+      "title": "Declaration of a Desire for a Natural Death (SC Code of Laws Sec. 44-77-10, Rev. 6/91), form PDF on the South Carolina Department on Aging's website",
+      "url": "https://aging.sc.gov/sites/default/files/documents/Legal/SCLivingWill2000.pdf",
+      "read": "2026-12-21",
+      "note": "Read by Yeha; the independent check couldn't reach it by search, and the Department's Legal Assistance page links its English living will to a non-state host, so the page's living will facts cite the statute instead and the page doesn't link this file."
+    }
+  },
+  "verified": {
+    "date": "2026-12-21",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-21",
+      "result": "pass",
+      "notes": "Separate agent read S.C. Code 62-5-501 to 62-5-504 (scstatehouse.gov code t62c005), 44-77-40, 44-77-50 and 44-77-80 (t44c077), 44-80-10 and 44-80-80 (t44c080), the Department on Aging's Legal Assistance page and its Health Care Power of Attorney PDF. First pass 12/16 PASS, 4 NEEDS REWORD: copies (dropped 'if you are in a health care facility or a nursing care facility'), witnesses_lw (form's notary-as-witness line not in the statutory form; re-cited to 44-77-40), and living_will/ombudsman/change_lw re-cited from the Department's declaration PDF (not reachable by the checker by search) to the statute, ombudsman reworded to the statute's 'patient in a hospital or a resident in a nursing care facility'; plus prose fixes (officer may be one of the two witnesses, medical-record condition, 'see' not 'hear' an acknowledgment, removed an unsupported notary-block line, 'health facility'). Second pass all 6 changed facts PASS; two optional nits applied ('personally examined', estate clause wording)."
+    }
+  }
+}
