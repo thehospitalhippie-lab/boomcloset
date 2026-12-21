@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -95,7 +95,7 @@
    "caveat": "The church's home page lists the service for December 21, 2026, 6–7 p.m., but doesn't say where in the building it's held, whether it's streamed, or the cost. Confirm with the church before you go.",
    "source_url": "https://dpchurch.com/",
    "source_title": "The Downtown Presbyterian Church: events",
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "confidence": "official"
   },
   {
@@ -114,7 +114,7 @@
    "caveat": "Larkspur's Eventbrite listing shows \"Thu, Jan 21 • 11:00 AM\" with no year; Jan. 21 falls on a Thursday in 2027. Confirm on the listing before you go.",
    "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
    "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "confidence": "listing",
    "host_url": "https://www.eventbrite.com/o/larkspur-conservation-58158156153"
   }
@@ -138,11 +138,11 @@
    "host": "Larkspur Conservation",
    "type": "death-cafe",
    "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the Eventbrite listing shows no year; Jan. 21 is a Thursday in 2027). No other Death Over Donuts date was posted as of Dec 18.",
+   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the Eventbrite listing shows no year; Jan. 21 is a Thursday in 2027). No other Death Over Donuts date was posted as of Dec 21.",
    "contact": "Eventbrite: Larkspur Conservation",
    "source_url": "https://www.eventbrite.co.uk/o/larkspur-conservation-58158156153",
    "source_title": "Larkspur Conservation (Eventbrite organizer page)",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "until-death-last-chapter",
