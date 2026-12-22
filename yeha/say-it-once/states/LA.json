@@ -93,7 +93,7 @@
     }
   ],
   "not_stated": [
-    "The Secretary of State's Living Will Declaration Form PDF (sos.la.gov PublishedDocuments) failed WebFetch with robots_disallowed, so its wording, witness statement and instructions weren't read; the page links the Secretary of State's registries page instead.",
+    "The Secretary of State's Living Will Declaration Form PDF failed WebFetch with robots_disallowed at the lower-case sos.la.gov URL during the run; on a retry the same day the upper-case search result (www.SOS.la.gov/OurOffice/PublishedDocuments/LivingWillDeclarationForm.pdf) loaded: '\"LIVING WILL\" DECLARATION (R.S. 40:1151 et. sec.)', Rev. 01/2018, witness statement matching 40:1151.2(C), registration by mail. Not yet cited for any fact (not independently checked); the page links the registries page. At the re-check, consider citing it and linking it as the form.",
     "A minimum age as a number (40:1151.1 as read doesn't define 'adult'), and what happens if you can't sign the declaration yourself.",
     "Health care powers of attorney or mandates under the Louisiana Civil Code (arts. 2985 and following) and their form rules; not read, so not stated.",
     "Registry and revocation fees (not stated, by rule), the do-not-resuscitate bracelet details, and the Secretary of State's mailing instructions.",
