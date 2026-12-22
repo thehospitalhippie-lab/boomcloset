@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -114,7 +114,7 @@
    "caveat": "Larkspur's Eventbrite listing shows \"Thu, Jan 21 • 11:00 AM\" with no year; Jan. 21 falls on a Thursday in 2027. Confirm on the listing before you go.",
    "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
    "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "confidence": "listing",
    "host_url": "https://www.eventbrite.com/o/larkspur-conservation-58158156153"
   }
@@ -138,11 +138,11 @@
    "host": "Larkspur Conservation",
    "type": "death-cafe",
    "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the Eventbrite listing shows no year; Jan. 21 is a Thursday in 2027). No other Death Over Donuts date was posted as of Dec 21.",
+   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the Eventbrite listing shows no year; Jan. 21 is a Thursday in 2027). No other Death Over Donuts date was posted as of Dec 22.",
    "contact": "Eventbrite: Larkspur Conservation",
    "source_url": "https://www.eventbrite.co.uk/o/larkspur-conservation-58158156153",
    "source_title": "Larkspur Conservation (Eventbrite organizer page)",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "id": "until-death-last-chapter",
@@ -150,11 +150,11 @@
    "host": "Until Death Doulas",
    "type": "talk",
    "schedule": "A book club for the morbidly curious, led by Megan Morano of Until Death Doulas, with Alive Hospice and The BookShop. Meets at The BookShop, 1043 West Eastland Ave, East Nashville, and also in Goodlettsville and Murfreesboro. Buy the month's book to join.",
-   "next": "Until Death Doulas' Events & Gatherings page, checked Dec 19, lists The Last Chapter Book Club on Thursday, Feb. 5, 6-7 p.m., entering through The BookShop, 1043 West Eastland Ave (Hanna Bee Coffee is closed), with no year shown; Feb. 5 fell on a Thursday in 2026, so confirm with the organizers. Joining asks that you buy the club's book from The BookShop. No December date is posted.",
+   "next": "Until Death Doulas' Events & Gatherings page, checked Dec 22, lists The Last Chapter Book Club on Thursday, Feb. 5, 6-7 p.m., entering through The BookShop, 1043 West Eastland Ave (Hanna Bee Coffee is closed), with no year shown; Feb. 5 fell on a Thursday in 2026, so confirm with the organizers. Joining asks that you buy the club's book from The BookShop. No December date is posted.",
    "contact": "Until Death Doulas Events & Gatherings page",
    "source_url": "https://untildeathdoulas1.squarespace.com/events-services",
    "source_title": "Until Death Doulas: Events & Gatherings",
-   "checked": "2026-12-19"
+   "checked": "2026-12-22"
   },
   {
    "id": "nashville-mortal-matters",
@@ -162,11 +162,11 @@
    "host": "Nashville Mortal Matters (Meetup)",
    "type": "death-cafe",
    "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
-   "next": "No upcoming date was posted as of Dec 18; the newest Dying to Discuss listing found on Ticket Tailor was a dinner edition on Feb. 9, 2026, and the Meetup page still returned \"Group not found\" when checked Dec 18.",
+   "next": "No upcoming date was posted as of Dec 22; the newest Dying to Discuss listing found on Ticket Tailor was a dinner edition on Feb. 9, 2026, and the Meetup page still returned \"Group not found\" when checked Dec 22.",
    "contact": "Meetup: Nashville Mortal Matters",
    "source_url": "https://www.meetup.com/nashville-mortal-matters",
    "source_title": "Nashville Mortal Matters on Meetup",
-   "checked": "2026-12-18"
+   "checked": "2026-12-22"
   },
   {
    "id": "griefshare-nashville",
