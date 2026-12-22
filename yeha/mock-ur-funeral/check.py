@@ -11,7 +11,7 @@ Checks each guide source against the Page rules in YEHA.md:
 - body is 400-800 words
 - says "ceremony, not therapy"
 - links to booking (the Tally form, BOOK below) in the built page, and no leftover on-site #book links
-- states no price other than the live offer ($125, $250 or $500) or the $8,300 NFDA funeral median
+- states no price other than the live offer ($125, $250, $500, or $750 for workplaces) or the $8,300 NFDA funeral median
 - no unfinished placeholders ([Insert ...], TODO, TK, lorem) and no medical/legal advice phrasing
 - every outside link is https
 - the built page exists, is in sitemap.xml and is linked from the guides index
@@ -69,8 +69,8 @@ def main():
         if not re.search(r"ceremony,? not therapy", body, re.I):
             problems.append(f'{name}: missing "ceremony, not therapy"')
         for price in set(re.findall(r"\$\s?(\d[\d,]*)", body)):
-            if price.replace(",", "") not in {"125", "250", "500", "8300"}:
-                problems.append(f"{name}: states ${price}; the live offer is $125, $250 or $500")
+            if price.replace(",", "") not in {"125", "250", "500", "750", "8300"}:
+                problems.append(f"{name}: states ${price}; the live offer is $125, $250, $500, or $750 for workplaces")
         if PLACEHOLDER.search(body):
             problems.append(f"{name}: unfinished placeholder: {PLACEHOLDER.search(body).group(0)}")
         if ADVICE.search(body):

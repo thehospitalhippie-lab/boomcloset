@@ -148,10 +148,12 @@ Every guest chooses how far in they go, from <b>All in</b> to <b>witness only</b
 {art.occasion_cards()}
 
 <h2>What it costs</h2>
-<p>Teams, member events and groups start with <b>The Full Send-Off</b>: $500 for 90 minutes and up to 30 guests, with all
-three acts, a closing sound bath and a keepsake video. Groups over 30 get a custom quote. Smaller bookings can choose the
-Mock (ur) Funeral ($250, up to 15 guests) or The Wake-Up Call ($125, up to 4 people). A sliding scale is available, and
-every booking includes <a href="/find-your-words/">Find Your Words</a>, a guided prep page for the host and every guest.
+<p><b>The Full Send-Off</b> is 90 minutes at your space for up to 30 guests, with all three acts, a closing sound bath and a
+keepsake video. It's $750 for workplaces, healthcare teams and conferences, and $500 for private parties, member nights,
+nonprofits and congregations. Need a room too? Weeknight group packages with the space included start at $1,500. Groups
+over 30 get a custom quote.</p>
+<p>Smaller private parties can choose the Mock (ur) Funeral ($250, up to 15 guests) or The Wake-Up Call ($125, up to 4
+people). Families and community groups can ask about our sliding scale, and every booking includes <a href="/find-your-words/">Find Your Words</a>, a guided prep page for the host and every guest.
 Full-price sessions help fund free and reduced-price sessions for families who can't pay full rate, so every event you
 host helps someone else say goodbye too.</p>
 
@@ -179,7 +181,7 @@ def main():
             f'<p class="eyebrow"><a href="/mock-ur-funeral/guides/">Mock (ur) Funeral guides</a></p>\n'
             f"<h1>{html.escape(g['title'])}</h1>\n"
             + markdown.markdown(g["body"])
-            + '\n<p><a class="btn" href="/mock-ur-funeral/#book">Book a Mock (ur) Funeral · from $125</a></p>'
+            + f'\n<p><a class="btn" href="/mock-ur-funeral/#book">{html.escape(g.get("button", "Book a Mock (ur) Funeral · from $125"))}</a></p>'
             + '\n<h2>More ways to say goodbye</h2>\n' + art.occasion_cards(skip=g["slug"])
             + '\n<p><a href="/mock-ur-funeral/guides/">See all ideas &amp; guides →</a></p>\n' + art.partner_strip()
         )

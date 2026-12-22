@@ -3,6 +3,7 @@ title: A team offsite activity nobody's done: the mock funeral
 description: Tired of escape rooms and trust falls? A Mock (ur) Funeral team offsite in Nashville: a toast, a roast and a goodbye to the way you used to work.
 seo_title: Unique Team Building in Nashville: A Mock Funeral
 date: 2026-11-24
+button: Book The Full Send-Off
 ---
 
 Your team has done the escape room. They've done the cooking class, the scavenger hunt and the trivia night
@@ -60,9 +61,9 @@ schedule.
 
 ## What it costs and what's included
 
-Teams and workplaces start with The Full Send-Off: $500 for 90 minutes and up to 30 guests, with all three
-acts, a closing sound bath and a keepsake video. Groups over 30 get a custom quote, and a sliding scale is
-available. Every booking includes **Find Your Words**, a guided prep
+Workplaces book The Full Send-Off: $750 for 90 minutes and up to 30 guests, with all three acts, a closing
+sound bath and a keepsake video. Nonprofit teams pay $500. Groups over 30 get a custom quote.
+Every booking includes **Find Your Words**, a guided prep
 page you can share with every guest, so your team shows up with real toasts instead of "great
 collaborator." Full-price sessions help fund free and reduced-price sessions for families who can't pay
 full rate, so your offsite does a little good outside the office too.
