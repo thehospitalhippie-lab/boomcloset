@@ -1,0 +1,145 @@
+{
+  "code": "LA",
+  "status": "verified",
+  "form": {
+    "title": "Louisiana Secretary of State, End of Life Registries page (links the Living Will Declaration Form)",
+    "url": "https://www.sos.la.gov/OurOffice/EndOfLifeRegistries",
+    "source": "sos_registries"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "The Louisiana Secretary of State's End of Life Registries page offers a Living Will Declaration Form that you can download and print.",
+      "source": "sos_registries"
+    },
+    {
+      "id": "form_optional",
+      "label": "The law's sample form",
+      "text": "Louisiana law sets out an illustrative declaration form in R.S. 40:1151.2(C). The statute says the declaration may, but need not, be in that form.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "who",
+      "label": "Who can make a declaration (living will)",
+      "text": "Any adult person may, at any time, make a written declaration directing the withholding or withdrawal of life-sustaining procedures in the event that person should have a terminal and irreversible condition.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign a written declaration",
+      "text": "A written declaration must be signed by you (the declarant) in the presence of two witnesses.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "oral",
+      "label": "Oral or nonverbal declarations",
+      "text": "An adult may also make an oral or nonverbal declaration, in the presence of two witnesses, by any nonwritten means of communication at any time after the diagnosis of a terminal and irreversible condition.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness",
+      "text": "Louisiana's law defines a witness as a competent adult who is not related to the declarant by blood or marriage, and who would not be entitled to any portion of the declarant's estate upon the declarant's death.",
+      "source": "la_1151_1"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "R.S. 40:1151.2 requires two witnesses for a written declaration. Its signing rule and its illustrative form do not mention a notary.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "agent",
+      "label": "Naming someone to decide",
+      "text": "The declaration may include a designation of another person to make the treatment decision for you, should you be diagnosed as having a terminal and irreversible condition and be comatose, incompetent, or otherwise mentally or physically incapable of communication.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "copies",
+      "label": "Telling your doctor",
+      "text": "It is your responsibility to notify your attending physician that a declaration has been made. If you are comatose, incompetent, or otherwise mentally or physically incapable of communication, any other person may notify the physician. A physician who is notified must make the declaration, or a copy of it if written, a part of your medical record.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "registry",
+      "label": "The Secretary of State's registry",
+      "text": "The Secretary of State keeps a declaration registry. You, or your attorney if you authorize it, may register the original, a multiple original, or a certified copy of the declaration.",
+      "source": "la_1151_2"
+    },
+    {
+      "id": "registry_fee",
+      "label": "Registry fees",
+      "text": "The Secretary of State's End of Life Registries page lists a fee to register a declaration and a fee to file a notice of revocation.",
+      "source": "sos_registries"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "You may revoke a declaration at any time, without regard to your mental state or competency: by destroying it (cancelling, defacing, burning, tearing or otherwise), yourself or by some person in your presence and at your direction; by a written revocation that expresses your intent to revoke and that you sign and date; or by an oral or nonverbal expression of your intent to revoke. A revocation becomes effective upon communication to your attending physician.",
+      "source": "la_1151_3"
+    },
+    {
+      "id": "change_registry",
+      "label": "Revoking a registered declaration",
+      "text": "If your declaration is registered with the Secretary of State, it may be revoked by filing a written notice of revocation in that office.",
+      "source": "la_1151_3"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (LaPOST)",
+      "text": "Louisiana law sets up the Louisiana Physician Order for Scope of Treatment (LaPOST): signed physician orders on a standardized form that document the wishes of a qualified patient. The law says its provisions are permissive and voluntary.",
+      "source": "la_1155_1"
+    }
+  ],
+  "not_stated": [
+    "The Secretary of State's Living Will Declaration Form PDF (sos.la.gov PublishedDocuments) failed WebFetch with robots_disallowed, so its wording, witness statement and instructions weren't read; the page links the Secretary of State's registries page instead.",
+    "A minimum age as a number (40:1151.1 as read doesn't define 'adult'), and what happens if you can't sign the declaration yourself.",
+    "Health care powers of attorney or mandates under the Louisiana Civil Code (arts. 2985 and following) and their form rules; not read, so not stated.",
+    "Registry and revocation fees (not stated, by rule), the do-not-resuscitate bracelet details, and the Secretary of State's mailing instructions.",
+    "Declarations made for someone else (40:1151.4 and related sections), declarations for minors, out-of-state documents, mental health directives, remote witnessing.",
+    "Who may complete or sign a LaPOST form and the 40:1155.2 'qualified patient' definition beyond what's quoted in 40:1155.1; LaPOST form itself not read.",
+    "Acts 2025, No. 342 (SB 134) amended only 40:1151.1(6) (health care provider definition) and 40:1231.1; it doesn't touch the witness definition or 40:1151.2. The 2026 Regular Session Act index on legis.la.gov showed no Act on living wills, life-sustaining declarations, LaPOST or health care mandates in the portion read (characters 0-400000 of ~485000).",
+    "legis.la.gov also serves R.S. 40:1151.2 at d=964263; Yeha's stored copy of it showed a shorter history note (Acts 2005 No. 447 only), while d=964664 (cited) shows the full history through Acts 2005 No. 447 with the same subsection A text.",
+    "The good-faith reliance rule for registered declarations in 40:1151.3 (seen only as a WebFetch summary) and the physician's or facility's option to check the registry in 40:1151.2(B)."
+  ],
+  "sources": {
+    "la_1151_1": {
+      "title": "Louisiana Revised Statutes, R.S. 40:1151.1, Definitions (declarations concerning life-sustaining procedures)",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=964663&p=y",
+      "read": "2026-12-22",
+      "note": "'Witness' definition read as short verbatim pieces; history note ends Acts 2025, No. 342, §1."
+    },
+    "la_1151_2": {
+      "title": "Louisiana Revised Statutes, R.S. 40:1151.2, Making of declaration; notification; illustrative form; registry; issuance of do-not-resuscitate identification bracelets",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=964664",
+      "read": "2026-12-22",
+      "note": "Subsections A, B(1)-(3), C(1) and D(1)(a) read as short verbatim pieces. History: Acts 1984 No. 382 through Acts 2005 No. 447; redesignated from R.S. 40:1299.58.3 by HCR 84 of 2015."
+    },
+    "la_1151_3": {
+      "title": "Louisiana Revised Statutes, R.S. 40:1151.3, Revocation of declaration",
+      "url": "https://www.legis.la.gov/Legis/LawPrint.aspx?d=964665",
+      "read": "2026-12-22",
+      "note": "History: Acts 1984 No. 382, Acts 1985 No. 187, Acts 1991 No. 194; redesignated from R.S. 40:1299.58.4."
+    },
+    "la_1155_1": {
+      "title": "Louisiana Revised Statutes, R.S. 40:1155.1, Legislative purpose, findings, and intent (Louisiana Physician Order for Scope of Treatment)",
+      "url": "https://legis.la.gov/Legis/LawPrint.aspx?d=964685",
+      "read": "2026-12-22"
+    },
+    "sos_registries": {
+      "title": "End of Life Registries, Louisiana Secretary of State",
+      "url": "https://www.sos.la.gov/OurOffice/EndOfLifeRegistries",
+      "read": "2026-12-22"
+    }
+  },
+  "verified": {
+    "date": "2026-12-22",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-22",
+      "result": "pass",
+      "notes": "Separate agent read R.S. 40:1151.1, 40:1151.2, 40:1151.3 and 40:1155.1 on legis.la.gov and the Secretary of State's End of Life Registries page on sos.la.gov. All 13 facts PASS on first pass with short verbatim quotes. Prose fixes applied: description 'heirs' broadened to 'entitled to your estate'; decision-maker conditions stated in full; oral declaration tied to 'after the diagnosis'; who may notify the physician given all three conditions; physician 'must' make it part of the record; destruction by another person at your direction; LaPOST 'voluntary'; footer's unsourced Civil Code mention removed; registry fee mentioned without amounts (new registry_fee fact, from the checker's quotes of the SOS page)."
+    }
+  }
+}
