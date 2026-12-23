@@ -2639,15 +2639,16 @@ document.querySelectorAll('.js-close-panel').forEach(function(b){
     var order = {name:full, first:full.split(/\s+/)[0], email:v, decks:qty, price:choice().dataset.price, also:also};
     error.hidden = true; error.textContent = '';
     btn.disabled = true; sending.textContent = 'Saving your pre-order…';
-    var timer;
+    /* the mail service can take 40 seconds or more to answer, so say so and wait it out */
+    var timer, slow = setTimeout(function(){ sending.textContent = 'Still saving. This can take up to a minute, so please keep this page open.'; }, 5000);
     Promise.race([
       window.gscSend((updated ? 'Deck pre-order, UPDATED — ' : 'Deck pre-order — ') + (full || v), {
         'Name': full, 'email': v, 'Decks': qty, 'Price': order.price,
         'Also interested in': also.join(', ') || 'None', '_honey': form.elements._honey.value
       }, v),
-      new Promise(function(_, no){ timer = setTimeout(function(){ no(new Error('Timed out')); }, 25000); })
+      new Promise(function(_, no){ timer = setTimeout(function(){ no(new Error('Timed out')); }, 120000); })
     ]).then(function(){ updated = true; showThanks(order); }, function(){ showError(order); })
-      .then(function(){ clearTimeout(timer); btn.disabled = false; sending.textContent = ''; });
+      .then(function(){ clearTimeout(timer); clearTimeout(slow); btn.disabled = false; sending.textContent = ''; });
   });
 
   $('deckEdit').addEventListener('click', function(){
