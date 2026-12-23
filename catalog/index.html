@@ -287,7 +287,7 @@ var SETTINGS = {
 };
 var A = "https://claude.ai/artifact/";
 
-/* status: open | book | soon.  preview: claude.ai id.  site: path in the repo once copied there.
+/* status: open | book | preorder (needs order: url) | soon.  preview: claude.ai id.  site: path in the repo once copied there.
    extra: more buttons [label, url].  facts: short specs.  points: bullets. */
 var CATALOG = [
  { id:"ceremonies", name:"Ceremonies & celebrations", sub:"Book us for the moments that matter, the sad ones and the silly ones.", color:"var(--rouge)", icon:"balloon",
@@ -361,7 +361,7 @@ var CATALOG = [
      { id:"tmsk", name:"Take Me Seriously Kit", status:"open", preview:"HaQ5NMsZqFR4WZhC6NAtAx", site:"take-me-seriously-kit/", line:"A kit for getting your wishes taken seriously, before anyone has to guess.", extra:[["Kit n Kaboodle (landing page)", A+"H1imJd5nBcubbJf2ksgS98", "kit-n-kaboodle/"]] }
    ]},
    { name:"Card decks", items:[
-     { id:"talk-deck", name:"Know It, Own It, Say No", status:"soon", line:"Fifteen hand-painted, handwritten questions in five suits: Earth, Water, Fire, Air and Star. Solve for d.", facts:["15 cards","Printed to order"] },
+     { id:"talk-deck", name:"Know It, Own It, Say No", status:"preorder", order:"https://goldensoulcircus.org/#deck", line:"Fifteen hand-painted, handwritten questions in five suits: Earth, Water, Fire, Air and Star. Solve for d.", facts:["15 cards","Printed to order","$38, free US shipping"] },
      { id:"openers", name:"HH Openers & Flip Side cards", status:"soon", line:"Light questions to open a room, and two-sided cards that go one layer deeper. Also a wall calendar." }
    ]}
  ]},
@@ -412,7 +412,7 @@ var ICONS = {
   compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
   heart:'<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>'
 };
-var STATUS = { open:["st-open","Open now"], book:["st-book","Bookable"], preview:["st-preview","Preview"], soon:["st-soon","Coming soon"], hold:["st-preview","Independent resource"] };
+var STATUS = { open:["st-open","Open now"], book:["st-book","Bookable"], preorder:["st-open","Pre-order now"], preview:["st-preview","Preview"], soon:["st-soon","Coming soon"], hold:["st-preview","Independent resource"] };
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function listUrl(id){ return SETTINGS.emailList + "?interest=" + encodeURIComponent(id || "general") + "&source=catalog"; }
@@ -424,6 +424,7 @@ function linkFor(path, previewId, fullPreview){
 function ext(url){ return /^https?:/.test(url) && url.indexOf("claude.ai") === -1; }
 
 function actionsFor(it){
+  if (it.status === "preorder") return '<a class="btn btn--primary btn--sm" href="'+esc(it.order)+'">Pre-order</a>';
   var out = [], main = linkFor(it.site, it.preview);
   var openLabel = (it.status === "preview" && it.book) ? "Try the preview" : it.status === "book" ? "See details" : it.status === "open" ? "Open it" : "Take a peek";
   if (main && it.status !== "soon" && !(it.status === "hold" && SETTINGS.mode === "site")) out.push('<a class="btn '+(it.book?'btn--outline':'btn--primary')+' btn--sm" href="'+esc(main)+'">'+openLabel+'</a>');
@@ -439,6 +440,7 @@ function actionsFor(it){
 }
 function howFor(it){
   var main = linkFor(it.site, it.preview);
+  if (it.status === "preorder") return "Nothing is charged today. When it's ready, we'll email you a link to pay and add your shipping address.";
   if (it.status === "hold") return "Run independently by one of our founders, so it isn't linked from this site yet. We'll add the link once our board has reviewed it. Leave your email and we'll write when it's listed.";
   if (it.status === "soon") return "Still in the oven. Get it by email and we'll write when it opens.";
   if (it.status === "preview" && it.book) return "Try the Toast free. Send a request for a Mock (ur) Funeral and we'll send your private link to the full version once it's booked.";
@@ -453,7 +455,7 @@ function render(){
     s.items = s.items.filter(function(it){ return it.publicSite !== false; });
     s.items.forEach(function(it){ if ((it.status === "open" || it.status === "preview") && !linkFor(it.site, it.preview)) it.status = "soon"; });
   }); });
-  var RANK = {open:0, book:1, preview:2, hold:2, soon:3};
+  var RANK = {open:0, preorder:0, book:1, preview:2, hold:2, soon:3};
   CATALOG.forEach(function(c){ c.shelves.forEach(function(s){ s.items = s.items.map(function(it,i){ return [it,i]; }).sort(function(a,b){ return (RANK[a[0].status]-RANK[b[0].status]) || (a[1]-b[1]); }).map(function(x){ return x[0]; }); }); });
   CATALOG.forEach(function(c, ci){
     var n = c.shelves.reduce(function(a,s){ return a + s.items.length; }, 0);

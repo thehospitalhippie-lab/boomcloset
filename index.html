@@ -909,6 +909,38 @@
   .preorder-card .reserve-row + .note{margin-top:var(--space-3);}
   .deck-thanks[hidden]{display:none;}
   .deck-thanks .title--card:focus{outline:none;}
+  /* pre-order form: real radio buttons dressed as pills, 16px fields so iPhones don't zoom in */
+  .preorder-card .field{font-size:max(16px, var(--fs-sm));}
+  .preorder-card .field[aria-invalid="true"]{border-color:var(--accent-text); background:var(--field-bg);}
+  .qty-set{border:none; margin:0 0 var(--space-5); padding:0; min-width:0;}
+  .qty-set legend{padding:0;}
+  .pill-radio{position:relative; display:inline-flex;}
+  .pill-radio input{position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer;}
+  .pill-radio .pill{display:inline-flex; align-items:center;}
+  .preorder-card .pill-radio:hover .pill{border-color:var(--text);}
+  .preorder-card .pill-radio input:checked + .pill{background:var(--btn-bg); border-color:var(--btn-bg); color:var(--btn-fg); font-weight:var(--fw-bold);}
+  .pill-radio input:focus-visible + .pill{outline:3px solid var(--focus); outline-offset:3px;}
+  @media (forced-colors:active){ .pill-radio input{position:static; opacity:1; width:20px; height:20px; margin:12px 6px 0 0;} }
+  .deck-hint{margin:var(--space-2) 0 0; color:var(--accent-text); font-weight:var(--fw-bold);}
+  .deck-hint:empty{display:none;}
+  .deck-error{margin:var(--space-5) 0 0; padding:var(--space-4); border:var(--bw-strong) solid var(--accent-text); border-radius:var(--r-sm);}
+  .deck-error[hidden]{display:none;}
+  .deck-error + .note{margin-top:var(--space-3);}
+  .deck-error p{margin:0 0 var(--space-3);}
+  .deck-trap{position:absolute; left:-9999px;}
+  /* pre-order confirmation */
+  .deck-sum{margin:var(--space-4) 0 var(--space-5); border-top:var(--bw) dashed var(--field-line);}
+  .deck-sum > div{display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 var(--space-4); padding:10px 0; border-bottom:var(--bw) dashed var(--field-line);}
+  .deck-sum > div[hidden]{display:none;}
+  .deck-sum dt{color:var(--text-soft);}
+  .deck-sum dd{margin:0; font-weight:var(--fw-bold); overflow-wrap:anywhere;}
+  .deck-thanks h4{margin:0 0 var(--space-2); font-size:var(--fs-base); font-weight:var(--fw-bold);}
+  .deck-next{margin:0 0 var(--space-5); padding-left:1.4em;}
+  .deck-next li{margin-bottom:var(--space-2);}
+  .deck-thanks .btn, .deck-error .btn, .pal-preview-cta .btn{white-space:normal; text-align:center;}   /* let long buttons wrap on small phones */
+  /* if the page's scripts can't run, FormSubmit sends the buyer back to #deckThanks */
+  .deck-thanks[hidden]:target{display:block;}
+  .preorder-card:has(.deck-thanks:target) :is(#deckIntro, #deckForm, #deckEdit){display:none;}
   .help-line p{font-size:var(--fs-sm); color:var(--text-soft); max-width:52ch;}
   .bulk-hidden[hidden]{display:none;}
 
@@ -1598,42 +1630,66 @@
         </li>
     </ul>
 
-    <div class="preorder-card">
+    <div class="preorder-card" id="preorder">
+      <div id="deckIntro">
       <h3 class="title title--card">Pre-order your deck</h3>
       <p class="preorder-price"><strong>$38</strong> · free US shipping · includes a Palliative PAL course pamphlet · made to order, about 2–3 weeks to your door</p>
-      <!-- Price set Nov 15, 2026: $38 shipped free, printed pamphlet in every order. Delivery: MakePlayingCards Standard, 9–13 business days. -->
-      <form id="deckForm" novalidate>
+      <!-- Price set Nov 15, 2026: $38 shipped free, printed pamphlet in every order. Delivery: MakePlayingCards Standard, 9–13 business days. To change the price, edit it here and on the 1 deck and 2 decks choices below. -->
+      </div>
+      <!-- action/method and the hidden fields are the backup: if scripts fail, the browser still posts the order to FormSubmit -->
+      <form id="deckForm" action="https://formsubmit.co/2ff9aa39e687d276987638ffab98fb0f" method="POST">
+        <input type="hidden" name="_subject" value="Deck pre-order">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://goldensoulcircus.org/#deckThanks">
+        <input type="hidden" name="_autoresponse" value="Your Know It, Own It, Say No pre-order is saved. Nothing has been charged. When the decks are ready, we'll email you a link to pay and add your shipping address. Golden Soul Circus, Nashville">
+        <div class="deck-trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
         <div class="contact-grid">
           <label class="field-wrap" for="dName"><span class="field-label">First name <span class="req">(optional)</span></span>
-            <input class="field" type="text" id="dName" autocomplete="given-name"></label>
-          <label class="field-wrap" for="dEmail"><span class="field-label">Email <span class="req">(required)</span></span>
-            <input class="field" type="email" id="dEmail" placeholder="you@example.com" autocomplete="email" required aria-required="true" aria-describedby="deckHint"></label>
+            <input class="field" type="text" id="dName" name="Name" autocomplete="given-name" maxlength="80"></label>
+          <div>
+            <label class="field-wrap" for="dEmail"><span class="field-label">Email <span class="req">(required)</span></span>
+              <input class="field" type="email" id="dEmail" name="email" placeholder="you@example.com" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="deckHint"></label>
+            <p class="note deck-hint" id="deckHint" aria-live="polite"></p>
+          </div>
         </div>
-        <div class="book-step" role="group" aria-labelledby="lblQty">
-          <div class="eyebrow" id="lblQty">HOW MANY DECKS?</div>
-          <div class="pill-row" id="qtyRow" role="radiogroup" aria-labelledby="lblQty">
-            <button class="pill" type="button" role="radio" aria-checked="true" data-value="1">1 deck</button>
-            <button class="pill" type="button" role="radio" aria-checked="false" data-value="2">2 decks</button>
-            <button class="pill" type="button" role="radio" aria-checked="false" data-value="3+">3 or more</button>
+        <fieldset class="qty-set" id="deckQty">
+          <legend class="eyebrow">HOW MANY DECKS?</legend>
+          <div class="pill-row">
+            <label class="pill-radio"><input type="radio" name="Decks" value="1" data-price="$38, free US shipping" checked><span class="pill">1 deck, $38</span></label>
+            <label class="pill-radio"><input type="radio" name="Decks" value="2" data-price="$76, free US shipping"><span class="pill">2 decks, $76</span></label>
+            <label class="pill-radio"><input type="radio" name="Decks" value="3+" data-price="Group price, by email"><span class="pill">3 or more</span></label>
           </div>
           <p class="note form-note" id="bulkNote" hidden>Buying for a hospice team, doula circle or grief group? We'll reply with group pricing.</p>
-        </div>
+        </fieldset>
         <fieldset class="interest-set">
           <legend class="eyebrow">ALSO EMAIL ME ABOUT (OPTIONAL)</legend>
-          <label class="check"><input type="checkbox" id="intCourse"> Palliative PAL: Home Caregiver Training, news when the full course opens</label>
-          <label class="check"><input type="checkbox" id="intOpeners"> The Openers decks: 25 lighter questions to warm up a room, and two-sided Flip Side cards that double as a wall calendar</label>
-          <label class="check"><input type="checkbox" id="intQword"> Q Word Out Loud stories, sound baths and the occasional cosmic joke</label>
+          <label class="check"><input type="checkbox" id="intCourse" name="Also: Palliative PAL course" value="Yes"> Palliative PAL: Home Caregiver Training, news when the full course opens</label>
+          <label class="check"><input type="checkbox" id="intOpeners" name="Also: Openers decks" value="Yes"> The Openers decks: 25 lighter questions to warm up a room, and two-sided Flip Side cards that double as a wall calendar</label>
+          <label class="check"><input type="checkbox" id="intQword" name="Also: Q Word Out Loud" value="Yes"> Q Word Out Loud stories, sound baths and the occasional cosmic joke</label>
         </fieldset>
         <div class="reserve-row">
           <button class="btn btn--primary btn--lg" type="submit" id="deckBtn">Pre-order my deck</button>
-          <span class="note" id="deckHint" aria-live="polite"></span>
+          <span class="note" id="deckSending" role="status"></span>
         </div>
-        <p class="note note--fine">Nothing is charged today. When the deck is ready to ship, we'll email you a link to finish your order. Unsubscribe anytime.</p>
+        <div class="deck-error" id="deckError" role="alert" hidden></div>
+        <p class="note note--fine">Nothing is charged today. When the decks are ready, we'll email you a link to pay and add your shipping address. Unsubscribe anytime.</p>
       </form>
       <div class="deck-thanks" id="deckThanks" hidden>
-        <h3 class="title title--card" id="deckThanksHeading" tabindex="-1"></h3>
-        <p id="deckThanksText"></p>
-        <p class="note note--fine" id="deckStatus" role="status" aria-live="polite"></p>
+        <h3 class="title title--card" id="deckThanksHeading" tabindex="-1">Your pre-order is saved.</h3>
+        <dl class="deck-sum">
+          <div id="deckSumQty" hidden><dt>Pre-ordered</dt><dd></dd></div>
+          <div id="deckSumPrice" hidden><dt>Price</dt><dd></dd></div>
+          <div><dt>Charged today</dt><dd>Nothing</dd></div>
+          <div id="deckSumEmail" hidden><dt>We'll write to</dt><dd></dd></div>
+        </dl>
+        <h4>What happens next</h4>
+        <ol class="deck-next">
+          <li id="deckStepNow">This screen is your confirmation. Take a screenshot if you'd like to keep it.</li>
+          <li>When the decks are ready, we'll email you a link to pay and add your shipping address.</li>
+          <li>Then your order is printed and shipped, about 2–3 weeks to your door.</li>
+        </ol>
+        <p class="note" id="deckAlso" hidden></p>
+        <button class="btn btn--outline" type="button" id="deckEdit">Fix my email or change my order</button>
       </div>
     </div>
 
@@ -2308,68 +2364,17 @@
     document.getElementById('requestHeading').focus({preventScroll:true});
   });
 
-  /* ----- Know It, Own It, Say No deck: pre-order email funnel (preview) ----- */
-  const deckSection = document.getElementById('deck');
-  const deckForm = document.getElementById('deckForm');
-  const dName = document.getElementById('dName');
-  const dEmail = document.getElementById('dEmail');
-  const deckHint = document.getElementById('deckHint');
-  const bulkNote = document.getElementById('bulkNote');
-  document.querySelectorAll('#qtyRow .pill').forEach(p => p.addEventListener('click', () => {
-    document.querySelectorAll('#qtyRow .pill').forEach(o => o.setAttribute('aria-checked', String(o === p)));
-    bulkNote.hidden = p.dataset.value !== '3+';
-  }));
+  /* ----- Know It, Own It, Say No deck: links that jump to the pre-order form (the form has its own script, near the end) ----- */
   function goToDeck(interest){
     ensureHome();
     if(interest === 'course') document.getElementById('intCourse').checked = true;
-    deckSection.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block:'start'});
+    document.getElementById('deck').scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block:'start'});
     document.getElementById('deckHeading').focus({preventScroll:true});
   }
   document.querySelectorAll('.js-deck').forEach(a => a.addEventListener('click', (e) => {
     e.preventDefault();
     goToDeck(a.dataset.interest);
   }));
-  dEmail.addEventListener('input', () => { dEmail.setAttribute('aria-invalid','false'); deckHint.textContent = ''; });
-  deckForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const email = dEmail.value.trim();
-    if(!email){ deckHint.textContent = 'Almost there. Just add your email.'; dEmail.focus(); return; }
-    if(!dEmail.checkValidity()){ dEmail.setAttribute('aria-invalid','true'); deckHint.textContent = 'That email looks a little short. Mind checking it?'; dEmail.focus(); return; }
-    const name = dName.value.trim().split(/\s+/)[0];
-    const qty = document.querySelector('#qtyRow .pill[aria-checked="true"]').dataset.value;
-    const extras = [];
-    if(document.getElementById('intCourse').checked) extras.push('when Palliative PAL: Home Caregiver Training opens');
-    if(document.getElementById('intOpeners').checked) extras.push('when the Openers decks are ready');
-    if(document.getElementById('intQword').checked) extras.push('with Q Word Out Loud stories');
-    document.getElementById('deckThanksHeading').textContent = name ? "You're on the list, " + name + "." : "You're on the list.";
-    const what = qty === '1' ? 'your deck' : qty === '2' ? 'your 2 decks' : 'your decks (and group pricing)';
-    document.getElementById('deckThanksText').textContent =
-      "We've saved " + what + ". When Know It, Own It, Say No is ready to ship, we'll email " + email +
-      " a link to finish your order." + (extras.length ? " We'll also write " + (extras.length > 1 ? extras.slice(0,-1).join(', ') + ' and ' + extras[extras.length-1] : extras[0]) + "." : '');
-    const deckBtn = document.getElementById('deckBtn');
-    deckBtn.disabled = true; deckHint.textContent = 'Saving your spot…';
-    gscSend('Deck pre-order — ' + (dName.value.trim() || email), {
-      'Name': dName.value.trim(), 'email': email, 'Decks': qty, 'Also interested in': extras.join('; ') || 'None'
-    }, email).then(() => {
-      deckHint.textContent = '';
-      document.getElementById('deckStatus').textContent = 'Saved. Your pre-order is in our inbox.';
-      deckForm.hidden = true;
-      document.getElementById('deckThanks').hidden = false;
-      document.getElementById('deckThanksHeading').focus();
-    }).catch(() => {
-      const xl = [];
-      if(document.getElementById('intCourse').checked) xl.push('Palliative PAL course');
-      if(document.getElementById('intOpeners').checked) xl.push('Openers decks');
-      if(document.getElementById('intQword').checked) xl.push('Q Word Out Loud');
-      const backup = 'https://tally.so/r/gbGvrM?' + new URLSearchParams({name: dName.value.trim(), email: email, qty: qty, extras: xl.join(', '), source: 'website-backup'}).toString();
-      deckHint.innerHTML = 'We couldn\'t save that just now. <a href="' + backup + '" target="_blank" rel="noopener">Use our backup form</a>, already filled in.';
-    }).finally(() => { deckBtn.disabled = false; });
-    return;
-    deckForm.hidden = true;
-    const thanks = document.getElementById('deckThanks');
-    thanks.hidden = false;
-    document.getElementById('deckThanksHeading').focus();
-  });
   /* ----- Giving (preview) ----- */
   const giveBtn = document.getElementById('giveBtn');
   const giveOtherWrap = document.querySelector('.give-other');
@@ -2580,6 +2585,78 @@ document.querySelectorAll('.js-close-panel').forEach(function(b){
     if(tg){ tg.focus({preventScroll:true}); var r = tg.getBoundingClientRect(); if(r.top < 80 || r.top > innerHeight) tg.scrollIntoView({block:'center'}); }
   });
 });
+</script>
+<script>
+/* Know It, Own It, Say No: pre-order form. It has its own script so nothing else on the page can break an order. */
+(function(){
+  var form = document.getElementById('deckForm'); if(!form) return;
+  var $ = function(id){ return document.getElementById(id); };
+  var name = $('dName'), email = $('dEmail'), hint = $('deckHint'), btn = $('deckBtn'), sending = $('deckSending'), error = $('deckError');
+  var updated = false;
+  form.noValidate = true;                                   /* our messages are friendlier than the browser's */
+
+  function choice(){ return form.querySelector('input[name="Decks"]:checked'); }
+  function syncBulk(){ $('bulkNote').hidden = choice().value !== '3+'; }
+  $('deckQty').addEventListener('change', syncBulk); syncBulk();
+
+  function emailProblem(v){
+    if(!v) return 'Almost there. Just add your email.';
+    if(!email.checkValidity() || !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(v)) return 'That email looks unfinished. Check for the @ and an ending like .com.';
+    return '';
+  }
+  email.addEventListener('input', function(){ email.removeAttribute('aria-invalid'); hint.textContent = ''; });
+
+  function row(id, text){ var el = $(id); el.querySelector('dd').textContent = text; el.hidden = false; }
+  function showThanks(o){
+    $('deckThanksHeading').textContent = o.first ? 'Your pre-order is saved, ' + o.first + '.' : 'Your pre-order is saved.';
+    row('deckSumQty', o.decks === '1' ? '1 deck' : o.decks === '2' ? '2 decks' : '3 or more decks');
+    row('deckSumPrice', o.price);
+    row('deckSumEmail', o.email);
+    var also = $('deckAlso');
+    also.hidden = !o.also.length;
+    also.textContent = o.also.length ? "We'll also write to you about " + (o.also.length > 1 ? o.also.slice(0,-1).join(', ') + ' and ' : '') + o.also[o.also.length-1] + '.' : '';
+    $('deckIntro').hidden = true; form.hidden = true; $('deckThanks').hidden = false;
+    $('preorder').scrollIntoView({block:'start'});
+    $('deckThanksHeading').focus({preventScroll:true});
+  }
+  function showError(o){
+    var q = new URLSearchParams({name:o.name, email:o.email, qty:o.decks, extras:o.also.join(', '), source:'website-backup'});
+    error.innerHTML = '<p><strong>That didn\'t go through, and it\'s not you.</strong> Nothing was charged, and what you typed is still here. Try again, or use our backup form.</p><a class="btn btn--outline" target="_blank" rel="noopener">Open the backup form</a>';
+    error.querySelector('a').href = 'https://tally.so/r/gbGvrM?' + q.toString();
+    error.hidden = false;
+  }
+
+  form.addEventListener('submit', function(e){
+    var v = email.value.trim(), problem = emailProblem(v);
+    if(problem){ e.preventDefault(); email.setAttribute('aria-invalid','true'); hint.textContent = problem; email.focus(); return; }
+    if(!window.gscSend) return;                             /* mailer missing: the browser posts the form itself */
+    e.preventDefault();
+    if(btn.disabled) return;
+    var full = name.value.trim(), qty = choice().value, also = [];
+    if($('intCourse').checked) also.push('Palliative PAL');
+    if($('intOpeners').checked) also.push('the Openers decks');
+    if($('intQword').checked) also.push('Q Word Out Loud');
+    var order = {name:full, first:full.split(/\s+/)[0], email:v, decks:qty, price:choice().dataset.price, also:also};
+    error.hidden = true; error.textContent = '';
+    btn.disabled = true; sending.textContent = 'Saving your pre-order…';
+    var timer;
+    Promise.race([
+      window.gscSend((updated ? 'Deck pre-order, UPDATED — ' : 'Deck pre-order — ') + (full || v), {
+        'Name': full, 'email': v, 'Decks': qty, 'Price': order.price,
+        'Also interested in': also.join(', ') || 'None', '_honey': form.elements._honey.value
+      }, v),
+      new Promise(function(_, no){ timer = setTimeout(function(){ no(new Error('Timed out')); }, 25000); })
+    ]).then(function(){ updated = true; showThanks(order); }, function(){ showError(order); })
+      .then(function(){ clearTimeout(timer); btn.disabled = false; sending.textContent = ''; });
+  });
+
+  $('deckEdit').addEventListener('click', function(){
+    $('deckThanks').hidden = true; $('deckIntro').hidden = false; form.hidden = false;
+    btn.textContent = 'Update my pre-order';
+    $('preorder').scrollIntoView({block:'start'});
+    email.focus({preventScroll:true}); email.select();
+  });
+})();
 </script>
 <script>
 (function(){
