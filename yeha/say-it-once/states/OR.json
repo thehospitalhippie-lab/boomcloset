@@ -1,0 +1,170 @@
+{
+  "code": "OR",
+  "status": "verified",
+  "form": {
+    "title": "Oregon Health Authority, Advance Directive Forms (Oregon Advance Directive for Health Care and the Appointment of Health Care Representative form)",
+    "url": "https://www.oregon.gov/oha/PH/ABOUT/Pages/ADAC-Forms.aspx",
+    "source": "oha_forms"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "The Oregon Health Authority's Advance Directive Forms page links the Advance Directive form and its user guide in English, Spanish and many other languages, plus a separate form for appointing a health care representative and an alternate. You can download them from the Oregon Health Authority's website.",
+      "source": "oha_forms"
+    },
+    {
+      "id": "form_substantial",
+      "label": "Do you have to use that exact form?",
+      "text": "The Oregon Health Authority's page says its forms are copied from Senate Bill 199 (2021). It says you do not have to use these specific forms, but any form you use must be substantially the same.",
+      "source": "oha_forms"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "A capable adult may execute an advance directive. Oregon's law defines an adult as a person who is 18 years of age or older, or who has been adjudicated an emancipated minor, or is a minor who is married. The advance directive form or the form appointing a health care representative may be executed by an Oregon resident, or by a resident of any other state while physically present in Oregon.",
+      "source": "ors_127"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign",
+      "text": "The form must be signed and either witnessed and signed by at least two adults, or notarized by a notary public.",
+      "source": "ors_127"
+    },
+    {
+      "id": "witnesses",
+      "label": "What the witnesses must see",
+      "text": "If you use witnesses, each witness must witness you signing the form, or you acknowledging your signature on the form.",
+      "source": "ors_127"
+    },
+    {
+      "id": "witness_bars",
+      "label": "Who can't be a witness",
+      "text": "If you use witnesses, on the date the form is signed or acknowledged the witnesses may not be your attending physician or attending health care provider. They also may not be your health care representative or alternate health care representative.",
+      "source": "ors_127"
+    },
+    {
+      "id": "witness_ltc",
+      "label": "If you live in a long term care facility",
+      "text": "If you use witnesses and you are a patient in a long term care facility when you execute the form, one of the witnesses must be an individual who is designated by the facility and qualified as specified by the Department of Human Services by rule.",
+      "source": "ors_127"
+    },
+    {
+      "id": "notary",
+      "label": "Notary instead of witnesses",
+      "text": "The Oregon Health Authority's advance directive form says you must have it witnessed by two witnesses or a notary, and it has a notary section and a witness section; you complete one of them.",
+      "source": "oha_form_3905"
+    },
+    {
+      "id": "agent",
+      "label": "Naming a health care representative",
+      "text": "A capable adult may appoint a competent adult to serve as their health care representative, and may appoint one or more competent adults as alternate health care representatives. The appointment is effective when it is accepted by the health care representative.",
+      "source": "ors_127"
+    },
+    {
+      "id": "agent_accept",
+      "label": "How your representative accepts",
+      "text": "Oregon's law says a person may accept appointment as a health care representative or alternate health care representative by signing the acceptance of appointment, or by representing to a third party that the person has accepted the authority and duties of a health care representative.",
+      "source": "ors_127"
+    },
+    {
+      "id": "agent_accept_form",
+      "label": "What the state form says",
+      "text": "The Oregon Health Authority's advance directive form says the appointment is not effective until the health care representative accepts the appointment.",
+      "source": "oha_form_3905"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your representative",
+      "text": "Except as provided in ORS 127.635 or as may be allowed by court order, these people may not serve as your health care representative. If they are unrelated to you by blood, marriage or adoption: your attending physician or attending health care provider, or an employee of either; and an owner, operator or employee of a health care facility in which you are a patient or resident. The facility bar does not apply if the representative was appointed before your admission to the facility. Oregon's law also bars a parent or former guardian in certain cases set out in ORS 127.520(1)(b), involving court orders about your custody or the termination of parental rights.",
+      "source": "ors_127"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "The Oregon Health Authority's Making Decisions About Your Health Care page says that if you complete an advance directive, be sure to let your family and providers know about it and give them copies, because they can only follow your instructions if they have them.",
+      "source": "oha_decisions"
+    },
+    {
+      "id": "copies_record",
+      "label": "Your medical record",
+      "text": "Oregon's law says a health care provider given a copy of an advance directive must make it part of your medical record.",
+      "source": "ors_127"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "If your advance directive involves a decision to withhold or withdraw life-sustaining procedures or artificially administered nutrition and hydration, you may revoke it at any time and in any manner by which you are able to communicate the intent to revoke. In other cases, it may be revoked at any time and in any manner by a capable principal. Revocation is effective upon communication by you to your attending physician, attending health care provider or health care representative.",
+      "source": "ors_127"
+    },
+    {
+      "id": "change_new",
+      "label": "Making a new one",
+      "text": "Unless the advance directive provides otherwise, executing an advance directive revokes any prior advance directive.",
+      "source": "ors_127"
+    },
+    {
+      "id": "change_how",
+      "label": "Cancelling copies",
+      "text": "The Oregon Health Authority's Making Decisions About Your Health Care page says you can cancel your advance directive anytime: ask for the copies back and tear them up, or write CANCELED on the form in large letters and sign and date all copies. If your provider or hospital has an electronic copy, it says to ask the staff to delete it.",
+      "source": "oha_decisions"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Signed in another state",
+      "text": "An advance directive, a form appointing a health care representative, or a similar instrument executed by an adult who lives in another state at the time is validly executed in Oregon if it was executed in compliance with the laws of that state, the laws of the state where the person was located at the time, or Oregon's laws.",
+      "source": "ors_127"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (POLST)",
+      "text": "The Oregon Health Authority's Making Decisions About Your Health Care page describes POLST as a form for patients who are expected to die within one year, are likely to have a medical crisis, and want providers to know what emergency treatments they do and do not want. It says the patient's doctor would decide if POLST fits their needs.",
+      "source": "oha_decisions"
+    }
+  ],
+  "not_stated": [
+    "The Oregon Health Authority's user guide PDF (Advance-Directive-Users-Guide-8.17.21.pdf on oregon.gov) failed WebFetch with client_error; the DHS shared-systems form files (sharedsystems.dhsoha.state.or.us, le3905.pdf) were not read, and that host is not in official_domains. The form read was the large-print OHA 3905 (OHA390501042022 LP) on oregon.gov.",
+    "The long term care facility witness rule in ORS 127.515(5) is not on the large-print form as read; the Department of Human Services rule qualifying facility-designated witnesses was not read.",
+    "ORS 127.510(2)(c) (when an alternate may act), 127.510(3)-(6), 127.520(2)-(6) (petitions, disqualification by the principal), 127.525(2)-(3) (duties, withdrawal), 127.545(5)-(7) (later appointments, spouse appointment suspended on a dissolution or annulment petition, reinstatement in writing) and 127.635 were seen only as WebFetch summaries or partial quotes; not stated.",
+    "The Oregon Health Plan page says the person you choose must agree in writing; ORS 127.525(1) also allows acceptance by representing to a third party. The page states the statute's two methods and the form's wording, not the 'in writing' line.",
+    "Whether older Oregon advance directive forms (before the 2021 form in ORS 127.529) stay valid; ORS 127.529's full form text; the Declaration for Mental Health Treatment (OHA 9550); the POLST registry and POLST rules (ORS 127.663 onward, OAR 333-270); remote witnessing; notary fees.",
+    "Currency: ORS 2025 Edition chapter 127 read; history notes end 2021 c.328 for 127.510, 127.515, 127.525 and 127.529. The Oregon Laws 2026 Regular Session and 2025 Special Session amended-sections tables list no 127.xxx section. 2025 HB 3080 (decision making for incapacitated persons without a representative) stayed in House Committee on Judiciary."
+  ],
+  "sources": {
+    "ors_127": {
+      "title": "Oregon Revised Statutes, 2025 Edition, Chapter 127 (ORS 127.505, 127.510, 127.515, 127.520, 127.525, 127.545)",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors127.html",
+      "read": "2026-12-23",
+      "note": "Read as labeled short verbatim quotes. History notes: 127.510 ends 2021 c.328 §5; 127.515 ends 2021 c.328 §6; 127.520 ends 2018 c.36 §11; 127.525 ends 2021 c.328 §7; 127.545 ends 2018 c.36 §14; 127.529 is 2021 c.328 §2. The copy-to-medical-record rule is 127.510(5)."
+    },
+    "oha_forms": {
+      "title": "Advance Directive Forms, Oregon Health Authority, Public Health Division",
+      "url": "https://www.oregon.gov/oha/PH/ABOUT/Pages/ADAC-Forms.aspx",
+      "read": "2026-12-23"
+    },
+    "oha_form_3905": {
+      "title": "Oregon Advance Directive for Health Care, OHA 3905 (large print), Oregon Health Authority",
+      "url": "https://www.oregon.gov/oha/PH/ABOUT/Documents/ADAC/LARGE%20PRINT%20OHA%203905_OR%20Advance%20Directive%20for%20Health_v1.1.pdf",
+      "read": "2026-12-23"
+    },
+    "oha_decisions": {
+      "title": "Making Decisions About Your Health Care, Oregon Health Authority, Oregon Health Plan",
+      "url": "https://www.oregon.gov/oha/HSD/OHP/Pages/Decisions.aspx",
+      "read": "2026-12-23"
+    },
+    "or_laws_2026": {
+      "title": "Oregon Laws 2026 Regular Session, ORS Sections Amended, Repealed or Added To",
+      "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026OrLawAR.pdf",
+      "read": "2026-12-23"
+    }
+  },
+  "verified": {
+    "date": "2026-12-23",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-23",
+      "result": "pass",
+      "notes": "Separate agent read ORS 127.505, 127.510, 127.515, 127.520, 127.525 and 127.545 (2025 Edition) on oregonlegislature.gov, OHA's Advance Directive Forms page, the large-print OHA 3905 form and OHA's Making Decisions About Your Health Care page on oregon.gov. First pass: 15/19 PASS, agent_bars FAIL (dropped 'if unrelated to the principal by blood, marriage or adoption', dropped employees of the attending physician or provider, and tied the ORS 127.635/court-order exception to one sentence), agent_accept NEEDS REWORD ('authority and duties'; alternates), copies NEEDS REWORD (OHA says 'family and providers'), change_how reworded to add OHA's electronic-copy line; prose fixes (representative form only in English and Spanish, 'shorter' dropped, OHA advice attribution, exception placement). Second pass: all four changed facts PASS, changed prose has no remaining problems."
+    }
+  }
+}
