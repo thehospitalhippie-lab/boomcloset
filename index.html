@@ -2592,6 +2592,9 @@ document.querySelectorAll('.js-close-panel').forEach(function(b){
   var form = document.getElementById('deckForm'); if(!form) return;
   var $ = function(id){ return document.getElementById(id); };
   var name = $('dName'), email = $('dEmail'), hint = $('deckHint'), btn = $('deckBtn'), sending = $('deckSending'), error = $('deckError');
+  /* Orders go to our own Google script first ("GSC deck pre-order confirmations" in the thehospitalhippie account).
+     It answers in seconds and emails the buyer. If it can't take the order, FormSubmit does, without a buyer email. */
+  var SCRIPT = 'https://script.google.com/macros/s/AKfycbyW9DGxiSxsUF6eEgr1ltewJVoXx8Z1ZGsEAW3Glxkh6Evck9LYIoQPL-tmS6HLlA9U/exec';
   var updated = false;
   form.noValidate = true;                                   /* our messages are friendlier than the browser's */
 
@@ -2607,7 +2610,19 @@ document.querySelectorAll('.js-close-panel').forEach(function(b){
   email.addEventListener('input', function(){ email.removeAttribute('aria-invalid'); hint.textContent = ''; });
 
   function row(id, text){ var el = $(id); el.querySelector('dd').textContent = text; el.hidden = false; }
-  function showThanks(o){
+  function sendToScript(o){
+    if(!window.fetch) return Promise.reject(new Error('No fetch'));
+    var timer;
+    return Promise.race([
+      fetch(SCRIPT, {method:'POST', body:JSON.stringify({name:o.name, email:o.email, decks:o.decks, price:o.price, topics:o.also, updated:updated, trap:form.elements._honey.value})})
+        .then(function(r){ return r.json(); }),
+      new Promise(function(_, no){ timer = setTimeout(function(){ no(new Error('Timed out')); }, 20000); })
+    ]).then(function(j){ clearTimeout(timer); if(!j || j.ok !== true) throw new Error('Not taken'); return j.emailed === true; },
+            function(err){ clearTimeout(timer); throw err; });
+  }
+  function showThanks(o, emailed){
+    $('deckStepNow').textContent = emailed ? "A confirmation email is on its way. If it isn't there in a few minutes, check your spam folder."
+      : "This screen is your confirmation. Take a screenshot if you'd like to keep it.";
     $('deckThanksHeading').textContent = o.first ? 'Your pre-order is saved, ' + o.first + '.' : 'Your pre-order is saved.';
     row('deckSumQty', o.decks === '1' ? '1 deck' : o.decks === '2' ? '2 decks' : '3 or more decks');
     row('deckSumPrice', o.price);
@@ -2641,13 +2656,13 @@ document.querySelectorAll('.js-close-panel').forEach(function(b){
     btn.disabled = true; sending.textContent = 'Saving your pre-order…';
     /* the mail service can take 40 seconds or more to answer, so say so and wait it out */
     var timer, slow = setTimeout(function(){ sending.textContent = 'Still saving. This can take up to a minute, so please keep this page open.'; }, 5000);
-    Promise.race([
+    sendToScript(order).catch(function(){ return Promise.race([
       window.gscSend((updated ? 'Deck pre-order, UPDATED — ' : 'Deck pre-order — ') + (full || v), {
         'Name': full, 'email': v, 'Decks': qty, 'Price': order.price,
         'Also interested in': also.join(', ') || 'None', '_honey': form.elements._honey.value
       }, v),
       new Promise(function(_, no){ timer = setTimeout(function(){ no(new Error('Timed out')); }, 120000); })
-    ]).then(function(){ updated = true; showThanks(order); }, function(){ showError(order); })
+    ]).then(function(){ return false; }); }).then(function(emailed){ updated = true; showThanks(order, emailed); }, function(){ showError(order); })
       .then(function(){ clearTimeout(timer); clearTimeout(slow); btn.disabled = false; sending.textContent = ''; });
   });
 
