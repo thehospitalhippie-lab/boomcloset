@@ -1,0 +1,114 @@
+{
+  "code": "OK",
+  "status": "verified",
+  "form": {
+    "title": "State of Oklahoma Advance Directive for Health Care, Oklahoma Department of Human Services (DHS Pub. No. 87-07W, revised 8/2014)",
+    "url": "https://aem-prod.oklahoma.gov/content/dam/ok/en/okhca/documents/87-07W.pdf",
+    "source": "dhs_form"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "The Oklahoma Department of Human Services publishes the State of Oklahoma Advance Directive for Health Care (DHS Pub. No. 87-07W, revised 8/2014). It has four parts: I. Living Will; II. My Appointment of My Health Care Proxy; III. Anatomical Gifts; and IV. General Provisions. You can download it from the State of Oklahoma's website.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "The state form says: \"I understand that I must be eighteen (18) years of age or older to execute this form.\"",
+      "source": "dhs_form"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign",
+      "text": "You sign and date the form. The form has two witness signature blocks. Above them, each witness attests: \"This advance directive was signed in my presence.\"",
+      "source": "dhs_form"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness",
+      "text": "The form says your witnesses must be eighteen (18) years of age or older, shall not be related to you, and shall not inherit from you.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "The Department of Human Services' form has no notary section and does not mention a notary.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "when_lw",
+      "label": "When the living will applies",
+      "text": "The form's Living Will section says that if your attending physician and another physician determine that you are no longer able to make decisions regarding your medical treatment, your attending physician and other health care providers are to follow the instructions you set out there. It has instructions for three situations the form defines: a terminal condition, being persistently unconscious, and an end-stage condition.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "agent",
+      "label": "Naming a health care proxy",
+      "text": "In Section II you can name a health care proxy and an alternate health care proxy. If your attending physician and another physician determine that you are no longer able to make decisions regarding your medical treatment, the form directs your attending physician and other health care providers to follow your proxy's instructions. Your proxy is authorized to make whatever health care decisions you could make if you were able, except that decisions regarding life-sustaining treatment and artificially administered nutrition and hydration can be made by your proxy or alternate only as you have indicated in the form's foregoing sections (Section I, the Living Will).",
+      "source": "dhs_form"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "The form says you may revoke the advance directive at any time, and it stays in effect until it is revoked. It also says that if you sign it, your prior directives are revoked.",
+      "source": "dhs_form"
+    },
+    {
+      "id": "new_law",
+      "label": "A new law is coming",
+      "text": "The Oklahoma House of Representatives says House Bill 1687, the Uniform Health Care Decisions Act, has been signed into law and takes effect July 1, 2027. The House pages read don't say how it changes the form, witnesses or notary rules, or what happens to directives signed before then.",
+      "source": "okhouse_hb1687"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (POLST)",
+      "text": "Oklahoma's Physician Orders for Life-Sustaining Treatment (POLST) form says it is always voluntary and is usually for persons with advanced illness. It must be reviewed and signed by a physician to be valid, and it also needs the signature of the patient or the patient's representative. The form says an advance health care directive is recommended, regardless of your health status.",
+      "source": "polst"
+    }
+  ],
+  "not_stated": [
+    "The Oklahoma Advance Directive Act's statute text (63 O.S. 3101.1 et seq., including 3101.4's execution and witness rules) was not read on an official host: oklegislature.gov bill PDFs (HB3815 INT/ENGR/CS, SB1094 ENR/ENGR) failed WebFetch with robots_disallowed, and no oklegislature.gov or oksenate.gov compiled Title 63 copy came back in search. The page therefore states only what the state form says, and does not state the number of witnesses as a rule (the form has two witness blocks).",
+    "HB1687 ENGR (2025, oklegislature.gov stored copy) repeals 63 O.S. 2021 Sections 3101.1-3101.16, citing them as '63 O.S. 2021' with no later amendment; the enacted version's text (effective July 1, 2027 per okhouse.gov) was not read, including its form, witness and notary rules and any transition rule for earlier directives.",
+    "The Oklahoma Health Care Agent Act / Durable Power of Attorney for Health Care (DHS Pub. No. 99-63, revised 5/2022) is a separate document; its witness wording was read only as a summary, so its rules are not stated.",
+    "Whether a notary may be used instead of witnesses; what 'related' covers; copies and where to keep them; out-of-state directives; the Advance Directive Registry status (OSDH's page links only a private service); remote witnessing.",
+    "The Oklahoma Health Care Authority's copy (a0304/8730.pdf, undated) and the Department of Corrections' copy (DOC 140138A, R 03/24) carry the same age, witness and revocation wording as the DHS form."
+  ],
+  "sources": {
+    "dhs_form": {
+      "title": "State of Oklahoma Advance Directive for Health Care, Oklahoma Department of Human Services, DHS Pub. No. 87-07W (revised 8/2014)",
+      "url": "https://aem-prod.oklahoma.gov/content/dam/ok/en/okhca/documents/87-07W.pdf",
+      "read": "2026-12-24"
+    },
+    "ohca_form": {
+      "title": "Oklahoma Advance Directive for Health Care (copy posted by the Oklahoma Health Care Authority)",
+      "url": "https://oklahoma.gov/content/dam/ok/en/okhca/documents/a0304/8730.pdf",
+      "read": "2026-12-24"
+    },
+    "doc_form": {
+      "title": "Living Will/Advance Directive for Health Care (63 O.S. \u00a7 3101.4), Oklahoma Department of Corrections, DOC 140138A (R 03/24)",
+      "url": "https://www.oklahoma.gov/content/dam/ok/en/doc/documents/policy/section-14/140138a.pdf",
+      "read": "2026-12-24"
+    },
+    "okhouse_hb1687": {
+      "title": "Roe Praises Signing of Uniform Health Care Decisions Act (May 14, 2026) and Ceremonial Signing Recognizes New Protections for Healthcare Decision-Making (Aug. 12, 2026), Oklahoma House of Representatives",
+      "url": "https://www.okhouse.gov/posts/news-20260813_4",
+      "read": "2026-12-24"
+    },
+    "polst": {
+      "title": "Oklahoma Physician Orders for Life-Sustaining Treatment (POLST), OAG Form 09-01-2016, updated 04-10-2025 (posted by the Oklahoma State Board of Medical Licensure and Supervision)",
+      "url": "https://oklahoma.gov/content/dam/ok/en/medicalboard/documents/professions/forms-resources/POLST_2025-Fillable.pdf",
+      "read": "2026-12-24"
+    }
+  },
+  "verified": {
+    "date": "2026-12-24",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-24",
+      "result": "pass",
+      "notes": "Separate agent read DHS Pub. No. 87-07W (rev. 8/2014) on aem-prod.oklahoma.gov, the Oklahoma House posts of May 14 and Aug. 2026 on okhouse.gov and the Oklahoma POLST form (updated 04-10-2025) on oklahoma.gov, all by search. All 10 facts PASS first pass; two nits applied or noted (agent 'foregoing sections' wording applied; Act name 'of 2025' left as 'the Uniform Health Care Decisions Act'). Prose fixes applied: notary line no longer hints at a notary option, proxy made optional, 'before it' referent, living will lead-in reworded to the form's direction, proxy lead-in mirrors the form, POLST patient/representative signature added, 'one form does most of the work' removed."
+    }
+  }
+}

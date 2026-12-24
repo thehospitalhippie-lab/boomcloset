@@ -36,7 +36,7 @@
     "SC": {"name": "South Carolina", "slug": "south-carolina", "official_domains": ["sc.gov", "scstatehouse.gov"]},
     "LA": {"name": "Louisiana", "slug": "louisiana", "official_domains": ["la.gov"]},
     "OR": {"name": "Oregon", "slug": "oregon", "official_domains": ["oregon.gov", "oregonlegislature.gov"]},
-    "OK": {"name": "Oklahoma", "slug": "oklahoma", "official_domains": ["ok.gov", "oklahoma.gov", "oklegislature.gov"]},
+    "OK": {"name": "Oklahoma", "slug": "oklahoma", "official_domains": ["ok.gov", "oklahoma.gov", "oklegislature.gov", "okhouse.gov"]},
     "CT": {"name": "Connecticut", "slug": "connecticut", "official_domains": ["ct.gov"]},
     "UT": {"name": "Utah", "slug": "utah", "official_domains": ["utah.gov"]},
     "IA": {"name": "Iowa", "slug": "iowa", "official_domains": ["iowa.gov"]},
