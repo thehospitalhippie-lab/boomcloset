@@ -1,0 +1,141 @@
+{
+  "code": "CT",
+  "status": "verified",
+  "form": {
+    "title": "Statutory form in Conn. Gen. Stat. Sec. 19a-575a (health care instructions, appointment of a health care representative, designation of a conservator and anatomical gift), Connecticut General Assembly",
+    "url": "https://cga.ct.gov/Current/pub/chap_368w.htm#sec_19a-575a",
+    "source": "statute"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "Connecticut's law prints a form in Sec. 19a-575a that covers health care instructions, the appointment of a health care representative, the designation of a conservator and an anatomical gift. The law says your document \"may be in the substantially following form\". You can read and copy it from the Connecticut General Assembly's website (Chapter 368w).",
+      "source": "statute"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Sec. 19a-575a says any person eighteen years of age or older may execute a document that contains health care instructions. Sec. 19a-576 says any person eighteen years of age or older may appoint a health care representative.",
+      "source": "statute"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign (health care instructions)",
+      "text": "Sec. 19a-575a says a document with health care instructions shall be signed and dated by the maker with at least two witnesses.",
+      "source": "statute"
+    },
+    {
+      "id": "signing_rep",
+      "label": "How to sign (appointing a health care representative)",
+      "text": "Sec. 19a-576(a) says you appoint a health care representative with a document signed and dated by you in the presence of two adult witnesses, who also sign the document.",
+      "source": "statute"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness",
+      "text": "Sec. 19a-576(a) says the person appointed as your health care representative shall not act as a witness to the document or sign it. In the statutory form, the witnesses sign a statement that the document was signed in their presence by its author.",
+      "source": "statute"
+    },
+    {
+      "id": "witnesses_facility",
+      "label": "Extra witness rules in some facilities",
+      "text": "Sec. 19a-576(b) and (c) add rules for appointing a health care representative if you reside in a facility operated or licensed by the Department of Mental Health and Addiction Services or the Department of Developmental Services. At least one witness must be an individual who is not affiliated with the facility. At least one witness must be a physician, advanced practice registered nurse or licensed clinical psychologist with specialized training in treating mental illness (DMHAS facilities) or in developmental disabilities (DDS facilities).",
+      "source": "statute"
+    },
+    {
+      "id": "notary",
+      "label": "Witness affidavit (notary)",
+      "text": "Sec. 19a-578(a) says any or all of the witnesses may, at your request, make and sign an affidavit before any officer authorized to administer oaths, stating the facts they would have to testify to in court to prove the document. The affidavit is written on the document or, if that is impracticable, on a paper attached to it. The statutory form has an affidavit with a line for a Commissioner of the Superior Court or Notary Public.",
+      "source": "statute"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your health care representative",
+      "text": "Sec. 19a-576(d): an operator, administrator or employee of a hospital, residential care home, rest home with nursing supervision or chronic and convalescent nursing home may not be appointed by a person who, at the time of the appointment, is a patient or resident of, or has applied for admission to, one of those facilities. An administrator or employee of a government agency that is financially responsible for a person's medical care may not be appointed for that person. The law then says: \"This restriction shall not apply if such operator, administrator or employee is related to the principal by blood, marriage or adoption.\" Sec. 19a-576(e): a physician or advanced practice registered nurse shall not act as both your health care representative and your attending physician or advanced practice registered nurse.",
+      "source": "statute"
+    },
+    {
+      "id": "pregnancy",
+      "label": "If you are pregnant",
+      "text": "The statutory form in Sec. 19a-575a has a section headed \"If I am pregnant\", where you place a check by option (1) or (2) or specify alternative instructions after (3).",
+      "source": "statute"
+    },
+    {
+      "id": "when",
+      "label": "When it takes effect",
+      "text": "Sec. 19a-579 says a living will or appointment of health care representative becomes operative when (1) the document is furnished to the attending physician or advanced practice registered nurse, and (2) you are determined by the attending physician or advanced practice registered nurse to be incapacitated. The law defines incapacitated as being unable to understand and appreciate the nature and consequences of health care decisions, including the benefits and disadvantages of such treatment, and to reach and communicate an informed decision regarding the treatment.",
+      "source": "statute"
+    },
+    {
+      "id": "change_lw",
+      "label": "Changing your mind (living will)",
+      "text": "Sec. 19a-579a says a living will may be revoked at any time and in any manner by you, without regard to your mental or physical condition. Your attending physician or other health care provider shall make the revocation part of your medical record.",
+      "source": "statute"
+    },
+    {
+      "id": "change_rep",
+      "label": "Changing your mind (health care representative)",
+      "text": "Sec. 19a-575a(b) and (c) say an appointment of a health care representative may only be revoked by you, in writing, and the writing must be signed by you and two witnesses. The one exception is Sec. 19a-579b, below. Under (c), your attending physician or other health care provider shall make the revocation part of your medical record.",
+      "source": "statute"
+    },
+    {
+      "id": "change_spouse",
+      "label": "If your representative is your spouse",
+      "text": "Sec. 19a-579b says the appointment of your spouse as health care representative is revoked upon your divorce or legal separation, or upon the annulment or dissolution of your marriage, unless you specify otherwise.",
+      "source": "statute"
+    },
+    {
+      "id": "copies",
+      "label": "Copies and your medical record",
+      "text": "Sec. 19a-578(b) says a physician or other health care provider who is furnished with a copy of a written living will or appointment of health care representative shall make it part of your medical record.",
+      "source": "statute"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Directives made in another state",
+      "text": "Sec. 19a-580g says health care instructions or the appointment of a health care proxy executed under the laws of another state, in compliance with the laws of that state or of Connecticut, and not contrary to Connecticut's public policy, are deemed validly executed for purposes of the chapter. The same section has a matching rule for documents made in a foreign country and lists what a provider may rely on.",
+      "source": "statute"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (MOLST)",
+      "text": "Sec. 19a-580h describes a medical order for life-sustaining treatment (MOLST) as a written medical order by a physician, advanced practice registered nurse or physician assistant to effectuate a patient's request for life-sustaining treatment when the patient has been determined by a physician or advanced practice registered nurse to be approaching the end stage of a serious, life-limiting illness or is in a condition of advanced, chronic progressive frailty. It says patient participation in the program shall be voluntary. (This is the definition as printed in the statutes revised to January 1, 2026; see the next item for a 2026 change.)",
+      "source": "statute"
+    },
+    {
+      "id": "molst_2026",
+      "label": "MOLST change in 2026",
+      "text": "The Office of Legislative Research's 2026 Acts Affecting Health Professions and Institutions report says that under PA 26-68 (effective upon passage), a MOLST under the program is invalid unless it is completed on a Department of Public Health form. It also says the act allows physician assistants to make the determination that a patient's condition is advanced enough to qualify for the program.",
+      "source": "olr_2026"
+    }
+  ],
+  "not_stated": [
+    "Chapter 368w was read on cga.ct.gov's 'Current' page (WebFetch stored copy), which points to the 2026 Supplement revised to January 1, 2026. 2026 changes were checked through the Office of Legislative Research's 2026 Acts Affecting Health Professions and Institutions report (no change to 19a-575 to 19a-580g; MOLST change in PA 26-68 sec. 192) and the PA 26-13 (sHB 5514) summary (no change to chapter 368w); the full list of 2026 public acts was not read section by section.",
+    "Witness restrictions for health care instructions (a living will) other than Sec. 19a-576's rules for appointments: Sec. 19a-575a(a) was read as setting none; the statutory form's witness statement (author appeared adult, of sound mind, under no improper influence; any bar on the representative or conservator as witness) came back only as a summary, so its wording isn't stated.",
+    "The statutory form's full text (life support definitions, the list of treatments, the representative's authority paragraph, the conservator and anatomical gift parts) came back only as a summary, so it isn't stated beyond the section heads quoted.",
+    "The Attorney General's Connecticut's Living Will Laws page (portal.ct.gov) links four documents: the booklet 'Living Will - Your Rights to Make Health Care Decisions', an Appointment of Health Care Representative form, a Living Will - Advance Directives Combined Form and a Living Will form. Yeha's read of the undated combined form returned no 'If I am pregnant' section (which the current statutory form has), but the independent check couldn't open that PDF to confirm, so the page doesn't link or describe these forms. The booklet, separate forms and DPH copies were not read.",
+    "Sec. 1-56r (person designated for decisions), designation of a conservator rules, anatomical gift rules, DNR orders (19a-580d), Sec. 19a-580e conservator duties, documents made before October 1, 2006 (19a-580f), remote witnessing, notary fees, registry."
+  ],
+  "sources": {
+    "statute": {
+      "title": "Conn. Gen. Stat. Chapter 368w, Removal of Life Support Systems (Secs. 19a-570 to 19a-580i), Connecticut General Assembly",
+      "url": "https://cga.ct.gov/Current/pub/chap_368w.htm",
+      "read": "2026-12-25"
+    },
+    "olr_2026": {
+      "title": "2026 Acts Affecting Health Professions and Institutions, OLR Report 2026-R-0080 (June 22, 2026), Office of Legislative Research, Connecticut General Assembly",
+      "url": "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0080.pdf",
+      "read": "2026-12-25"
+    }
+  },
+  "verified": {
+    "date": "2026-12-25",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-25",
+      "result": "pass",
+      "notes": "Separate agent read Chapter 368w on cga.ct.gov (Current page, 2026 Supplement revised to Jan. 1, 2026), the AG's Connecticut's Living Will Laws page on portal.ct.gov and OLR Reports 2026-R-0080 and 2026-R-0088 and PA 26-13 on cga.ct.gov, by search. First pass: 12/18 PASS; agent_bars NEEDS REWORD (exception says 'This restriction', singular; now quoted verbatim), change_rep (cite (b) and (c)), medical_orders (out of date after PA 26-68, which lets PAs make the determination), older_forms (AG page doesn't say 'optional'; checker couldn't open the combined-form PDF to confirm no pregnancy section: fact and prose section dropped), plus prose fixes (facility bar 'there' narrowed 'one of those facilities', 'those two limits', 'nurse' for APRN, MOLST determiner list). Second pass: agent_bars, change_rep, molst_2026 PASS; medical_orders note reworded to 'as printed in the statutes revised to January 1, 2026'; prose PASS with one nit applied ('attending physician'). No 2026 act amending 19a-575 to 19a-580g found."
+    }
+  }
+}
