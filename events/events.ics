@@ -5,12 +5,22 @@ X-WR-CALNAME:Nashville death-positive & grief events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:larkspur-death-over-donuts-wintering-2027@goldensoulcircus.org
-DTSTAMP:20261224T090933Z
+DTSTAMP:20261225T090919Z
 DTSTART;TZID=America/Chicago:20270121T110000
 DTEND;TZID=America/Chicago:20270121T120000
 SUMMARY:Death Over Donuts: Wintering (Larkspur Conservation)
 LOCATION:Larkspur Library and Learning Center
 DESCRIPTION:Larkspur's monthly Death Cafe-style conversation about death\, loss and grief\, this month on the theme of wintering. Source: https://www.eventbrite.com/cc/death-over-donuts-4012453
+URL:https://www.eventbrite.com/cc/death-over-donuts-4012453
+END:VEVENT
+BEGIN:VEVENT
+UID:larkspur-death-over-donuts-love-we-carry-2027@goldensoulcircus.org
+DTSTAMP:20261225T090919Z
+DTSTART;TZID=America/Chicago:20270218T110000
+DTEND;TZID=America/Chicago:20270218T120000
+SUMMARY:Death Over Donuts: The Love We Carry (Larkspur Conservation)
+LOCATION:Larkspur Library
+DESCRIPTION:Larkspur's monthly Death Cafe-style conversation about death\, loss and grief\, this month on the theme of the love we carry. Source: https://www.eventbrite.com/cc/death-over-donuts-4012453
 URL:https://www.eventbrite.com/cc/death-over-donuts-4012453
 END:VEVENT
 END:VCALENDAR

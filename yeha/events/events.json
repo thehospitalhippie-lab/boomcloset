@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -114,7 +114,27 @@
    "caveat": "Larkspur's Eventbrite listing shows \"Thu, Jan 21 • 11:00 AM\" with no year; Jan. 21 falls on a Thursday in 2027. Confirm on the listing before you go.",
    "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
    "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
+   "confidence": "listing",
+   "host_url": "https://www.eventbrite.com/o/larkspur-conservation-58158156153"
+  },
+  {
+   "id": "larkspur-death-over-donuts-love-we-carry-2027",
+   "title": "Death Over Donuts: The Love We Carry",
+   "host": "Larkspur Conservation",
+   "type": "death-cafe",
+   "start": "2027-02-18T11:00",
+   "end": "",
+   "venue": "Larkspur Library",
+   "address": "",
+   "format": "In person",
+   "cost": "Free",
+   "summary": "Larkspur's monthly Death Cafe-style conversation about death, loss and grief, this month on the theme of the love we carry.",
+   "how_to_show_up": "Register free on Larkspur's Eventbrite page before you go.",
+   "caveat": "Larkspur's Death Over Donuts collection on Eventbrite shows \"Thu, Feb 18 • 11:00 AM\" with no year; Feb. 18 falls on a Thursday in 2027. The collection names the Larkspur Library as where the group meets. Confirm on the listing before you go.",
+   "source_url": "https://www.eventbrite.com/cc/death-over-donuts-4012453",
+   "source_title": "Larkspur Conservation: Death Over Donuts (Eventbrite)",
+   "checked": "2026-12-25",
    "confidence": "listing",
    "host_url": "https://www.eventbrite.com/o/larkspur-conservation-58158156153"
   }
@@ -138,11 +158,11 @@
    "host": "Larkspur Conservation",
    "type": "death-cafe",
    "schedule": "Larkspur's own take on a Death Cafe: a monthly gathering at the Larkspur Library in Nashville to talk about death, loss, grief and mortality. Free; register on Eventbrite.",
-   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, free (the Eventbrite listing shows no year; Jan. 21 is a Thursday in 2027). No other Death Over Donuts date was posted as of Dec 22.",
+   "next": "Next: Death Over Donuts: Wintering, Thursday, Jan. 21, 11 a.m., at the Larkspur Library and Learning Center, then Death Over Donuts: The Love We Carry, Thursday, Feb. 18, 11 a.m., both free (the Eventbrite listings show no year; both dates fall on Thursdays in 2027). No later date was posted as of Dec 25.",
    "contact": "Eventbrite: Larkspur Conservation",
    "source_url": "https://www.eventbrite.co.uk/o/larkspur-conservation-58158156153",
    "source_title": "Larkspur Conservation (Eventbrite organizer page)",
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "id": "until-death-last-chapter",
@@ -162,11 +182,11 @@
    "host": "Nashville Mortal Matters (Meetup)",
    "type": "death-cafe",
    "schedule": "Open conversations about death and dying, including ticketed dinner editions.",
-   "next": "No upcoming date was posted as of Dec 24; the newest Dying to Discuss listing found on Ticket Tailor was a dinner edition on Feb. 9, 2026, and the Meetup page still returned \"Group not found\" when checked Dec 22.",
+   "next": "No upcoming date was posted as of Dec 25; the newest Dying to Discuss listing found on Ticket Tailor was a dinner edition on Feb. 9, 2026, and the Meetup page still returned \"Group not found\" when checked Dec 22.",
    "contact": "Meetup: Nashville Mortal Matters",
    "source_url": "https://www.meetup.com/nashville-mortal-matters",
    "source_title": "Nashville Mortal Matters on Meetup",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "id": "griefshare-nashville",
