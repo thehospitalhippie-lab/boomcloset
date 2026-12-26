@@ -120,6 +120,7 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   against the sentence you wrote, not just the list.
 - Every "unless" or other exception goes in its own sentence, right next to the one requirement it relaxes, and is re-read against the statute's exact proviso. A proviso tacked onto the end of a long sentence can read as cancelling the whole rule (added 2026-12-04, from the NC 2026-12-03 and VA 2026-12-04 lessons).
 - When a page covers two documents (a power of attorney and a living will), every shared step, option or exception in the prose says which document it belongs to; an opt-out or option one statute gives must not be written as if it covered both (added 2026-12-12, from the OH and PA 2026-12-12 lessons).
+- When a list of bars or rules sits under a lead-in ("An individual is disqualified from acting as agent for an individual who lacks capacity ... if:", "If unrelated to the principal ...:"), the lead-in's condition goes into the fact and the prose for every item under it; ask WebFetch for the lead-in as its own exact quote (added 2026-12-26, from the OR 2026-12-23 and UT 2026-12-26 lessons).
 - No official page says "free": in facts write that you can download the form from the office's website;
   the title's "free" and the prose's "free download" describe the download only.
 

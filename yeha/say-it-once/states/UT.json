@@ -1,0 +1,163 @@
+{
+  "code": "UT",
+  "status": "verified",
+  "form": {
+    "title": "Optional form in Utah Code 75A-9-110 (Uniform Health Care Decisions Act), Utah State Legislature",
+    "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S110_2026010120250507.html",
+    "source": "s110"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "Utah Code 75A-9-110 prints an optional form and says it \"may be used to create an advance health care directive.\" The form has parts for naming an agent (Part A), health care instructions (Part B), optional special powers and guidance (Part C), organ donation (Part D), signatures (Part E) and information for agents (Part F). You can read and print it from the Utah State Legislature's website.",
+      "source": "s110"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Utah Code 75A-9-107(1) says an individual may create a power of attorney for health care to appoint an agent, and 75A-9-106 lets an individual create a health care instruction. Section 75A-9-101 defines \"individual\" as \"an adult or emancipated minor.\"",
+      "source": "ch9"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign (power of attorney for health care)",
+      "text": "Utah Code 75A-9-107(4) says a power of attorney for health care must be in a record, signed by the individual creating the power, and signed by an adult witness.",
+      "source": "s107"
+    },
+    {
+      "id": "signing_form",
+      "label": "When the form needs a witness",
+      "text": "Part E of the optional form in 75A-9-110 says: \"You need a witness if you are using this form to name an Agent.\" It also says the witness must be an adult.",
+      "source": "s110"
+    },
+    {
+      "id": "instruction",
+      "label": "Health care instructions",
+      "text": "Utah Code 75A-9-101 defines a health care instruction as \"a direction, whether or not in a record, made by an individual that indicates the individual's goals, preferences, or wishes\" (the definition continues). Section 75A-9-107(6) says a power of attorney for health care may include a health care instruction.",
+      "source": "ch9"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness (power of attorney for health care)",
+      "text": "Utah Code 75A-9-107(4) says the adult witness must reasonably believe your act to create the power of attorney is voluntary and knowing. The witness may not be the agent you appoint, or the agent's spouse or cohabitant. If you reside or are receiving care in a nursing home or assisted living facility, the witness also may not be the owner, operator, employee, or contractor of that nursing home or assisted living facility. Section 75A-9-101 defines a cohabitant as each of two individuals who have been living together as a couple for at least one year after each became an adult or was emancipated and who are not married to each other.",
+      "source": "s107"
+    },
+    {
+      "id": "witness_present",
+      "label": "When and how the witness is present",
+      "text": "Utah Code 75A-9-107(4)(c) says the witness must be present when you sign the power of attorney or when you represent that the power of attorney reflects your wishes. Under 75A-9-107(5), the witness counts as present if you and the witness are physically present in the same location, or are using electronic means that allow for real time audio and visual transmission and communication in real time to the same extent as if you were physically present in the same location. A witness also counts as present if you can speak to and hear each other in real time through an audio connection and either your identity is personally known to the witness, or the witness is able to authenticate your identity by receiving accurate answers from you that enable the authentication.",
+      "source": "s107"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your agent",
+      "text": "Utah Code 75A-9-107(2) says a person is disqualified from acting as your agent when you lack capacity to make health care decisions if a court finds that the potential agent poses a danger to your well-being, even if the court does not issue a protective order against them. A person is also disqualified if they are an owner, operator, employee, or contractor of a nursing home or assisted living facility in which you reside or are receiving care. That second bar does not apply if the owner, operator, employee, or contractor is your family member, your cohabitant, or a descendant of your cohabitant. Section 75A-9-101 defines a family member as a spouse, adult child, parent, or grandparent, or an adult descendant of a spouse, child, parent, or grandparent.",
+      "source": "s107"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind",
+      "text": "Utah Code 75A-9-114(1) and (2) say you may revoke the appointment of an agent, the designation of a default surrogate, or a health care instruction, in whole or in part, by any act that clearly indicates you intend to revoke it, including an oral statement to a health care professional. You can't revoke if a court finds you lack capacity to do so. You also can't revoke if you are found under 75A-9-103(2) to lack capacity to do so and, if you object to that finding, it is confirmed under 75A-9-104(4)(d). Under 75A-9-114(3), except as 75A-9-109 provides, a later advance health care directive that conflicts with an earlier one revokes the earlier directive to the extent of the conflict.",
+      "source": "s114"
+    },
+    {
+      "id": "change_spouse",
+      "label": "If your agent is your spouse",
+      "text": "Utah Code 75A-9-114(4) says that unless your advance health care directive says otherwise, the appointment of your spouse as your agent is revoked if: a petition for annulment, divorce, dissolution of marriage, legal separation, or termination has been filed and not dismissed or withdrawn; a decree of annulment, divorce, dissolution of marriage, legal separation, or termination has been issued; you and your spouse have agreed in a record to a legal separation; or your spouse has willfully deserted you for more than one year.",
+      "source": "s114"
+    },
+    {
+      "id": "copies",
+      "label": "Copies",
+      "text": "Utah Code 75A-9-124(1) says a physical or electronic copy of an advance health care directive has the same effect as the original. Section 75A-9-124(2) lets you create a certified physical copy of an electronic directive by affirming under penalty of perjury that the physical copy is a complete and accurate copy.",
+      "source": "s124"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Directives made in another state",
+      "text": "Utah Code 75A-9-115(1) says an advance health care directive created outside Utah is valid if it complies with the law of the state specified in the directive or, if a state is not specified, the state in which you created the directive; or if it complies with Utah's chapter.",
+      "source": "s115"
+    },
+    {
+      "id": "old",
+      "label": "Directives made before 2026",
+      "text": "Utah Code 75A-9-129 says the chapter \"applies to an advance health care directive created before, on, or after January 1, 2026.\"",
+      "source": "s129"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (OLST)",
+      "text": "The Order for Life Sustaining Treatment (OLST) form posted on dlbc.utah.gov is signed by the patient or a surrogate decision maker and by a medical provider (MD, DO, PA or APRN). The form says: \"The OLST is not an Advance Directive and does not replace it.\"",
+      "source": "olst"
+    }
+  ],
+  "not_stated": [
+    "Currency: Title 75A Chapter 9 (Uniform Health Care Decisions Act, enacted by Chapter 439, 2025 General Session, 2025 S.B. 134) was read on le.utah.gov in its version effective 1/1/2026; the section pages read show no later amendment. The old Title 75A Chapter 3 (Health Care Decisions, effective 9/1/2024) is marked 'Sunsets 1/1/2026'. 2026 H.B. 181 (Uniform Estate Planning Amendments, enacting the Uniform Electronic Estate Planning Documents Act at 75-13-101 to 75-13-303, effective May 6, 2026) doesn't list any 75A-9 section; its effect on electronic directives wasn't read. Other 2026 bills weren't searched section by section.",
+    "Minimum age as a number: the chapter says 'an adult or emancipated minor' and doesn't define 'adult'.",
+    "Notary: Chapter 9's signing rule (75A-9-107(4)) names a witness only; no notary rule was read, so none is claimed.",
+    "Signing or witness rules for a health care instruction made on its own (without naming an agent) beyond the definition and the form's Part E sentence: 75A-9-106 was read only as a summary.",
+    "75A-9-106(2) (a health care professional documents an instruction in the medical record) came back only as a summary, so it isn't stated.",
+    "75A-9-108 and 75A-9-109 (advance mental health care directives), 75A-9-111 to 75A-9-113 (default surrogates), 75A-9-117 to 75A-9-119 (agent powers, co-agents, alternate agents), when an agent's authority begins, the form's full Part A to Part F text and the definitions of 'record' and 'assisted living facility' (not defined in the chapter).",
+    "The 75A-9-102 capacity definition came back only partly verbatim, so it isn't stated.",
+    "The OLST form's governing statute or rule (no citation printed on the form) and the posting agency's name (not spelled out on the form).",
+    "Forms on non-government hosts (University of Utah Health, the University of Utah Center on Aging, Intermountain Health, the Utah State Bar's young lawyers division) are leads only and aren't linked.",
+    "Registry, remote notarization, fees."
+  ],
+  "sources": {
+    "ch9": {
+      "title": "Utah Code Title 75A, Chapter 9, Uniform Health Care Decisions Act (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9_2026010120250507.pdf",
+      "read": "2026-12-26"
+    },
+    "s101": {
+      "title": "Utah Code 75A-9-101, Definitions (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S101_2026010120250507.pdf",
+      "read": "2026-12-26"
+    },
+    "s107": {
+      "title": "Utah Code 75A-9-107, Power of attorney for health care (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S107_2026010120250507.html",
+      "read": "2026-12-26"
+    },
+    "s110": {
+      "title": "Utah Code 75A-9-110, Optional form (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S110_2026010120250507.html",
+      "read": "2026-12-26"
+    },
+    "s114": {
+      "title": "Utah Code 75A-9-114, Revocation (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S114_2026010120250507.html",
+      "read": "2026-12-26"
+    },
+    "s115": {
+      "title": "Utah Code 75A-9-115, Validity of advance health care directive -- Conflict with other law (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S115_2026010120250507.html",
+      "read": "2026-12-26"
+    },
+    "s124": {
+      "title": "Utah Code 75A-9-124, Effect of copy -- Certified physical copy (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S124_2026010120250507.html",
+      "read": "2026-12-26"
+    },
+    "s129": {
+      "title": "Utah Code 75A-9-129, Transitional provision (Effective 1/1/2026), Utah State Legislature",
+      "url": "https://le.utah.gov/xcode/Title75A/Chapter9/C75A-9-S129_2026010120250507.html",
+      "read": "2026-12-26"
+    },
+    "olst": {
+      "title": "Order for Life Sustaining Treatment (OLST) form (file dated April 2026), dlbc.utah.gov",
+      "url": "https://dlbc.utah.gov/wp-content/uploads/Order-for-Life-Sustaining-Treatment-_-April-2026.pdf",
+      "read": "2026-12-26"
+    }
+  },
+  "verified": {
+    "date": "2026-12-26",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-26",
+      "result": "pass",
+      "notes": "Separate agent read Utah Code 75A-9-101, 106, 107, 110, 114, 115, 124 and 129 (Effective 1/1/2026, enacted by Chapter 439, 2025 General Session) on le.utah.gov (.html/.xml/.pdf copies) and the OLST form on dlbc.utah.gov, by search. First pass: 12/14 PASS; witness_present NEEDS REWORD (dropped the video clause's 'to the same extent as if ... physically present' condition and added 'to questions'), agent_bars NEEDS REWORD (dropped 'for an individual who lacks capacity to make health care decisions'); instruction quote extended to 'goals, preferences, or wishes'; prose fixes: agent-sweetheart joke broader than spouse/cohabitant, 114(3) exception to 75A-9-109 dropped, 'if you can't' for the agent unsupported, cohabitant wording, 'same room'/'video call' narrowed, default surrogate added to revocation, disclaimer now adults and emancipated minors, pre-2026 directives line made literal. Second pass: all three changed facts PASS, all prose items fixed; one nit applied ('own health care decisions'). No 2026 amendment to these sections found; 26B-2-801 (OLST part) has a 5/6/2026 version that doesn't touch Chapter 9."
+    }
+  }
+}
