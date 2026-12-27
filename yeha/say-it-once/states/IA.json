@@ -1,0 +1,153 @@
+{
+  "code": "IA",
+  "status": "verified",
+  "form": {
+    "title": "Iowa Code chapter 144B (Iowa Code 2027), with the optional durable power of attorney for health care form in section 144B.5, Iowa Legislature",
+    "url": "https://www.legis.iowa.gov/docs/code//144B.pdf",
+    "source": "c144b"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "No state agency form was found on Iowa's official websites. Iowa Code 144B.5(1) says a durable power of attorney for health care executed under chapter 144B \"may, but need not, be in the following form\" and prints that form. You can read and print it from the Iowa Legislature's website.",
+      "source": "c144b"
+    },
+    {
+      "id": "form_lw",
+      "label": "Declaration (living will) form",
+      "text": "Iowa Code 144A.3(5) says a declaration executed under chapter 144A \"may, but need not, be in the following form\" and prints that form. You can read and print it from the Iowa Legislature's website.",
+      "source": "c144a"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Iowa Code 144B.1 defines the principal of a durable power of attorney for health care as \"a person age eighteen or older who has executed\" one.",
+      "source": "c144b"
+    },
+    {
+      "id": "who_lw",
+      "label": "Who can make a declaration (living will)",
+      "text": "Iowa Code 144A.3(1) says \"A competent adult may execute a declaration at any time,\" and section 144A.2 defines an adult as an individual eighteen years of age or older.",
+      "source": "c144a"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign (durable power of attorney for health care)",
+      "text": "Iowa Code 144B.3(1) says an attorney in fact makes health care decisions only if the durable power of attorney for health care explicitly authorizes the attorney in fact to make health care decisions, and it contains the date of its execution and is witnessed or acknowledged by one of two methods. Method one: it is signed by at least two individuals who, in the presence of each other and the principal, witnessed the signing of the instrument by the principal or by another person acting on behalf of the principal at the principal's direction. Method two: it is acknowledged before a notarial officer within this state as provided in chapter 9B.",
+      "source": "c144b"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness (durable power of attorney for health care)",
+      "text": "Iowa Code 144B.3(2) says these individuals shall not be witnesses for a durable power of attorney for health care: a health care provider attending the principal on the date of execution; an employee of a health care provider attending the principal on the date of execution; the individual designated in the durable power of attorney for health care as the attorney in fact; and an individual who is less than eighteen years of age. Section 144B.3(3) says at least one of the witnesses shall be an individual who is not a relative of the principal by blood, marriage, or adoption within the third degree of consanguinity.",
+      "source": "c144b"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to sign (declaration, or living will)",
+      "text": "Iowa Code 144A.3(2) says the declaration must be signed by the declarant or another person acting on behalf of the declarant at the direction of the declarant, must contain the date of the declaration's execution, and must be witnessed or acknowledged by one of two methods. Method one: it is signed by at least two individuals who, in the presence of each other and the declarant, witnessed the signing of the declaration by the declarant or by another person acting on behalf of the declarant at the declarant's direction. Method two: it is acknowledged before a notarial officer within this state as provided in chapter 9B.",
+      "source": "s144a3"
+    },
+    {
+      "id": "witnesses_lw",
+      "label": "Who can be a witness (declaration, or living will)",
+      "text": "For the two-witness method, Iowa Code 144A.3(2)(a) says at least one of the witnesses shall be an individual who is not a relative of the declarant by blood, marriage, or adoption within the third degree of consanguinity. It says these individuals shall not be witnesses for a declaration: a health care provider attending the declarant on the date of execution of the declaration; an employee of a health care provider attending the declarant on the date of execution of the declaration; and an individual who is less than eighteen years of age.",
+      "source": "s144a3"
+    },
+    {
+      "id": "when_lw",
+      "label": "When a declaration applies",
+      "text": "Iowa Code 144A.3(1) says a declaration directs that life-sustaining procedures be withheld or withdrawn, and that it \"shall be given operative effect only if\" the declarant's condition is determined to be terminal and the declarant is not able to make treatment decisions. Under 144A.6(2), the declaration of a qualified patient known to the attending provider to be pregnant shall not be in effect as long as the fetus could develop to the point of live birth with continued application of life-sustaining procedures.",
+      "source": "c144a"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your attorney in fact",
+      "text": "Iowa Code 144B.4 says these individuals shall not be designated as the attorney in fact to make health care decisions under a durable power of attorney for health care: a health care provider attending the principal on the date of execution; and an employee of a health care provider attending the principal on the date of execution. The employee bar does not apply if the individual to be designated is related to the principal by blood, marriage, or adoption within the third degree of consanguinity.",
+      "source": "c144b"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind (durable power of attorney for health care)",
+      "text": "Iowa Code 144B.8(1) says a durable power of attorney for health care may be revoked at any time and in any manner by which the principal is able to communicate the intent to revoke, without regard to mental or physical condition. Revocation may be by notifying the attorney in fact orally or in writing, or by notifying a health care provider orally or in writing while that provider is engaged in providing health care to the principal. A revocation is only effective as to a health care provider upon its communication to the provider by the principal or by another to whom the principal has communicated revocation. Under 144B.8(3), unless it provides otherwise, a valid durable power of attorney for health care revokes any prior durable power of attorney for health care.",
+      "source": "c144b"
+    },
+    {
+      "id": "change_spouse",
+      "label": "If your attorney in fact is your spouse",
+      "text": "Iowa Code 144B.12(3) says that if, after you execute a durable power of attorney for health care designating your spouse as attorney in fact, the marriage between you and the attorney in fact is dissolved, the power is thereby revoked. In the event of remarriage to each other, the power is reinstated unless otherwise revoked by you.",
+      "source": "c144b"
+    },
+    {
+      "id": "change_lw",
+      "label": "Changing your mind (declaration, or living will)",
+      "text": "Iowa Code 144A.4(1) says a declaration may be revoked at any time and in any manner by which the declarant is able to communicate the declarant's intent to revoke, without regard to mental or physical condition. A revocation is only effective as to the attending provider upon communication to such attending provider by the declarant or by another to whom the revocation was communicated. Under 144A.4(2), the attending provider shall make the revocation a part of the declarant's medical record.",
+      "source": "c144a"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Powers of attorney made in another state, or by veterans",
+      "text": "Iowa Code 144B.3(4) says a durable power of attorney for health care or similar document executed in another state or jurisdiction in compliance with the law of that state or jurisdiction shall be deemed valid and enforceable in Iowa, to the extent the document is consistent with Iowa law. A durable power of attorney or similar document executed by a veteran of the armed forces which is in compliance with the federal department of veterans affairs advance directive requirements shall be deemed valid and enforceable.",
+      "source": "c144b"
+    },
+    {
+      "id": "old",
+      "label": "Powers of attorney made before May 8, 1991",
+      "text": "Iowa Code 144B.2 says a document executed prior to May 8, 1991, purporting to create a durable power of attorney for health care shall be deemed valid if the document specifically authorizes the attorney in fact to make health care decisions and is signed by the principal.",
+      "source": "c144b"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (POST)",
+      "text": "Iowa Code 144D.1 defines the physician orders for scope of treatment (POST) form as a document containing medical orders that summarizes a patient's preferences for life-sustaining treatments and interventions, and says it \"acts as a complement to and does not supersede\" any valid advance directive. Under 144D.2, it is signed and dated by the patient or the patient's legal representative and by the patient's physician, advanced registered nurse practitioner, or physician associate.",
+      "source": "c144d"
+    }
+  ],
+  "not_stated": [
+    "Currency: chapters 144A, 144B and 144D were read in the Iowa Code 2027 edition on legis.iowa.gov, which carries 2026 Acts ch 1071 (HF 2305: 'attending provider' wording, the 144A.3(5) and 144B.5(1) forms, 144A.4 revocation, new 144A.7B) and 2026 Acts ch 1009 (SF 2198: 144B.6(2) attorney in fact's duties). Neither changes 144A.3(2) or 144B.3. 2026 Acts ch 1108 (HF 2562, health care decision-making authority for persons unable to consent) was seen only as a title in the Acts chapter list; its sections weren't read.",
+    "No state agency fill-in form: the HHS 'Health Care Power of Attorney FAQs' file on hhs.iowa.gov names no publisher or date, points to the Iowa State Bar Association for a form and has no signing rules, so it isn't cited. Hospital and private forms (University of Iowa Health Care, MercyOne, CaringInfo, Rocket Lawyer) are leads only and aren't linked.",
+    "Notary: whether the witness bars in 144B.3(2) or 144A.3(2)(a) also limit who may be the notarial officer isn't stated in those sections, so nothing is claimed; chapter 9B (notarial acts) wasn't read.",
+    "144B.6 (when the attorney in fact may decide, priority over a guardian, duty to follow the principal's wishes as amended by 2026 Acts ch 1009) came back only as a summary, so it isn't stated.",
+    "144A.7 (decisions for a patient with no declaration, surrogate priority list), 144A.7A and 144A.7B (out-of-hospital DNR orders and resuscitation), 144A.5 (terminal condition confirmation), 144B.7 (medical records), 144B.9 to 144B.11.",
+    "Copies of the documents, a state registry, remote witnessing and notary fees: no official page read on these.",
+    "The full text of the 144A.3(5) and 144B.5(1) forms beyond their lead-ins.",
+    "144A.3(4) (declarations executed in another state or by a veteran) came back only as a partial quote, so only the 144B.3(4) rule for powers of attorney is stated."
+  ],
+  "sources": {
+    "c144b": {
+      "title": "Iowa Code 2027, Chapter 144B, Durable Power of Attorney for Health Care (sections 144B.1 to 144B.12), Iowa Legislature",
+      "url": "https://www.legis.iowa.gov/docs/code//144B.pdf",
+      "read": "2026-12-27"
+    },
+    "c144a": {
+      "title": "Iowa Code 2027, Chapter 144A, Life-sustaining Procedures Act (sections 144A.2, 144A.3, 144A.4, 144A.6), Iowa Legislature",
+      "url": "https://www.legis.iowa.gov/docs/code/144a.pdf",
+      "read": "2026-12-27"
+    },
+    "s144a3": {
+      "title": "Iowa Code 2027, Section 144A.3, Declaration relating to use of life-sustaining procedures, Iowa Legislature",
+      "url": "https://www.legis.iowa.gov/docs/code/144a.3.pdf",
+      "read": "2026-12-27"
+    },
+    "c144d": {
+      "title": "Iowa Code 2027, Chapter 144D, Physician Orders for Scope of Treatment, Iowa Legislature",
+      "url": "https://www.legis.iowa.gov/docs/code//144D.pdf",
+      "read": "2026-12-27"
+    },
+    "ch1071": {
+      "title": "2026 Iowa Acts, Chapter 1071 (HF 2305), Health care decision making and programs, approved May 2, 2026, Iowa Legislature",
+      "url": "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1071.pdf",
+      "read": "2026-12-27"
+    }
+  },
+  "verified": {
+    "date": "2026-12-27",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-27",
+      "result": "pass",
+      "notes": "Separate agent read Iowa Code 2027 chapters 144A (144A.2, 144A.3, 144A.4, 144A.6), 144B (144B.1-144B.5, 144B.8, 144B.12) and 144D (144D.1, 144D.2) on legis.iowa.gov by search, plus hhs.iowa.gov/ipost and two HHS files (no state-agency fill-in form found; the HC-POA FAQ points to the Iowa State Bar Association). First pass: all 16 facts PASS. Prose fixes: witnesses 'sign in front of you and each other' (law: witness the signing in the presence of each other and you) in the short version and plain-words section; a joke line that carried the DPOA-only attorney-in-fact witness bar to the declaration; 'nurse on duty' narrowed to the nurse caring for you; 'the same kinds of people' for declaration witnesses; declaration 'says whether you want' (law: directs withholding or withdrawal); unsupported 'when you can't' for the attorney in fact; 'agent' in the description; witness rules tied to the two-witness method. Second pass on revised prose: PASS."
+    }
+  }
+}
