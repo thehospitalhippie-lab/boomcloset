@@ -1,0 +1,162 @@
+{
+  "code": "NV",
+  "status": "verified",
+  "form": {
+    "title": "Nevada Revised Statutes chapter 162A (revised April 15, 2026), with the advance health-care directive form in NRS 162A.855, Nevada Legislature",
+    "url": "https://www.leg.state.nv.us/nrs/NRS-162A.html",
+    "source": "nrs162a"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "NRS 162A.855 says \"The following form may be used to create an advance health-care directive\" and prints a form titled ADVANCE HEALTH-CARE DIRECTIVE. NRS 162A.715 says an advance health-care directive means a power of attorney for health care. The form says you can use it to name someone to make health care decisions for you (your agent), to state your wishes, preferences and goals for health care, and to say if you want to be an organ donor after you die. You can read and print it from the Nevada Legislature's website.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "form_lw",
+      "label": "Declaration (living will) forms",
+      "text": "Nevada's law on withholding or withdrawal of life-sustaining treatment (NRS 449A.400 to 449A.481) has two declaration forms: NRS 449A.436, a form of declaration directing a physician or advanced practice registered nurse to withhold or withdraw life-sustaining treatment, and NRS 449A.439, a form of declaration designating another person to decide to withhold or withdraw life-sustaining treatment. You can read them on the Nevada Legislature's website.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "other_forms",
+      "label": "Special power of attorney forms",
+      "text": "Chapter 162A also has NRS 162A.865, \"Power of attorney for adult with intellectual disability: Form,\" and NRS 162A.870, \"Power of attorney for adult with dementia: Form.\" Their own witness instructions aren't stated on this page; read them on the Nevada Legislature's website.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "who",
+      "label": "Who can make a power of attorney for health care",
+      "text": "NRS 162A.790(1) says any adult person may execute a power of attorney enabling the agent named in it to make decisions concerning health care for the principal if that principal becomes incapable of giving informed consent concerning such decisions.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "who_lw",
+      "label": "Who can make a declaration (living will)",
+      "text": "NRS 449A.433(1) says a person of sound mind and 18 or more years of age may execute at any time a declaration governing the withholding or withdrawal of life-sustaining treatment. The declarant may designate another natural person of sound mind and 18 or more years of age to make decisions governing the withholding or withdrawal of life-sustaining treatment.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign (power of attorney for health care)",
+      "text": "NRS 162A.790(2) says a power of attorney for health care must be signed by the principal. The principal's signature must be either acknowledged before a notary public, or witnessed by two adult witnesses.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness (power of attorney for health care)",
+      "text": "Under NRS 162A.790(2)(b), witnesses must be adults, and there must be two. NRS 162A.790(3) says neither of the witnesses to a principal's signature may be the owner, operator or employee of a nursing home if the principal resides in the nursing home.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "witnesses_form",
+      "label": "What the state's form says about witnesses",
+      "text": "The witness part of the NRS 162A.855 form says: \"You need two witnesses if you are using this form to name an agent.\" It says the witnesses must be adults and cannot be the person you are naming as agent. It says that if you live in a nursing home, the witness cannot be an employee of the home or someone who owns or runs the home. It also tells witnesses to sign only if they think the person signing is doing it voluntarily.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to sign (declaration, or living will)",
+      "text": "NRS 449A.433(1) says the declaration must be signed by the declarant, or another at the declarant's direction, and attested by two witnesses.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "poa_as_declaration",
+      "label": "A power of attorney can count as a declaration",
+      "text": "NRS 449A.433(3) says a durable power of attorney for health care properly executed pursuant to NRS 162A.790 regarding the withholding or withdrawal of life-sustaining treatment constitutes, for the purposes of NRS 449A.400 to 449A.481, a properly executed declaration.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "when_lw",
+      "label": "When a declaration applies",
+      "text": "NRS 449A.442 says a declaration becomes operative when it is communicated to the attending physician or attending advanced practice registered nurse and the declarant is determined by the attending physician or attending advanced practice registered nurse to be in a terminal condition and no longer able to make decisions regarding administration of life-sustaining treatment.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your agent",
+      "text": "NRS 162A.840(1) says that, except as provided in subsection 2, a principal may not name as agent in a power of attorney for health care: his or her provider of health care; an employee of his or her provider of health care; an operator of a health care facility; or an employee of a health care facility. NRS 162A.840(2) says a principal may name as agent any of those persons if that person is the spouse, legal guardian or next of kin of the principal.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "change",
+      "label": "Changing your mind (power of attorney for health care)",
+      "text": "NRS 162A.820(1) says a power of attorney for health care terminates when, among other things, the principal revokes the power of attorney. NRS 162A.820(5) says an execution of a power of attorney for health care automatically revokes any previous power of attorney to make health care decisions.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "change_spouse",
+      "label": "If your agent is your spouse",
+      "text": "NRS 162A.820(2)(c) says an agent's authority under a power of attorney for health care terminates when an action is filed for the dissolution or annulment of the agent's marriage to the principal, unless the power of attorney otherwise provides.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "change_lw",
+      "label": "Changing your mind (declaration, or living will)",
+      "text": "NRS 449A.445(1) says a declarant may revoke a declaration at any time and in any manner, without regard to his or her mental or physical condition. A revocation is effective upon its communication to the attending physician or other provider of health care by the declarant or a witness to the revocation. Under NRS 449A.445(2), the attending physician or other provider of health care shall make the revocation a part of the declarant's medical record.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Powers of attorney made in another state",
+      "text": "NRS 162A.790(4) says a power of attorney executed in a jurisdiction outside of Nevada is valid in Nevada if, when it was executed, the execution complied with the laws of that jurisdiction or the requirements for a military power of attorney pursuant to 10 U.S.C. § 1044b.",
+      "source": "nrs162a"
+    },
+    {
+      "id": "registry",
+      "label": "State registry",
+      "text": "NRS 449A.712 says the Secretary of State shall establish and maintain the Registry of Advance Directives for Health Care. Under NRS 449A.715(1), a person who wishes to register an advance directive must submit an application in the form prescribed by the Secretary of State, a copy of the advance directive, and the fee, if any, established by the Secretary of State. NRS 449A.724(3) says failure to register an advance directive does not affect the validity of the advance directive.",
+      "source": "nrs449a"
+    },
+    {
+      "id": "medical_orders",
+      "label": "Medical orders (POLST)",
+      "text": "The Division of Public and Behavioral Health's POLST page says the Provider Order for Life-Sustaining Treatment (POLST) form is a concise medical order. It says the POLST cannot be honored unless it is signed by the patient, their legal representative or surrogate, and the patient's physician, APRN or physician's assistant. It says \"An Advance Directive is a legal document, not a medical order.\"",
+      "source": "polst"
+    }
+  ],
+  "not_stated": [
+    "Currency: chapter 162A and chapter 449A were read on leg.state.nv.us pages headed 'Rev. 4/15/2026 ... 2025' (2025 session). History notes: 162A.790 last amended 2023 (Stats. 2023, p. 490); 162A.715 and 162A.855 added 2023; 162A.820 and 162A.840 added 2009. 2025 AB 461 (powers of attorney) was read as enrolled: it deletes all its 162A amendments, adds a section to ch. 427A and asks the Guardianship Commission to study the Uniform Health-Care Decisions Act; it changes no signing or witness rule.",
+    "State agency fill-in form: none was looked for beyond the statute; the form link is the NRS 162A.855 statutory form. Hospital and private forms (CaringInfo, Dignity Health, Rocket Lawyer, eForms) are leads only.",
+    "Whether the NRS 162A.855 form has a notary block: the form's Part 5 came back with witness lines; whether it lacks a notary acknowledgment was seen only in a WebFetch summary, so nothing is claimed about it. The statute (162A.790(2)) allows either notary acknowledgment or two adult witnesses.",
+    "Witness qualifications for a declaration under NRS 449A.433: a WebFetch summary said 449A.400-449A.481 set none; not confirmed verbatim, so nothing is claimed.",
+    "NRS 162A.810 (when the power of attorney takes effect; incapacity determination) came back only as a paraphrase, so it isn't stated.",
+    "The full NRS 162A.820 list (subsections 1(a),(c),(d), 2(a),(b),(d), 3, 4, 6), and how a power of attorney is revoked (no method section read).",
+    "NRS 162A.830 (co-agents and successor agents), 162A.850 (agent's prohibited acts), 162A.865 and 162A.870 (intellectual disability and dementia forms), 449A.451 (pregnancy, nutrition and hydration), 449A.481 (out-of-state declarations, older instruments).",
+    "The Secretary of State's Nevada Lockbox pages came back only on nvsosuat.nv.gov (a test host name), so they aren't cited or linked; registry fee amounts aren't stated.",
+    "Copies, remote witnessing, notary fees, out-of-hospital DNR rules: no official page read on these.",
+    "The NRS 162A.865 and 162A.870 forms' witness instructions (the independent check saw them only as a paraphrase: witnesses who know the principal, one not a relative or heir), so only the forms' titles are stated."
+  ],
+  "sources": {
+    "nrs162a": {
+      "title": "Nevada Revised Statutes chapter 162A, Powers of Attorney (NRS 162A.700 to 162A.870, power of attorney for health care), Nevada Legislature, Rev. 4/15/2026",
+      "url": "https://www.leg.state.nv.us/nrs/NRS-162A.html",
+      "read": "2026-12-28"
+    },
+    "nrs449a": {
+      "title": "Nevada Revised Statutes chapter 449A (NRS 449A.400 to 449A.481, withholding or withdrawal of life-sustaining treatment; NRS 449A.700 to 449A.739, Registry of Advance Directives for Health Care), Nevada Legislature, Rev. 4/15/2026",
+      "url": "https://www.leg.state.nv.us/nrS/NRS-449A.html",
+      "read": "2026-12-28"
+    },
+    "polst": {
+      "title": "Do Not Resuscitate (DNR) & Physician Order for Life-Sustaining Treatment (POLST), Nevada Division of Public and Behavioral Health (last updated 12/10/2025)",
+      "url": "https://dpbh.nv.gov/Reg/DNR-POLST/NVPOLST",
+      "read": "2026-12-28"
+    },
+    "ab461": {
+      "title": "Assembly Bill No. 461 (83rd Session, 2025), enrolled, Nevada Legislature",
+      "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB461_EN.pdf",
+      "read": "2026-12-28"
+    }
+  },
+  "verified": {
+    "date": "2026-12-28",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-28",
+      "result": "pass",
+      "notes": "Separate agent read NRS chapter 162A (162A.715, 790, 820, 840, 855, catchlines of 865/870) and chapter 449A (449A.433, 436, 439, 442, 445, 712, 715, 724) on leg.state.nv.us (Rev. 4/15/2026, 2025) and the DPBH POLST page by search. First pass: 16/17 facts PASS, medical_orders NEEDS REWORD ('the patient's physician'); prose fixes: description put 'the form' next to the notary option and omitted living wills; short version offered a notary without saying the form says you need two witnesses to name an agent; joke 'they can hold the pen' conflicted with 162A.790(2) (principal must sign); 'signing a new' POA for 'an execution of'; 'free download' for a statute page; 'usually' and the 162A.865/870 special forms unmentioned (other_forms fact added); disclaimer too broad; 'optional' registering. Second pass: both changed facts PASS and 8/9 prose items PASS; a clause that the form 'has lines for two witnesses' rested on a WebFetch summary and was deleted. Not claimed: whether the 162A.855 form has a notary block. No 2025 amendment in the history notes of 162A.790, 162A.855 or 449A.433."
+    }
+  }
+}
