@@ -600,6 +600,7 @@
   .give-card .book-step{margin-bottom:var(--space-5);}
   .give-other{max-width:220px; margin-top:var(--space-3);}
   .give-other[hidden]{display:none;}
+  .pill[hidden]{display:none;}
   .give-actions{display:flex; align-items:center; gap:var(--space-3); flex-wrap:wrap;}
   .give-card .form-status{margin-top:var(--space-4);}
   .sponsor-wall{
@@ -1643,7 +1644,7 @@
 
     <div class="help-line">
       <h3 class="title title--card">Want to help without booking?</h3>
-      <p>Every cup keeps the sound bowls charged and the balloons full. <a class="link-accent" href="#supporters">Buy us a coffee</a></p>
+      <p>Every gift keeps the sound bowls charged and the balloons full. <a class="link-accent" href="#supporters">Make a gift</a></p>
     </div>
   </div>
 </section>
@@ -1901,14 +1902,15 @@
           <button class="pill" type="button" role="radio" aria-checked="false" data-value="other">Other</button>
         </div>
         <label class="field-wrap give-other" for="giveOther" hidden><span class="field-label">Your amount in dollars</span>
-          <input class="field" type="number" id="giveOther" min="1" step="1" inputmode="numeric" placeholder="35"></label>
+          <input class="field" type="number" id="giveOther" min="1" max="10000" step="1" inputmode="numeric" placeholder="35"></label>
       </div>
       <div class="give-actions">
         <button class="btn btn--primary btn--lg" id="giveBtn" type="button">Give $50</button>
       </div>
-      <p class="give-trust">You’ll finish on our Buy Me a Coffee page, which opens in a new tab.</p>
+      <p class="give-trust" id="giveHow"></p>
       <div class="form-status" id="giveStatus" role="status"></div>
       <p class="give-trust">Every gift goes to Golden Soul Circus and pays for sessions offered free or at a reduced rate. Golden Soul Circus, Inc. is a 501(c)(3) nonprofit, so your gift is tax-deductible to the extent allowed by law.</p>
+      <p class="give-trust">Giving monthly? You can change or stop your gift any time. <button class="talk-cta js-book" type="button" data-program="Not sure yet — let's talk" data-note="I'd like to change or stop my monthly gift.">Send us a note</button></p>
     </div>
 
     <div class="eyebrow" id="lblSupporters">OUR GOLDEN SUPPORTERS</div>
@@ -2322,25 +2324,43 @@
     e.preventDefault();
     goToDeck();
   }));
-  /* ----- Giving (preview) ----- */
+  /* ----- Giving: Stripe pages in Golden Soul Circus's own account ----- */
+  const GIVE_ONCE = 'https://donate.stripe.com/cNidRb2F668T7jk7o7gIo00';   /* any amount; __prefilled_amount is in cents */
+  const GIVE_MONTHLY = {   /* Stripe only allows fixed monthly amounts, so one page each */
+    25: 'https://donate.stripe.com/14A6oJfrS0Oz7jk4bVgIo01',
+    50: 'https://donate.stripe.com/5kQ28tenO54P7jk23NgIo02',
+    100: 'https://donate.stripe.com/aFa4gBgvW1SD0UWbEngIo03',
+    250: 'https://donate.stripe.com/bJecN7enO8h1eLMeQzgIo04'
+  };
   const giveBtn = document.getElementById('giveBtn');
+  const giveHow = document.getElementById('giveHow');
   const giveOtherWrap = document.querySelector('.give-other');
   const giveOther = document.getElementById('giveOther');
   const giveStatus = document.getElementById('giveStatus');
+  const giveOtherPill = document.querySelector('#giveAmtRow .pill[data-value="other"]');
   function pressIn(rowId, pill){
     document.querySelectorAll('#' + rowId + ' .pill').forEach(p => p.setAttribute('aria-checked', String(p === pill)));
+  }
+  function giveMonthly(){
+    return document.querySelector('#giveFreqRow .pill[aria-checked="true"]').dataset.value === 'monthly';
   }
   function giveAmount(){
     const v = document.querySelector('#giveAmtRow .pill[aria-checked="true"]').dataset.value;
     if(v !== 'other') return Number(v);
     const n = Math.round(Number(giveOther.value));
-    return n > 0 ? n : null;
+    return n > 0 && n <= 10000 ? n : null;
   }
   function updateGive(){
-    const monthly = document.querySelector('#giveFreqRow .pill[aria-checked="true"]').dataset.value === 'monthly';
+    const monthly = giveMonthly();
+    giveOtherPill.hidden = monthly;
+    if(monthly && giveOtherPill.getAttribute('aria-checked') === 'true'){
+      pressIn('giveAmtRow', document.querySelector('#giveAmtRow .pill[data-value="50"]'));
+      giveOtherWrap.hidden = true;
+    }
     const amt = giveAmount();
     giveBtn.disabled = !amt;
-    giveBtn.textContent = amt ? 'Give $' + amt + (monthly ? ' monthly' : '') : 'Enter an amount';
+    giveBtn.textContent = amt ? 'Give $' + amt + (monthly ? ' monthly' : '') : 'Enter $1 to $10,000';
+    giveHow.textContent = 'You’ll finish on our secure giving page with Stripe, which opens in a new tab.' + (monthly ? ' You’ll be charged today and then once a month.' : '');
     giveStatus.textContent = '';
   }
   ['giveFreqRow','giveAmtRow'].forEach(rowId => {
@@ -2357,9 +2377,10 @@
   giveOther.addEventListener('input', updateGive);
   giveBtn.addEventListener('click', () => {
     const amt = giveAmount(); if(!amt) return;
-    const monthly = document.querySelector('#giveFreqRow .pill[aria-checked="true"]').dataset.value === 'monthly';
-    window.open('https://buymeacoffee.com/thehospitab', '_blank', 'noopener');
-    giveStatus.textContent = 'Thank you! Our Buy Me a Coffee page opened in a new tab. Enter $' + amt + ' there' + (monthly ? ', and choose a monthly membership if you see one' : '') + ' to finish.';
+    const monthly = giveMonthly();
+    const url = monthly ? GIVE_MONTHLY[amt] : GIVE_ONCE + '?__prefilled_amount=' + amt * 100;
+    window.open(url, '_blank', 'noopener');
+    giveStatus.innerHTML = 'Thank you! Your $' + amt + (monthly ? ' monthly' : '') + ' gift is ready to finish in the new tab. <a href="' + url + '" target="_blank" rel="noopener">Open it again</a>';
   });
   updateGive();
 
