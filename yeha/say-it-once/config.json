@@ -41,7 +41,7 @@
     "UT": {"name": "Utah", "slug": "utah", "official_domains": ["utah.gov"]},
     "IA": {"name": "Iowa", "slug": "iowa", "official_domains": ["iowa.gov"]},
     "NV": {"name": "Nevada", "slug": "nevada", "official_domains": ["nv.gov", "state.nv.us", "nvsos.gov"]},
-    "KS": {"name": "Kansas", "slug": "kansas", "official_domains": ["ks.gov", "kansas.gov", "kslegislature.gov"]},
+    "KS": {"name": "Kansas", "slug": "kansas", "official_domains": ["ks.gov", "kansas.gov", "kslegislature.gov", "ksrevisor.gov"]},
     "NM": {"name": "New Mexico", "slug": "new-mexico", "official_domains": ["nm.gov", "nmlegis.gov", "state.nm.us"]},
     "NE": {"name": "Nebraska", "slug": "nebraska", "official_domains": ["nebraska.gov", "ne.gov", "nebraskalegislature.gov"]},
     "ID": {"name": "Idaho", "slug": "idaho", "official_domains": ["idaho.gov"]},

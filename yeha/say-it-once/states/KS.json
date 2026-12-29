@@ -1,0 +1,136 @@
+{
+  "code": "KS",
+  "status": "verified",
+  "form": {
+    "title": "K.S.A. 58-632, Form of durable power of attorney (the statutory durable power of attorney for health care decisions form), Kansas Office of Revisor of Statutes",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_006_0032.html",
+    "source": "s58632"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "No state agency fill-in form was found on Kansas's official websites. K.S.A. 58-632 says a durable power of attorney for health care decisions \"shall be in substantially the following form\" and prints that form. You can read and print it from the Kansas Office of Revisor of Statutes' website.",
+      "source": "s58632"
+    },
+    {
+      "id": "form_lw",
+      "label": "Declaration (living will) form",
+      "text": "K.S.A. 65-28,103(c) says the declaration shall be substantially in the form printed in that section, but in addition may include other specific directions. You can read and print it from the Kansas Office of Revisor of Statutes' website.",
+      "source": "s6528103"
+    },
+    {
+      "id": "who",
+      "label": "Who can make a declaration (living will)",
+      "text": "K.S.A. 65-28,103(a) says \"Any adult person may execute a declaration\" directing the withholding or withdrawal of life-sustaining procedures in a terminal condition.",
+      "source": "s6528103"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign (durable power of attorney for health care decisions)",
+      "text": "K.S.A. 58-629(e) says a durable power of attorney for health care decisions shall be either (1) dated and signed in the presence of two witnesses at least 18 years of age, who must meet the witness rules below, or (2) acknowledged before a notary public.",
+      "source": "s58629"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can be a witness (durable power of attorney for health care decisions)",
+      "text": "K.S.A. 58-629(e)(1) says the two witnesses must be at least 18 years of age, and neither of them shall be: the agent; related to the principal by blood, marriage or adoption; entitled to any portion of the estate of the principal according to the laws of intestate succession of this state or under any will of the principal or codicil thereto; or directly financially responsible for the principal's health care.",
+      "source": "s58629"
+    },
+    {
+      "id": "signing_lw",
+      "label": "How to sign (declaration, or living will)",
+      "text": "K.S.A. 65-28,103(a) says the declaration shall be: (1) in writing; (2) signed by the person making the declaration, or by another person in the declarant's presence and by the declarant's expressed direction; (3) dated; and (4) either (A) signed in the presence of two or more witnesses at least 18 years of age, who must meet the witness rules below, or (B) acknowledged before a notary public.",
+      "source": "s6528103"
+    },
+    {
+      "id": "witnesses_lw",
+      "label": "Who can be a witness (declaration, or living will)",
+      "text": "K.S.A. 65-28,103(a)(4)(A) says the witnesses must be at least 18 years of age, and none of them shall be: the person who signed the declaration on behalf of and at the direction of the person making the declaration; related to the declarant by blood or marriage; entitled to any portion of the estate of the declarant according to the laws of intestate succession of this state or under any will of the declarant or codicil thereto; or directly financially responsible for the declarant's medical care.",
+      "source": "s6528103"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your agent",
+      "text": "K.S.A. 58-629(d) says neither the treating health care provider (as defined by subsection (c) of K.S.A. 65-4921), nor an employee of the treating health care provider, nor an employee, owner, director or officer of a facility described in subsection (a)(2) of K.S.A. 58-629 may be designated as the agent to make health care decisions. That bar does not apply if the person is related to the principal by blood, marriage or adoption. It also does not apply if the principal and agent are members of the same community of persons who are bound by vows to a religious life and who conduct or assist in the conduct of religious services and actually and regularly engage in religious, benevolent, charitable or educational ministrations or the performance of health care services.",
+      "source": "s58629"
+    },
+    {
+      "id": "when",
+      "label": "When your agent's powers start",
+      "text": "K.S.A. 58-629(b) says no agent powers conveyed under that section shall be effective until the occurrence of the principal's impairment, as determined by the principal's attending physician (as defined in K.S.A. 65-28,102(a)). That waiting rule does not apply if the durable power of attorney for health care decisions specifically provides otherwise.",
+      "source": "s58629"
+    },
+    {
+      "id": "agent_limits",
+      "label": "Limits on your agent",
+      "text": "K.S.A. 58-629(b) says the agent's powers shall be limited to the extent set out in writing in the durable power of attorney for health care decisions, and shall not include the power to revoke or invalidate a previously existing declaration made in accordance with the natural death act. K.S.A. 58-629(c) says that in exercising the authority under the durable power of attorney for health care decisions, the agent has a duty to act consistent with the expressed desires of the principal.",
+      "source": "s58629"
+    },
+    {
+      "id": "when_lw",
+      "label": "Declarations and pregnancy",
+      "text": "K.S.A. 65-28,103(a) says the declaration of a qualified patient diagnosed as pregnant by the attending physician shall have no effect during the course of the qualified patient's pregnancy.",
+      "source": "s6528103"
+    },
+    {
+      "id": "notify_lw",
+      "label": "Telling your doctor about your declaration",
+      "text": "K.S.A. 65-28,103(b) says it shall be the responsibility of the declarant to provide for notification to the declarant's attending physician of the existence of the declaration. An attending physician who is so notified shall make the declaration, or a copy of the declaration, a part of the declarant's medical records.",
+      "source": "s6528103"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Powers of attorney made in another state",
+      "text": "K.S.A. 58-630 says any durable power of attorney for health care decisions which is valid under the laws of the state of the principal's residence at the time it was signed shall be a durable power of attorney for health care decisions under the Kansas act. All acts taken by an agent in Kansas under such a document, which would be valid under the laws of Kansas, shall be valid acts.",
+      "source": "s58630"
+    }
+  ],
+  "not_stated": [
+    "Currency: the ksrevisor.gov section pages carry the 2026 header, and their history notes end L. 1994, ch. 224 and L. 2002, ch. 114 (58-629), L. 1989, ch. 181 (58-630, 58-632) and L. 1994, ch. 224 (65-28,103); the Legislature's 2026 Kansas Statutes index for chapter 58, article 6 (kslegislature.gov, b2025_26) lists the same sections. The KLRD 2026 session summary was only partly read (first 100,000 characters), so a 2026 bill touching these sections isn't ruled out by it; no such bill came back in search.",
+    "Minimum age of the principal of a durable power of attorney for health care decisions: 58-625 (definition) came back only as a summary, and no section read states an age, so nothing is claimed.",
+    "Revoking a durable power of attorney for health care decisions: 58-628 (effect of revocation on people without actual knowledge) and the 58-632 form's revocation paragraph came back only as summaries or partial quotes, so how to revoke isn't stated.",
+    "Revoking a declaration (65-28,104): only a 2016 copy came back, and only as a summary, so it isn't stated.",
+    "The 58-632 form's 'effective time' paragraph came back only as partial quotes, so it isn't stated; the 58-629(b) rule on when powers start is stated instead.",
+    "58-626 (acts during disability), 58-627 (guardians), 58-631 (documents executed before July 1, 1989, seen only as a title), 58-629(a), (f), (g); 65-28,101, 65-28,102 (definitions, including 'impairment' and 'terminal condition'), 65-28,105 to 65-28,109.",
+    "Whether the witness bars also limit who may be the notary isn't stated in 58-629(e) or 65-28,103(a), so nothing is claimed.",
+    "No state agency fill-in form: searches of ks.gov found none; forms from Kansas Legal Services, the University of Kansas, Kansas State University extension, hospitals and Rocket Lawyer are leads only and aren't linked.",
+    "Medical orders (TPOPP / Transportable Physician Orders for Patient Preferences), DNR orders, registries, copies, remote witnessing and notary fees: no official page read on these."
+  ],
+  "sources": {
+    "s58629": {
+      "title": "K.S.A. 58-629, Authority of agent; limitations on agent's power; persons not to be designated as agents; witnesses and acknowledgment; effect of death of principal, Kansas Office of Revisor of Statutes",
+      "url": "https://ksrevisor.gov/statutes/chapters/ch58/058_006_0029.html",
+      "read": "2026-12-29"
+    },
+    "s58630": {
+      "title": "K.S.A. 58-630, Effect if valid under laws of state of principal's residence; acts by agent in this state, Kansas Office of Revisor of Statutes",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_006_0030.html",
+      "read": "2026-12-29"
+    },
+    "s58632": {
+      "title": "K.S.A. 58-632, Form of durable power of attorney, Kansas Office of Revisor of Statutes",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_006_0032.html",
+      "read": "2026-12-29"
+    },
+    "s6528103": {
+      "title": "K.S.A. 65-28,103, Same; declaration authorizing; effect during pregnancy of qualified patient; duty to notify attending physician; form of declaration; severability of directions, Kansas Office of Revisor of Statutes",
+      "url": "https://ksrevisor.gov/statutes/chapters/ch65/065_028_0103.html",
+      "read": "2026-12-29"
+    },
+    "art6": {
+      "title": "2026 Kansas Statutes, Chapter 58, Article 6 (section index), Kansas Legislature",
+      "url": "https://www.kslegislature.gov/li/b2025_26/statute/058_000_0000_chapter/058_006_0000_article/",
+      "read": "2026-12-29"
+    }
+  },
+  "verified": {
+    "date": "2026-12-29",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-29",
+      "result": "pass",
+      "notes": "Separate agent read K.S.A. 58-629, 58-630, 58-632 and 65-28,103 on ksrevisor.gov (2026 pages; history notes end L. 2002 ch. 114 for 58-629, L. 1994 ch. 224 for 65-28,103, L. 1989 ch. 181 for 58-630 and 58-632) and the 2026 Kansas Statutes chapter 58 article 6 index on kslegislature.gov, by search. First pass: 12/13 facts PASS, agent_bars NEEDS REWORD (cross-reference is subsection (c) of K.S.A. 65-4921). Prose fixes: section ranges not in the facts (58-625, 65-28,101), step 4 narrower than the declaration rule (two or more witnesses; signing for you at your direction), 'two witnesses' in the description, copies advice labeled as a suggestion and 'each document you made', 'sister' narrowed to 'sister by blood' (declaration bar has no adoption), 'When the declaration counts' heading renamed, facility bar wording, religious-community exception broadened to any congregation, out-of-state paragraph dropped the valid-under-Kansas-law condition, unsourced medical-orders sentence removed, declaration may include other specific directions. Second pass on all changed items: PASS; the checker confirmed the intestate succession/will/codicil wording and the full religious-community exception verbatim; one 'and' added to agent_bars."
+    }
+  }
+}
