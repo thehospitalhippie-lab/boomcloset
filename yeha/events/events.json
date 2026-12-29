@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "suggest_form_url": "https://tally.so/r/e5Rzpq",
  "events": [
   {
@@ -146,11 +146,11 @@
    "host": "Alive Hospice",
    "type": "grief-support",
    "schedule": "Weekly and monthly groups, in person in Nashville and Murfreesboro and online. Free; RSVP required, and registration closes 24 hours before each event.",
-   "next": "Alive's online calendar listed no individual events when checked Dec 28; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups, and no January 2027 calendar was linked yet. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
+   "next": "Alive's online calendar listed no individual events when checked Dec 29; it links a printable December 2026 community calendar and Alive's Eventbrite page for signups, and no January 2027 calendar was linked yet. In past years its December calendar has included holiday grief workshops and a Longest Night service.",
    "contact": "615-963-4732 · AliveHospice.org/Calendar",
    "source_url": "https://www.alivehospice.org/Calendar/",
    "source_title": "Alive Hospice events calendar",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "id": "larkspur-death-over-donuts",
@@ -220,11 +220,11 @@
    "host": "Open Table Nashville",
    "type": "vigil",
    "when": "Each December, near Homeless Persons' Memorial Day (Dec. 21). In recent years it has been a Saturday morning downtown at the Tara Cole Memorial bench, First Avenue and Broadway, where the names of neighbors who died while homeless are read aloud.",
-   "status": "The 2026 memorial was reported (Wise Voter, Dec. 12) as held Saturday, Dec. 12, 2026, honoring 153 neighbors who died while homeless. Next year's date goes here once Open Table posts it.",
+   "status": "The 2026 memorial was reported (NewsChannel 5, Dec. 12) as held Saturday, Dec. 12, 2026, in downtown Nashville; the story said at least 153 people experiencing homelessness died in the Nashville area this year. Next year's date goes here once Open Table posts it.",
    "how_to_show_up": "Come as a neighbor. No filming, costumes, branding or promotion unless the organizers invite it.",
-   "source_url": "https://www.newschannel5.com/news/174-people-remembered-in-annual-homeless-memorial",
-   "source_title": "NewsChannel 5: 174 people remembered in annual homeless memorial",
-   "checked": "2026-12-14"
+   "source_url": "https://www.newschannel5.com/news/state/tennessee/davidson-county/their-names-deserve-to-be-remembered-nashville-honors-unhoused-neighbors",
+   "source_title": "NewsChannel 5: Nashville honors unhoused neighbors (Dec. 12, 2026)",
+   "checked": "2026-12-29"
   },
   {
    "id": "alive-holiday-grief",
@@ -256,10 +256,10 @@
    "host": "Vanderbilt-Ingram Cancer Center",
    "type": "grief-support",
    "when": "Each December in recent years: a free, one-hour virtual session on coping with grief through the holidays, for people affected by cancer.",
-   "status": "No 2026 session was posted as of Dec 24 (the latest Eventbrite listing found is still the Dec. 11, 2025 session, now ended).",
+   "status": "No 2026 session was posted as of Dec 29 (the latest Vanderbilt Health listing found is still the Dec. 11, 2025 session, now ended).",
    "source_url": "https://news.vumc.org/2025/11/06/vicc-presents-navigating-grief-during-the-holidays-dec-11/",
    "source_title": "Vanderbilt Health: Navigating Grief During the Holidays (2025)",
-   "checked": "2026-12-24"
+   "checked": "2026-12-29"
   }
  ],
  "faq": [
