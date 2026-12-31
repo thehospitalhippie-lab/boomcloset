@@ -70,14 +70,14 @@
     {
       "id": "agent_bars",
       "label": "Who the state form says can't be your agent",
-      "text": "The Idaho Durable Power of Attorney for Healthcare and Living Will form on the Attorney General's website (Version 1.2, 3/22) says none of the following may be designated as your agent or alternate agent: your treating healthcare provider; a non-relative employee of your treating healthcare provider; an operator of a community care facility; or a non-relative employee of an operator of a community care facility.",
-      "source": "agform"
+      "text": "The Department of Health and Welfare's Idaho Durable Power of Attorney for Healthcare and Living Will form (Version 2.2, updated March 2025) says none of the following may be designated as your agent or alternate agent: your treating healthcare provider; a non-relative employee of your treating healthcare provider; an operator of a community care facility; or a non-relative employee of an operator of a community care facility.",
+      "source": "dhwform"
     },
     {
       "id": "form_revoke",
       "label": "What the state form says about ending your agent's authority",
-      "text": "The form on the Attorney General's website (Version 1.2, 3/22) says the authority given your agent has no expiration date and expires only in the event that you revoke the authority in writing. It also says that if an agent you named is your spouse and your marriage is dissolved (divorce or annulment) after creation of the directive, appointment of that agent is automatically revoked as of the date of the dissolution.",
-      "source": "agform"
+      "text": "The Department of Health and Welfare's form (Version 2.2, updated March 2025) says the authority given your agent has no expiration date and expires only in the event that you revoke the authority in writing. It also says that if an agent you named is your spouse and your marriage is dissolved (divorce or annulment) after creation of the directive, appointment of that agent is automatically revoked as of the date of the dissolution.",
+      "source": "dhwform"
     },
     {
       "id": "pregnancy",
@@ -142,7 +142,7 @@
   ],
   "not_stated": [
     "Currency: legislature.idaho.gov pages came back as stored copies dated Oct. 14-25, 2026, and the full chapter PDF as a copy dated 2026-12-18. Histories end 2023 ch. 307 for 39-4510, 39-4511A, 39-4512, 39-4512A, 39-4514 and 39-4515. 39-4504 was amended by 2026 ch. 79 sec. 26 (2026 S1240, guardianship act) with a version effective January 1, 2027; only a delegation-of-parental-authority code reference changes, and the text cited here is the same in both versions. 2027 session begins in January: check for chapter 45 bills.",
-    "The Department's current downloadable form (publicdocuments.dhw.idaho.gov, id 21779) did not come back in search, so it was not read; the page links the Department's Start Your Advance Directive page. The form read is the Attorney General website's copy (Version 1.2, 3/22), which predates 2023 ch. 307 and so predates the current 39-4510 list. Whether the current form lists the same agent limits is not claimed.",
+    "The Department's current form (docid 21779, Version 2.2, updated March 2025) was read on 2026-12-31 in a live session after Micaiah approved it; it had not come back in search. Its DocView link returns a cookies error in WebFetch, but the ElectronicFile.aspx?docid= link loads. Its agent limits, written-revocation and spouse lines match the Attorney General website's older copy (Version 1.2, 3/22).",
     "39-4510(2) item (f) never came back in a read, so the page doesn't present the optional list as complete.",
     "The pregnancy notice shows no date in the copy read (the file sits in the site's 2022/06 folder); the 2021 court ruling itself wasn't read. The notice says registration is free while 39-4515 allows a capped fee, so the page only says to ask.",
     "Out-of-state documents, who may be a witness, suspension (39-4511B), who an 'authorized agent' may be under 39-4510(1)(b), the registry fee actually charged, and mental health directives (title 66): not read or not settled, so not claimed.",
@@ -204,9 +204,9 @@
       "url": "https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/advance-directives-and-registry-services",
       "read": "2026-12-31"
     },
-    "agform": {
-      "title": "Idaho Durable Power of Attorney for Healthcare and Living Will (Version 1.2, 3/22), Idaho Office of Attorney General website",
-      "url": "https://www.ag.idaho.gov/content/uploads/2022/06/Advance-Directive-Form.pdf",
+    "dhwform": {
+      "title": "Idaho Durable Power of Attorney for Healthcare and Living Will (Version 2.2, updated March 2025), Idaho Department of Health and Welfare",
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/ElectronicFile.aspx?docid=21779&dbid=0&repo=PUBLIC-DOCUMENTS",
       "read": "2026-12-31"
     }
   },
@@ -216,7 +216,7 @@
     "independent_check": {
       "date": "2026-12-31",
       "result": "pass",
-      "notes": "Separate agent read Idaho Code 39-4502, 39-4504 (both versions), 39-4510, 39-4511A, 39-4512, 39-4512A, 39-4514 and 39-4515 on legislature.idaho.gov, the two Department of Health and Welfare pages, and the form and pregnancy notice on ag.idaho.gov, by search, with verbatim quotes. First pass: 17/18 facts PASS; registry_how NEEDS REWORD (fee cap; reworded without the amount). Added from its notes: guardian priority, the form's written-revocation and divorce lines (form_revoke), online form registers at once (registry_online), older form's pregnancy sentence (pregnancy), 39-4502 as source for the name. Second pass on 7 changed or new facts: 6 PASS, registry_online reworded exactly as the checker specified ('send it, by email or mail'); prose PASS, three optional tweaks applied. Currency: 2026 ch. 79 (S1240) changes only a cross-reference in 39-4504(1)(f), effective Jan. 1, 2027."
+      "notes": "Separate agent read Idaho Code 39-4502, 39-4504 (both versions), 39-4510, 39-4511A, 39-4512, 39-4512A, 39-4514 and 39-4515 on legislature.idaho.gov, the two Department of Health and Welfare pages, and the form and pregnancy notice on ag.idaho.gov, by search, with verbatim quotes. First pass: 17/18 facts PASS; registry_how NEEDS REWORD (fee cap; reworded without the amount). Added from its notes: guardian priority, the form's written-revocation and divorce lines (form_revoke), online form registers at once (registry_online), older form's pregnancy sentence (pregnancy), 39-4502 as source for the name. Second pass on 7 changed or new facts: 6 PASS, registry_online reworded exactly as the checker specified ('send it, by email or mail'); prose PASS, three optional tweaks applied. Currency: 2026 ch. 79 (S1240) changes only a cross-reference in 39-4504(1)(f), effective Jan. 1, 2027. Update the same day (live session): agent_bars and form_revoke re-sourced from the AG-hosted Version 1.2 to the Department's current form, Version 2.2 (March 2025); a new separate agent read that form: both facts PASS, no prose conflicts."
     }
   }
 }

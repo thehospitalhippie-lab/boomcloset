@@ -46,14 +46,14 @@ Pick someone who can hear hard news and still say what you would say. You may na
 
 Your agent can give or refuse consent to health care services when you aren't capable of giving it yourself, and when any conditions your document sets for them to act have been met. They can't go against your document, or against wishes you expressed while you were able to consent to your own care.
 
-The version of the state form we read (Version 1.2, from March 2022, on the Attorney General's website) says you can't choose any of these people as your agent or alternate agent:
+The state's form (Version 2.2, updated March 2025) says you can't choose any of these people as your agent or alternate agent:
 
 - your treating healthcare provider;
 - an employee of your treating healthcare provider who isn't your relative;
 - an operator of a community care facility;
 - an employee of an operator of a community care facility who isn't your relative.
 
-That form also says that if your agent is your spouse and you divorce or annul the marriage after you make the directive, their appointment ends automatically. It's older than Idaho's current law, so read the instructions on the form you download too.
+That form also says that if your agent is your spouse and you divorce or annul the marriage after you make the directive, their appointment ends automatically. If your form has a different version number, read its instructions too.
 
 If a court has appointed a guardian for you, the law puts the guardian ahead of your agent.
 
@@ -77,7 +77,7 @@ Write down the wishes that matter most. Then make sure your people have heard th
 
 **You can register it.** Idaho has a Healthcare Directive Registry, run by the Department of Health and Welfare. You can register online or by mail. The law lets the Department charge a filing fee, so ask before you send it. You don't have to register, and skipping it doesn't affect whether your document is valid. Registering doesn't prove it's valid either: the Department isn't required to check it.
 
-**You can change your mind.** You can revoke your document at any time. You can destroy it on purpose, or have someone destroy it in your presence and at your direction. You can write and sign a revocation. You can say out loud that you're revoking it. Or you can do anything else that clearly shows you mean to revoke it. Put it in writing if you can: the state form we read (Version 1.2) says your agent's authority has no expiration date and expires only if you revoke it in writing. Then tell your health care providers, because that part is your job. A provider who doesn't actually know you revoked it is allowed to keep relying on it.
+**You can change your mind.** You can revoke your document at any time. You can destroy it on purpose, or have someone destroy it in your presence and at your direction. You can write and sign a revocation. You can say out loud that you're revoking it. Or you can do anything else that clearly shows you mean to revoke it. Put it in writing if you can: the state's form (Version 2.2) says your agent's authority has no expiration date and expires only if you revoke it in writing. Then tell your health care providers, because that part is your job. A provider who doesn't actually know you revoked it is allowed to keep relying on it.
 
 **Have an older Idaho form?** Check what it says about pregnancy. A state notice says the older form had a sentence giving your instructions no force during your pregnancy. The notice says a federal court ruled in 2021 that the sentence isn't required, and that the new form lets you choose.
 
