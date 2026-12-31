@@ -149,6 +149,24 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
   an empty night is still correct if no state can be verified). Never fill
   the gap from Justia, FindLaw, hospitals or old session bills (from the AL 2026-12-05/07 and MS 2026-12-06/07 lessons).
 
+## When only Micaiah can open the official text (added 2026-12-31, at her request)
+
+For a state whose official code site is on its `official_domains` but refuses WebFetch (first case: nmonesource.com, NM).
+It adds a way to read the official text; every other part of the legal gate still applies.
+
+1. Only Micaiah supplies the copy: a PDF or print-out she saved herself from the official site, uploaded to the Say It Once
+   Project's files (or attached in a live session). Never a copy from a lead site or a third party.
+2. The copy must show the section number, the full text, the history note, and the site's name or web address. If any is
+   missing, ask her for a better copy and leave the state unbuilt. Never put the file in this repo: it's public, and the compiler's
+   annotations are copyrighted. Use the statute text and history note, not the annotations.
+3. Yeha and the independent-check agent each open the file themselves with the Projects tool (`project_read`). Pasted text in a
+   brief doesn't count as the checker's read. If the checker can't open it, the check hasn't passed.
+4. The checker also compares the copy with enacted laws on the legislature's own site: the history note must include the known
+   amending acts, the wording those acts enacted must match, and a search for later bills amending the section must be reported.
+   Any mismatch is a FAIL. Enacted acts are a cross-check only, never the source of a fact.
+5. In the JSON, cite the official page's URL, use the date Micaiah saved it as `read`, and say in the source title that it was
+   read from a copy she saved. At the 90-day re-check, ask her for a fresh copy.
+
 ## Weekly report (Sundays)
 
 The Sunday Yeha report has a Say It Once section: guides shipped this week and states live; waitlist
