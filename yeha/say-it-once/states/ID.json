@@ -1,0 +1,222 @@
+{
+  "code": "ID",
+  "status": "verified",
+  "form": {
+    "title": "Start Your Advance Directive (download page for the Advance Directive form), Idaho Department of Health and Welfare",
+    "url": "https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/start-your-advance-directive",
+    "source": "start"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "The Idaho Department of Health and Welfare's Start Your Advance Directive page links an Advance Directive form you can download, and an online version you create through the Idaho Healthcare Directive Registry. The form has a Durable Power of Attorney for Healthcare section, where you name your Healthcare Agent, and a Living Will section, where you record your choices about life-sustaining treatment.",
+      "source": "start"
+    },
+    {
+      "id": "form_optional",
+      "label": "You don't have to use the state's form",
+      "text": "Idaho Code 39-4510(1) says the Department of Health and Welfare may create an optional form for an advance care planning document, and that such form is not mandatory. Any provisions left blank by the person executing the document are deemed intentional and do not invalidate the document.",
+      "source": "s4510"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "Idaho Code 39-4510(1) says any competent person aged eighteen (18) years or older may execute an advance care planning document.",
+      "source": "s4510"
+    },
+    {
+      "id": "name",
+      "label": "What Idaho law calls it",
+      "text": "Idaho Code 39-4502(1) defines advance care planning document, advance directive, directive and health care directive together, as the same thing.",
+      "source": "s4502"
+    },
+    {
+      "id": "signing",
+      "label": "What your document must include, and how to sign",
+      "text": "Idaho Code 39-4510(1) says that to be considered valid, an advance care planning document must include: (a) the person's name, date of birth, telephone number, and mailing address; (b) the signature of the person for whom the document is created or the authorized agent of such person; and (c) the date on which the document was signed.",
+      "source": "s4510"
+    },
+    {
+      "id": "witnesses",
+      "label": "Witnesses",
+      "text": "Idaho Code 39-4510(2) says an advance care planning document may but is not required to include the names and contact information of witnesses to the execution of the document.",
+      "source": "s4510"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "Idaho Code 39-4510(2) lists notarization among the things an advance care planning document may but is not required to include.",
+      "source": "s4510"
+    },
+    {
+      "id": "signing_dhw",
+      "label": "What the Department of Health and Welfare says about signing",
+      "text": "The Department's Advance Directives and Registry Services page says an Idaho Advance Directive must be signed by you and does not need to be notarized or signed by a medical provider.",
+      "source": "dhw"
+    },
+    {
+      "id": "agent",
+      "label": "Naming a health care agent",
+      "text": "Idaho Code 39-4510(2) says an advance care planning document may, but is not required to, nominate one or more persons to act as a health care agent. It may also include each nominated person's name, mailing address, electronic mail address and telephone number, and their relationship to you.",
+      "source": "s4510"
+    },
+    {
+      "id": "agent_when",
+      "label": "When your health care agent can decide",
+      "text": "Idaho Code 39-4504(1) covers consent to health care services for a person who is not then capable of giving it. The health care agent named in the person's advance care planning document may give or refuse consent if the conditions in that document for authorizing the agent to act have been satisfied. A court-appointed guardian, if there is one, comes ahead of the agent in the law's order of priority. A surrogate decision-maker does not have authority to consent to or refuse health care services contrary to the person's advance care planning document, or contrary to wishes the person expressed while capable of consenting to his or her own health care services.",
+      "source": "s4504"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who the state form says can't be your agent",
+      "text": "The Idaho Durable Power of Attorney for Healthcare and Living Will form on the Attorney General's website (Version 1.2, 3/22) says none of the following may be designated as your agent or alternate agent: your treating healthcare provider; a non-relative employee of your treating healthcare provider; an operator of a community care facility; or a non-relative employee of an operator of a community care facility.",
+      "source": "agform"
+    },
+    {
+      "id": "form_revoke",
+      "label": "What the state form says about ending your agent's authority",
+      "text": "The form on the Attorney General's website (Version 1.2, 3/22) says the authority given your agent has no expiration date and expires only in the event that you revoke the authority in writing. It also says that if an agent you named is your spouse and your marriage is dissolved (divorce or annulment) after creation of the directive, appointment of that agent is automatically revoked as of the date of the dissolution.",
+      "source": "agform"
+    },
+    {
+      "id": "pregnancy",
+      "label": "If you have an older Idaho form",
+      "text": "A state notice on the Attorney General's website says the older form had a sentence saying your instructions shall have no force during your pregnancy. It says a federal court ruled in 2021 that this sentence is not required, and that the new form lets you choose how your directive applies during pregnancy.",
+      "source": "preg"
+    },
+    {
+      "id": "when",
+      "label": "How long it lasts",
+      "text": "Idaho Code 39-4512 says an advance care planning document is effective from the date of execution until it is revoked or replaced. A competent person may reexecute an advance care planning document at any time.",
+      "source": "s4512"
+    },
+    {
+      "id": "change",
+      "label": "How to revoke it",
+      "text": "Idaho Code 39-4511A(1) says an advance care planning document may be revoked at any time by its maker by any of these methods: (a) being intentionally canceled, defaced, obliterated, burned, torn, or otherwise destroyed by the maker, or by some person in the maker's presence and by the maker's direction; (b) a written signed revocation by the maker expressing intent to revoke; (c) an oral expression by the maker expressing intent to revoke; or (d) any other action that clearly manifests the maker's intent to revoke.",
+      "source": "s4511a"
+    },
+    {
+      "id": "change_tell",
+      "label": "Tell your providers if you revoke it",
+      "text": "Idaho Code 39-4511A(2) says the maker of the revoked document is responsible for notifying his or her health care providers of the revocation. A health care provider who does not have actual knowledge of the revocation is entitled to rely on an otherwise apparently valid document as though it had not been revoked.",
+      "source": "s4511a"
+    },
+    {
+      "id": "old",
+      "label": "Older documents",
+      "text": "Idaho Code 39-4514(7) says any advance care planning document that contained the elements set forth in the chapter at the time of execution shall be deemed to be in compliance with the chapter.",
+      "source": "s4514"
+    },
+    {
+      "id": "registry",
+      "label": "Idaho's registry",
+      "text": "Idaho Code 39-4514(10) says an advance care planning document that meets the chapter's requirements, or its revocation or replacement, may be registered with the Department of Health and Welfare. Failure to register the document does not affect its validity.",
+      "source": "s4514"
+    },
+    {
+      "id": "registry_online",
+      "label": "The online form registers you right away",
+      "text": "The Department's Start Your Advance Directive page says that when you use the online form, it immediately becomes part of the registry. If you can't use the online form, you can print a copy, fill it out, and send it, by email or mail, with the registration coversheet to the registry.",
+      "source": "start"
+    },
+    {
+      "id": "registry_how",
+      "label": "How to register, and what it doesn't do",
+      "text": "Idaho Code 39-4515 says a person may register either online or by submitting the registration form in the mail, and that the Department may charge a fee, up to a cap set in that section, for filing an advance care planning document. No fee may be charged for revoking one. The Department is not required to review a document for compliance with the law, and registering does not create a presumption favoring the validity of the document.",
+      "source": "s4515"
+    },
+    {
+      "id": "not_required",
+      "label": "No one can make you sign one to get care",
+      "text": "Idaho Code 39-4514(8)(b) says no licensed independent practitioner, health care facility or other health care provider, and no health care service plan, insurer issuing disability insurance, self-insured employee plan, welfare benefit plan or nonprofit hospital service plan, shall require any person to execute an advance care planning document or a DNR order as a condition for being insured for, or receiving, health care services.",
+      "source": "s4514"
+    },
+    {
+      "id": "medical_orders",
+      "label": "POST: medical orders",
+      "text": "Idaho Code 39-4512A(1) says a POST form is an order regarding scope of treatment signed by a licensed independent practitioner and by a person or the person's surrogate decision-maker. It shall not be contrary to the person's last known expressed wishes or directions. POST stands for physician orders for scope of treatment.",
+      "source": "s4512a"
+    }
+  ],
+  "not_stated": [
+    "Currency: legislature.idaho.gov pages came back as stored copies dated Oct. 14-25, 2026, and the full chapter PDF as a copy dated 2026-12-18. Histories end 2023 ch. 307 for 39-4510, 39-4511A, 39-4512, 39-4512A, 39-4514 and 39-4515. 39-4504 was amended by 2026 ch. 79 sec. 26 (2026 S1240, guardianship act) with a version effective January 1, 2027; only a delegation-of-parental-authority code reference changes, and the text cited here is the same in both versions. 2027 session begins in January: check for chapter 45 bills.",
+    "The Department's current downloadable form (publicdocuments.dhw.idaho.gov, id 21779) did not come back in search, so it was not read; the page links the Department's Start Your Advance Directive page. The form read is the Attorney General website's copy (Version 1.2, 3/22), which predates 2023 ch. 307 and so predates the current 39-4510 list. Whether the current form lists the same agent limits is not claimed.",
+    "39-4510(2) item (f) never came back in a read, so the page doesn't present the optional list as complete.",
+    "The pregnancy notice shows no date in the copy read (the file sits in the site's 2022/06 folder); the 2021 court ruling itself wasn't read. The notice says registration is free while 39-4515 allows a capped fee, so the page only says to ask.",
+    "Out-of-state documents, who may be a witness, suspension (39-4511B), who an 'authorized agent' may be under 39-4510(1)(b), the registry fee actually charged, and mental health directives (title 66): not read or not settled, so not claimed.",
+    "The Idaho State Bar's 39-4510 form (.doc on isb.idaho.gov) came back as binary data."
+  ],
+  "sources": {
+    "s4510": {
+      "title": "Idaho Code 39-4510, Advance care planning document, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title39/t39ch45/sect39-4510/",
+      "read": "2026-12-31"
+    },
+    "s4502": {
+      "title": "Idaho Code 39-4502, Definitions, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH45/SECT39-4502",
+      "read": "2026-12-31"
+    },
+    "preg": {
+      "title": "State notice on the advance directive change regarding pregnancy (PDF), Idaho Office of Attorney General website",
+      "url": "https://ag.idaho.gov/content/uploads/2022/06/Advance-Directive-Change-Regarding-Pregnancy.pdf",
+      "read": "2026-12-31"
+    },
+    "s4504": {
+      "title": "Idaho Code 39-4504, Persons who may give consent to care for others, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title39/t39ch45/sect39-4504/",
+      "read": "2026-12-31"
+    },
+    "s4511a": {
+      "title": "Idaho Code 39-4511A, Revocation of advance care planning document, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH45/SECT39-4511A/",
+      "read": "2026-12-31"
+    },
+    "s4512": {
+      "title": "Idaho Code 39-4512, Execution of advance care planning document, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH45/SECT39-4512/",
+      "read": "2026-12-31"
+    },
+    "s4512a": {
+      "title": "Idaho Code 39-4512A, Physician orders for scope of treatment (POST), Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH45/SECT39-4512A/",
+      "read": "2026-12-31"
+    },
+    "s4514": {
+      "title": "Idaho Code 39-4514, General provisions, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title39/t39ch45/sect39-4514/",
+      "read": "2026-12-31"
+    },
+    "s4515": {
+      "title": "Idaho Code 39-4515, Health care directive registry, Idaho Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title39/t39ch45/sect39-4515/",
+      "read": "2026-12-31"
+    },
+    "start": {
+      "title": "Start Your Advance Directive, Idaho Department of Health and Welfare",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/start-your-advance-directive",
+      "read": "2026-12-31"
+    },
+    "dhw": {
+      "title": "Advance Directives and Registry Services, Idaho Department of Health and Welfare",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/advance-directives-and-registry-services",
+      "read": "2026-12-31"
+    },
+    "agform": {
+      "title": "Idaho Durable Power of Attorney for Healthcare and Living Will (Version 1.2, 3/22), Idaho Office of Attorney General website",
+      "url": "https://www.ag.idaho.gov/content/uploads/2022/06/Advance-Directive-Form.pdf",
+      "read": "2026-12-31"
+    }
+  },
+  "verified": {
+    "date": "2026-12-31",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2026-12-31",
+      "result": "pass",
+      "notes": "Separate agent read Idaho Code 39-4502, 39-4504 (both versions), 39-4510, 39-4511A, 39-4512, 39-4512A, 39-4514 and 39-4515 on legislature.idaho.gov, the two Department of Health and Welfare pages, and the form and pregnancy notice on ag.idaho.gov, by search, with verbatim quotes. First pass: 17/18 facts PASS; registry_how NEEDS REWORD (fee cap; reworded without the amount). Added from its notes: guardian priority, the form's written-revocation and divorce lines (form_revoke), online form registers at once (registry_online), older form's pregnancy sentence (pregnancy), 39-4502 as source for the name. Second pass on 7 changed or new facts: 6 PASS, registry_online reworded exactly as the checker specified ('send it, by email or mail'); prose PASS, three optional tweaks applied. Currency: 2026 ch. 79 (S1240) changes only a cross-reference in 39-4504(1)(f), effective Jan. 1, 2027."
+    }
+  }
+}
