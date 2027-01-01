@@ -1,0 +1,202 @@
+{
+  "code": "WV",
+  "status": "verified",
+  "form": {
+    "title": "W. Va. Code 16-30-4 (the three statutory forms: living will, medical power of attorney, and combined), West Virginia Legislature",
+    "url": "https://code.wvlegislature.gov/16-30-4/",
+    "source": "s4"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "W. Va. Code 16-30-4 prints three forms: a living will (subsection (g)), a medical power of attorney (subsection (h)) and a combined medical power of attorney and living will (subsection (i)). Each may, but need not, be in the form printed there, and may include other specific directions not inconsistent with other provisions of the article. You can read and print the forms from the West Virginia Legislature's website.",
+      "source": "s4"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "W. Va. Code 16-30-4(a) says any competent adult may execute at any time a living will, medical power of attorney, or combined medical power of attorney and living will.",
+      "source": "s4"
+    },
+    {
+      "id": "adult",
+      "label": "Who counts as an adult",
+      "text": "W. Va. Code 16-30-3 defines adult as a person who is 18 years of age or older, an emancipated minor who has been established as such under section 49-4-115 of the state code, or a mature minor.",
+      "source": "s30"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign",
+      "text": "W. Va. Code 16-30-4(a) says a living will, medical power of attorney, or combined medical power of attorney and living will must be: (1) in writing; (2) executed by the principal (the person the document is for), or by another person in the principal's presence at the principal's express direction if the principal is physically unable to do so; (3) dated; (4) signed in the presence of two or more witnesses at least 18 years of age; and (5) signed and attested by those witnesses, whose signatures and attestations must be acknowledged before a notary public.",
+      "source": "s4"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't be a witness",
+      "text": "W. Va. Code 16-30-4(b) says a witness may not be: (1) the person who signed the document on behalf of and at the direction of the principal; (2) related to the principal by blood or marriage; (3) entitled to any portion of the principal's estate under any will of the principal or codicil to it; (4) directly financially responsible for the principal's medical care; (5) the attending physician; or (6) the principal's medical power of attorney representative or successor representative.",
+      "source": "s4"
+    },
+    {
+      "id": "witness_will",
+      "label": "If a witness didn't know they were in your will",
+      "text": "W. Va. Code 16-30-4(b)(3) says the validity of the document may not be affected when a witness, at the time of witnessing it, was unaware of being a named beneficiary of the principal's will.",
+      "source": "s4"
+    },
+    {
+      "id": "witness_statement",
+      "label": "What the witnesses state on the combined form",
+      "text": "On the combined form in W. Va. Code 16-30-4(i), the witnesses state that they did not sign the principal's signature, are at least 18, and are not related to the principal by blood or marriage. They state that they are not entitled to any portion of the principal's estate, or to the best of their knowledge under any will or codicil of the principal, and are not legally responsible for the costs of the principal's medical or other care. They also state that they are not the principal's attending physician, representative or successor representative.",
+      "source": "s4"
+    },
+    {
+      "id": "notary",
+      "label": "Notary",
+      "text": "W. Va. Code 16-30-4(a)(5) says the witnesses' signatures and attestations must be acknowledged before a notary public. On the combined form in 16-30-4(i), the notary certifies that the principal and the two witnesses, whose names are signed to the document, have that day acknowledged it before the notary.",
+      "source": "s4"
+    },
+    {
+      "id": "agent",
+      "label": "Naming a representative",
+      "text": "W. Va. Code 16-30-3 defines a medical power of attorney representative as a person, 18 years of age or older, appointed by another person to make health care decisions. The combined form in 16-30-4(i) asks for only one name as your representative, and has a line for a successor representative if that person is unable, unwilling or disqualified to serve.",
+      "source": "s30"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your representative",
+      "text": "W. Va. Code 16-30-4(c) says these people may not serve as a medical power of attorney representative or successor: (1) a treating health care provider of the principal; (2) an employee of a treating health care provider not related to the principal; (3) an operator of a health care facility serving the principal; or (4) an employee of an operator of a health care facility serving the principal, if the employee is not related to the principal.",
+      "source": "s4"
+    },
+    {
+      "id": "when",
+      "label": "When your representative can decide",
+      "text": "W. Va. Code 16-30-6(d) says the representative's authority begins upon a determination of incapacity made under section 16-30-7. It ceases if the person is no longer incapacitated, or if the representative is unwilling or unable to serve. It may recommence if the person is later determined to be incapacitated again, unless, while they had capacity in between, the person executed an advance directive that makes a surrogate unnecessary or expressly rejected the previously appointed surrogate. The authority ends at the person's death, except for decisions about autopsy, funeral arrangements or cremation, and organ and tissue donation.",
+      "source": "s6"
+    },
+    {
+      "id": "incapacity",
+      "label": "Who decides you lack capacity",
+      "text": "W. Va. Code 16-30-7(a) says a determination that a person is incapacitated shall be made by the attending physician, a physician, a qualified psychologist, a physician's assistant, or an advanced practice registered nurse who has personally examined the person. A person may not be presumed to be incapacitated merely by reason of advanced age or disability. A diagnosis of mental illness or intellectual disability is not a presumption of incapacity either.",
+      "source": "s7"
+    },
+    {
+      "id": "agent_how",
+      "label": "How your representative must decide",
+      "text": "W. Va. Code 16-30-9(a) says the representative shall make health care decisions in accordance with the person's wishes, including religious and moral beliefs, or in accordance with the person's best interests if those wishes are not reasonably known and cannot with reasonable diligence be ascertained. The decisions must also reflect the person's values, to the extent they are reasonably known or can with reasonable diligence be ascertained.",
+      "source": "s30"
+    },
+    {
+      "id": "lw_when",
+      "label": "What the living will part of the combined form says",
+      "text": "The living will part of the combined form in W. Va. Code 16-30-4(i) applies if you are very sick and unable to communicate your wishes for yourself, and one physician who has personally examined you certifies that you have a terminal condition. It directs that life-prolonging intervention that would serve solely to prolong the dying process be withheld or withdrawn. The form says completing it would mean that you refuse cardiopulmonary resuscitation (CPR), and refuse or request the removal of a breathing machine, dialysis, and medically administered food and fluids. It says you want as much medication as is necessary to alleviate your pain. It says oral food and fluids shall be offered as desired and can be tolerated.",
+      "source": "s4"
+    },
+    {
+      "id": "copies",
+      "label": "Telling your doctors",
+      "text": "W. Va. Code 16-30-4(d) says it is the responsibility of the principal or his or her representative to provide for notification to the attending physician and other health care providers that the document exists, or that it has been revoked. A provider who is presented with the document or a revocation must make it, or a copy, a part of the principal's medical records.",
+      "source": "s4"
+    },
+    {
+      "id": "change",
+      "label": "How to revoke it",
+      "text": "W. Va. Code 16-30-18(a) says a living will or medical power of attorney may be revoked at any time only by the principal, or at the principal's express direction, by any of these methods: (1) being destroyed by the principal, or by some person in the principal's presence and at his or her direction; (2) a written revocation signed and dated by the principal or a person acting at the principal's direction; or (3) a verbal expression of the intent to revoke, in the presence of a witness 18 years of age or older who signs and dates a writing confirming that the expression of intent was made.",
+      "source": "s18"
+    },
+    {
+      "id": "change_tell",
+      "label": "When a written or verbal revocation takes effect",
+      "text": "W. Va. Code 16-30-18(a) says a written revocation becomes effective only upon delivery of the written revocation to the attending physician, and a verbal revocation becomes effective only upon communication of the revocation to the attending physician. In both cases, this is done by the principal or by a person acting on behalf of the principal.",
+      "source": "s18"
+    },
+    {
+      "id": "divorce",
+      "label": "Divorce",
+      "text": "W. Va. Code 16-30-18(c) says the grant of a final divorce decree automatically revokes the designation of the former spouse as a medical power of attorney representative or successor representative.",
+      "source": "s18"
+    },
+    {
+      "id": "conflict",
+      "label": "If you have two directives that conflict",
+      "text": "W. Va. Code 16-30-5(c) says that if two advance directives executed by the person conflict, the one most recently completed takes precedence only to the extent needed to resolve the inconsistency.",
+      "source": "s30"
+    },
+    {
+      "id": "old",
+      "label": "Older documents",
+      "text": "W. Va. Code 16-30-4(j) says living will, medical power of attorney and combined documents executed under sections 16-30-3 and 16-30-4 before the effective date of the amendments to those sections remain in full force and effect. The current section is effective for documents executed, amended, or adjusted on or after January 1, 2023.",
+      "source": "s4"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Documents from another state",
+      "text": "W. Va. Code 16-30-21 says a living will, medical power of attorney, mental health advance directive, medical orders (portable orders for scope of treatment or a do-not-resuscitate card), or similar advance directive or medical orders form executed in another state is validly executed for the purposes of the article if it is executed in compliance with the laws of West Virginia or with the laws of the state where executed.",
+      "source": "s21"
+    },
+    {
+      "id": "not_required",
+      "label": "No one can make you sign one to be admitted",
+      "text": "W. Va. Code 16-30-4(e) says each person shall be advised, at the time of admission to any health care facility, that these forms exist and are available, and shall be given assistance in completing them if the person desires. Under no circumstances may admission to a health care facility be predicated upon a person having completed one.",
+      "source": "s4"
+    },
+    {
+      "id": "medical_orders",
+      "label": "POST: medical orders",
+      "text": "W. Va. Code 16-30-25(b) says portable orders for scope of treatment (POST) forms are standardized forms used to reflect orders by a qualified physician, an advanced practice registered nurse, or a physician assistant for medical treatment of a person in accordance with that person's wishes or, if those wishes are not reasonably known and cannot with reasonable diligence be ascertained, in accordance with that person's best interest. The form carries that professional's signature, and the signature of the person, or of his or her guardian, medical power of attorney representative, or surrogate, acknowledging agreement with the orders.",
+      "source": "s25"
+    }
+  ],
+  "not_stated": [
+    "Currency: the article PDF on code.wvlegislature.gov is dated October 15, 2026 (stored copy). 2026 bills read or seen: HB 5447 (DNR orders) and HB 4384 (medical power of attorney during adult protective services investigations, 9-6-4/5) show introduction only; HB 5233 (living anatomical gifts) and enrolled HB 4638 (organ donor registration) don't amend article 30. 2025 SB 719 (removing 'mature minor' from 16-30-3) passed the Senate and stopped in House Judiciary, so the definition of adult is unchanged; it could return. The independent check read the Legislature's 2026 Code Affected by Completed Legislation list and saw no 16-30 entry. No 2027 bills were posted yet.",
+    "No state-agency fill-in form came back in search on wv.gov, so the form link is the statute's own forms page.",
+    "A state registry: article 30 as read doesn't mention one and no wv.gov page on one came back, so none is claimed.",
+    "Who may be the notary, remote notarization, notary fees, DNR cards (article 30C), mental health advance directives, surrogates (16-30-8) and when a mature minor qualifies: not read, so not claimed.",
+    "The statute prints 'eat least 18' in 16-30-4(a)(4), a typo for 'at least 18'; the witness statement on the form says 'at least 18 years of age'."
+  ],
+  "sources": {
+    "s4": {
+      "title": "W. Va. Code 16-30-4, Executing a living will, medical power of attorney, or combined medical power of attorney and living will, West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/16-30-4/",
+      "read": "2027-01-01"
+    },
+    "s30": {
+      "title": "W. Va. Code Chapter 16, Article 30 (full article, PDF dated October 15, 2026), West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/pdf/16-30/",
+      "read": "2027-01-01"
+    },
+    "s6": {
+      "title": "W. Va. Code 16-30-6, Private decision-making process; authority of living will, medical power of attorney representative and surrogate, West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/16-30-6/",
+      "read": "2027-01-01"
+    },
+    "s7": {
+      "title": "W. Va. Code 16-30-7, Determination of incapacity, West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/16-30-7/",
+      "read": "2027-01-01"
+    },
+    "s18": {
+      "title": "W. Va. Code 16-30-18, Revocation, West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/16-30-18/",
+      "read": "2027-01-01"
+    },
+    "s21": {
+      "title": "W. Va. Code 16-30-21, Reciprocity, West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/16-30-21/",
+      "read": "2027-01-01"
+    },
+    "s25": {
+      "title": "W. Va. Code 16-30-25, Portable orders for scope of treatment form, West Virginia Legislature",
+      "url": "https://code.wvlegislature.gov/16-30-25/",
+      "read": "2027-01-01"
+    }
+  },
+  "verified": {
+    "date": "2027-01-01",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2027-01-01",
+      "result": "pass",
+      "notes": "Separate agent read W. Va. Code 16-30-3, 4, 5, 6, 7, 9, 18, 21 and 25 on code.wvlegislature.gov by search, with verbatim quotes (16-30-7 on the site's /email/ version). First pass: 21/23 facts PASS; when (dropped 'unless' clause and end at death) and medical_orders (dropped best-interest alternative) NEEDS REWORD, both reworded as the checker specified; one must-fix in prose ('adult witnesses' changed to '18 or older', since the law's adult includes some minors) and optional tweaks applied. Second pass on 4 changed facts and the prose: all PASS. Currency: no 2026 act amending article 30 found in the Legislature's 2026 Code Affected by Completed Legislation list."
+    }
+  }
+}
