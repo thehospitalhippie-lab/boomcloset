@@ -158,8 +158,10 @@ Every run ends by asking: *what went wrong, what nearly went wrong, or what did 
 For a state whose official code site is on its `official_domains` but refuses WebFetch (first case: nmonesource.com, NM).
 It adds a way to read the official text; every other part of the legal gate still applies.
 
-1. Only Micaiah supplies the copy: a PDF or print-out she saved herself from the official site, uploaded to the Say It Once
-   Project's files (or attached in a live session). Never a copy from a lead site or a third party.
+1. The copy comes one of two ways, and both count the same (changed 2027-01-02, approved by Micaiah): a PDF or print-out she
+   saved herself from the official site, or a copy Claude saved through her browser, from the state's official code site, in a
+   chat she started (never in a scheduled run). Either way it goes in the Say It Once Project's files or docs (or is attached
+   in a live session). Never a copy from a lead site or a third party.
 2. The copy must show the section number, the full text, the history note, and the site's name or web address. If any is
    missing, ask her for a better copy and leave the state unbuilt. Never put the file in this repo: it's public, and the compiler's
    annotations are copyrighted. Use the statute text and history note, not the annotations.
@@ -168,8 +170,9 @@ It adds a way to read the official text; every other part of the legal gate stil
 4. The checker also compares the copy with enacted laws on the legislature's own site: the history note must include the known
    amending acts, the wording those acts enacted must match, and a search for later bills amending the section must be reported.
    Any mismatch is a FAIL. Enacted acts are a cross-check only, never the source of a fact.
-5. In the JSON, cite the official page's URL, use the date Micaiah saved it as `read`, and say in the source title that it was
-   read from a copy she saved. At the 90-day re-check, ask her for a fresh copy.
+5. In the JSON, cite the official page's URL, use the date the copy was saved as `read`, and say in the source title which of
+   the two saved it: "read from a copy Micaiah saved" or "read from a copy Claude saved through Micaiah's browser" (changed
+   2027-01-02). At the 90-day re-check, ask her for a fresh copy.
 
 ## Weekly report (Sundays)
 
