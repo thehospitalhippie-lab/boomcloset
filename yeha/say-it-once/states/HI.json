@@ -1,0 +1,212 @@
+{
+  "code": "HI",
+  "status": "verified",
+  "form": {
+    "title": "HRS 327E-16, Optional form (sample advance health-care directive), Hawaii State Legislature",
+    "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0016.htm",
+    "source": "s16"
+  },
+  "facts": [
+    {
+      "id": "form",
+      "label": "Where to get a form",
+      "text": "HRS 327E-16 prints a sample form that may be used to create an advance health-care directive. Part 1 is a power of attorney for health care, Part 2 is instructions for health care, Part 3 is donation of organs at death (optional), and Part 4 is naming a primary physician (optional). The form says you may complete or modify all or any part of it, and that you are free to use a different form. The statute says a completely different form may be used if it contains the substance of the sample form. You can read and print it from the Hawaii State Legislature's website.",
+      "source": "s16"
+    },
+    {
+      "id": "who",
+      "label": "Who can make one",
+      "text": "HRS 327E-3 says an adult or emancipated minor may give an individual instruction, and may execute a power of attorney for health care. HRS 327E-2 defines an emancipated minor as a person under eighteen years of age who is totally self-supporting.",
+      "source": "s3"
+    },
+    {
+      "id": "what",
+      "label": "What counts as an advance directive",
+      "text": "HRS 327E-2 defines an advance health-care directive as an individual instruction or a power of attorney for health care. An individual instruction is an individual's direction concerning a health-care decision for the individual. A power of attorney for health care is the designation of an agent to make health-care decisions for the individual granting the power.",
+      "source": "s2"
+    },
+    {
+      "id": "signing",
+      "label": "How to sign a power of attorney for health care",
+      "text": "HRS 327E-3(b) says the power of attorney for health care must be in writing, contain the date of its execution, and be signed by the principal (the person it is for). It must also be witnessed by one of two methods: (1) signed by at least two individuals, each of whom witnessed either the signing of the instrument by the principal or the principal's acknowledgment of the signature of the instrument; or (2) acknowledged before a notary public at any place within the State.",
+      "source": "s3"
+    },
+    {
+      "id": "instruction",
+      "label": "Instructions about your care",
+      "text": "HRS 327E-3(a) says an individual instruction may be oral or written. It may be limited to take effect only if a specified condition arises.",
+      "source": "s3"
+    },
+    {
+      "id": "witnesses",
+      "label": "Who can't be a witness",
+      "text": "HRS 327E-3(c) says a witness for a power of attorney for health care shall not be: (1) a health-care provider; (2) an employee of a health-care provider or facility; or (3) the agent.",
+      "source": "s3"
+    },
+    {
+      "id": "witness_one",
+      "label": "The extra rule for at least one witness",
+      "text": "HRS 327E-3(d) says at least one of the individuals used as a witness for a power of attorney for health care must be someone who is neither related to the principal by blood, marriage, or adoption, nor entitled to any portion of the principal's estate upon the principal's death, under any will or codicil existing when the power of attorney was executed or by operation of law then existing.",
+      "source": "s3"
+    },
+    {
+      "id": "witness_form",
+      "label": "What the sample form adds",
+      "text": "The sample form in HRS 327E-16 says the power of attorney will not be valid for making health-care decisions unless it is either signed by two qualified adult witnesses who are personally known to you and who are present when you sign or acknowledge your signature, or acknowledged before a notary public in the State.",
+      "source": "s16"
+    },
+    {
+      "id": "witness_blocks",
+      "label": "Which witness signs where on the sample form",
+      "text": "The sample form in HRS 327E-16 has two witness sections. In both, the witness declares, under penalty of false swearing, that they are not the appointed agent, a health-care provider, or an employee of a health-care provider or facility. Only the first section also has the witness declare that they are not related to the principal by blood, marriage, or adoption and, to the best of their knowledge, are not entitled to any part of the principal's estate upon the principal's death, under a will now existing or by operation of law.",
+      "source": "s16"
+    },
+    {
+      "id": "agent_bars",
+      "label": "Who can't be your agent",
+      "text": "HRS 327E-3(b) says that, unless related to the principal by blood, marriage, or adoption, an agent may not be an owner, operator, or employee of the health-care institution at which the principal is receiving care.",
+      "source": "s3"
+    },
+    {
+      "id": "when",
+      "label": "When your agent can decide",
+      "text": "HRS 327E-3(e) says that, unless otherwise specified in the power of attorney for health care, the agent's authority becomes effective only upon a determination that the principal lacks capacity, and ceases to be effective upon a determination that the principal has recovered capacity. HRS 327E-3(f) says the primary physician makes that determination, unless a written advance health-care directive specifies otherwise.",
+      "source": "s3"
+    },
+    {
+      "id": "when_box",
+      "label": "The box that starts it right away",
+      "text": "On the sample form in HRS 327E-16, your agent's authority becomes effective when your primary physician determines that you are unable to make your own health-care decisions, unless you mark a box. If you mark that box, your agent's authority to make health-care decisions for you takes effect immediately.",
+      "source": "s16"
+    },
+    {
+      "id": "agent_how",
+      "label": "How your agent must decide",
+      "text": "HRS 327E-3(g) says an agent shall make a health-care decision in accordance with the principal's individual instructions, if any, and other wishes to the extent known to the agent. Otherwise, the agent shall decide in accordance with the agent's determination of the principal's best interest, considering the principal's personal values to the extent known to the agent.",
+      "source": "s3"
+    },
+    {
+      "id": "alternates",
+      "label": "Backup agents",
+      "text": "The sample form in HRS 327E-16 has optional lines for a first alternate agent and a second alternate agent.",
+      "source": "s16"
+    },
+    {
+      "id": "copies",
+      "label": "Copies count",
+      "text": "HRS 327E-12 says a copy of a written advance health-care directive has the same effect as the original.",
+      "source": "s12"
+    },
+    {
+      "id": "copies_who",
+      "label": "Who should get a copy",
+      "text": "The sample form in HRS 327E-16 says to give a copy of the signed and completed form to your physician, to any other health-care providers you may have, to any health-care institution at which you are receiving care, and to any health-care agents you have named.",
+      "source": "s16"
+    },
+    {
+      "id": "change_agent",
+      "label": "How to take back your choice of agent",
+      "text": "HRS 327E-4(a) says an individual may revoke the designation of an agent only by a signed writing or by personally informing the supervising health-care provider.",
+      "source": "s4"
+    },
+    {
+      "id": "change",
+      "label": "How to revoke the rest",
+      "text": "HRS 327E-4(b) says an individual may revoke all or part of an advance health-care directive, other than the designation of an agent, at any time and in any manner that communicates an intent to revoke.",
+      "source": "s4"
+    },
+    {
+      "id": "conflict",
+      "label": "If a new one conflicts with an old one",
+      "text": "HRS 327E-4(e) says an advance health-care directive that conflicts with an earlier advance health-care directive revokes the earlier directive to the extent of the conflict.",
+      "source": "s4"
+    },
+    {
+      "id": "divorce",
+      "label": "Divorce",
+      "text": "HRS 327E-4(d) says a decree of annulment, divorce, dissolution of marriage, or legal separation revokes a previous designation of a spouse as agent, unless otherwise specified in the decree or in a power of attorney for health care.",
+      "source": "s4"
+    },
+    {
+      "id": "out_of_state",
+      "label": "Documents from another state",
+      "text": "HRS 327E-3(j) says an advance health-care directive is valid for purposes of the chapter if it complies with the chapter, or if it was executed in compliance with the laws of the state where it was executed.",
+      "source": "s3"
+    },
+    {
+      "id": "not_required",
+      "label": "No one can make you sign one to get care",
+      "text": "HRS 327E-7(h) says a health-care provider or institution may not require or prohibit the execution or revocation of an advance health-care directive as a condition for providing health care.",
+      "source": "s7"
+    },
+    {
+      "id": "esign",
+      "label": "Electronic signatures",
+      "text": "The Hawaii Executive Office on Aging's advance directive page lists a fillable form and a printable form, both on the website of Kōkua Mau, an outside organization. The page says electronic signatures are not accepted.",
+      "source": "eoa"
+    },
+    {
+      "id": "medical_orders",
+      "label": "POLST: medical orders",
+      "text": "The Hawaii Executive Office on Aging describes a POLST (Provider Orders for Life-Sustaining Treatment) as a medical order that records your preferences for life-sustaining treatments. It must be signed by a physician, an APRN (advanced practice registered nurse) or a PA (physician assistant) licensed in the state of Hawaii to be valid. It takes effect immediately once it is signed.",
+      "source": "polst"
+    }
+  ],
+  "not_stated": [
+    "Currency: the current-HRS files for chapter 327E on data.capitol.hawaii.gov are dated 1/5/2026 (after the 2025 session). The Legislative Reference Bureau's 2026 table of laws affected by bills passed (lrb.hawaii.gov 2026_SupplementalInfo.pdf) has no chapter 327E entry. 2026 SB3077 and HB2257 (a modified Uniform Health Care Decisions Act (2023) that would replace chapter 327E) were not enacted in 2026 (neither is in the Bureau's 2026 Acts list, read by the independent check; bill status pages on capitol.hawaii.gov not read); a new version could return in the 2027 session. 2025 SB1323 CD1, which would also have repealed chapter 327E, isn't in the Legislative Reference Bureau's 2025 or 2026 Acts lists (read by the independent check).",
+    "The Executive Office on Aging's own form on health.hawaii.gov (AHCD.pdf, revised September 2003, with an April 2002 brochure) was read in part but is old and no longer linked from its page, so it isn't linked; its brochure names a registry (MyHealthDirective.com) that wasn't confirmed as current, so no registry is claimed.",
+    "The Kokua Mau fillable and printable forms the state page links are on a non-government site and weren't read.",
+    "HRS 327E doesn't define 'adult' by age in the sections read, so no age is stated. Who may be the notary, remote notarization, notary fees, surrogates (327E-5), the limits on providers following instructions (327E-7(e)-(f)), mental health directives (chapter 327G) and the POLST statute (327K): not claimed."
+  ],
+  "sources": {
+    "s2": {
+      "title": "HRS 327E-2, Definitions, Hawaii State Legislature",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0002.htm",
+      "read": "2027-01-02"
+    },
+    "s3": {
+      "title": "HRS 327E-3, Advance health-care directives, Hawaii State Legislature",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0003.htm",
+      "read": "2027-01-02"
+    },
+    "s4": {
+      "title": "HRS 327E-4, Revocation of advance health-care directive, Hawaii State Legislature",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0004.htm",
+      "read": "2027-01-02"
+    },
+    "s7": {
+      "title": "HRS 327E-7, Obligations of health-care provider, Hawaii State Legislature",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0007.htm",
+      "read": "2027-01-02"
+    },
+    "s12": {
+      "title": "HRS 327E-12, Effect of copy, Hawaii State Legislature",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0012.htm",
+      "read": "2027-01-02"
+    },
+    "s16": {
+      "title": "HRS 327E-16, Optional form, Hawaii State Legislature",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0016.htm",
+      "read": "2027-01-02"
+    },
+    "eoa": {
+      "title": "Advance Healthcare Directive (AHCD), Hawaii Executive Office on Aging",
+      "url": "https://health.hawaii.gov/eoa/ad/",
+      "read": "2027-01-02"
+    },
+    "polst": {
+      "title": "Provider Orders for Life-Sustaining Treatment (POLST), Hawaii Executive Office on Aging",
+      "url": "https://health.hawaii.gov/eoa/polst/",
+      "read": "2027-01-02"
+    }
+  },
+  "verified": {
+    "date": "2027-01-02",
+    "by": "Yeha (scheduled run)",
+    "independent_check": {
+      "date": "2027-01-02",
+      "result": "pass",
+      "notes": "Separate agent read HRS 327E-2, 3, 4, 7, 12 and 16 on capitol.hawaii.gov hosts and the two Executive Office on Aging pages by search (stored copies, short verbatim quotes). First pass: 22/23 facts PASS; form NEEDS REWORD (dropped 'contains the substance of' condition). Two must-fix prose items (same dropped condition; the sample form's first witness section carries the non-relative and estate statement, so a related witness must sign the second) and four optional tweaks applied; fact witness_blocks added. Second pass: both changed facts and all changed prose PASS, no must-fix left; its optional wording for the estate clause applied. Currency: the Legislative Reference Bureau's 2026 laws-affected table has no chapter 327E entry."
+    }
+  }
+}
