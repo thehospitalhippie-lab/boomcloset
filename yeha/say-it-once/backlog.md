@@ -8,6 +8,7 @@ Queue after the live states: New Hampshire, Maine, Montana, Rhode Island, Delawa
 - Indiana: `claude/official-law/IN Indiana Code 16-36-7 official 2027-01-02.txt` (iga.in.gov, 2026 Indiana Code; the whole chapter, sections 1 to 44). Section 28 has the signing and witness rules; 19 defines presence.
 - New Mexico: `claude/official-law/NM NMSA 1978 24-7A-1 -2 -3 -4 -5 -11 official 2027-01-02.txt` (nmonesource.com, NMSA Unannotated; those six sections). Correction to the cross-check note below: 2001 SB 490 was vetoed on April 5, 2001 (nmlegis.gov), so it never amended these sections and the history notes are right to leave it out.
 - California: not saved. leginfo.legislature.ca.gov's robots.txt bars all automated visitors, so it waits for a copy Micaiah saves herself (Probate Code 4600-4643 and 4670-4701).
+- Mississippi: not saved. Micaiah approved the state-linked Mississippi Code Public Access site (www.lexisnexis.com/hottopics/mscode/) as the official source on 2027-01-02, but its terms bar automated copying, so it waits for a copy Micaiah saves herself (41-41-201 to 41-41-229). Whether those sections read in full there is not confirmed yet.
 
 Pace: at one state or one re-check a night, the 40 remaining states take about six weeks if every night ships. Once most states are live, the 90-day re-checks alone take about half the nights.
 

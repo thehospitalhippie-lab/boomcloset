@@ -14,7 +14,7 @@
     "VA": {"name": "Virginia", "slug": "virginia", "official_domains": ["virginia.gov"]},
     "AL": {"name": "Alabama", "slug": "alabama", "official_domains": ["alabama.gov", "alabamapublichealth.gov", "state.al.us"]},
     "MO": {"name": "Missouri", "slug": "missouri", "official_domains": ["mo.gov"]},
-    "MS": {"name": "Mississippi", "slug": "mississippi", "official_domains": ["ms.gov"]},
+    "MS": {"name": "Mississippi", "slug": "mississippi", "official_domains": ["ms.gov", "lexisnexis.com", "advance.lexis.com"]},
     "AR": {"name": "Arkansas", "slug": "arkansas", "official_domains": ["arkansas.gov", "state.ar.us"]},
     "CA": {"name": "California", "slug": "california", "official_domains": ["ca.gov"]},
     "TX": {"name": "Texas", "slug": "texas", "official_domains": ["texas.gov", "state.tx.us"]},
